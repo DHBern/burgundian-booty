@@ -1,7 +1,7 @@
 # Basel und die Burgunderbeute
 
 Akten des Staatsarchivs Basel-Stadt zu den Burgunderkriegen, maschinell gelesen, mit Bildern und Suche:
-<https://dhbern.github.io/stabs-burgunderbeute/>
+<https://dhbern.github.io/burgundian-booty/>
 
 Politisches G 1.4 bis 1.7 (Verhöre über Beute, Rechnungen und Rödel der Züge, 1475–1477) und Finanz T 1 (Verkauf von Kleinodien an die Fugger, 1502–1507). 76 Dokumente auf 573 Aufnahmen aus dem Lesesaal.
 
