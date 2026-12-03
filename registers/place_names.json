@@ -149,6 +149,12 @@
 "lon": 9.4001,
 "name": "Bad Urach"
 },
+"Bad Wildbad": {
+"gn": "2809025",
+"lat": 48.7507,
+"lon": 8.5504,
+"name": "Bad Wildbad"
+},
 "Baden": {
 "gn": "2661646",
 "lat": 47.4733,
@@ -181,6 +187,9 @@
 },
 "Bartenkilch?": {
 "name": "Bartenkilch"
+},
+"Bartenkirch": {
+"name": "Bartenkirch"
 },
 "Basel": {
 "gn": "2661604",
@@ -241,10 +250,9 @@
 "name": "Bergart (wohl Baccarat)"
 },
 "Bergheim": {
-"gn": "2950438",
-"lat": 50.9557,
-"lon": 6.6399,
-"name": "Bergheim"
+"lat": 48.205,
+"lon": 7.362,
+"name": "Bergheim (Elsass)"
 },
 "Bergheim (Elsass)": {
 "lat": 48.205,
@@ -282,10 +290,9 @@
 "name": "Biberach"
 },
 "Biberach an der Riß": {
-"gn": "2949423",
-"lat": 48.0934,
-"lon": 9.7905,
-"name": "Biberach an der Riß"
+"lat": 48.098,
+"lon": 9.79,
+"name": "Biberach"
 },
 "Bichs?": {
 "name": "Bichs"
@@ -455,9 +462,6 @@
 "name": "Burgdorf"
 },
 "Burgheim": {
-"gn": "2941271",
-"lat": 48.7004,
-"lon": 11.016,
 "name": "Burgheim"
 },
 "Burgund": {
@@ -466,9 +470,6 @@
 "name": "Burgund"
 },
 "Burkheim": {
-"gn": "2941271",
-"lat": 48.7004,
-"lon": 11.016,
 "name": "Burkheim"
 },
 "Butken?": {
@@ -664,6 +665,12 @@
 "lon": 7.75,
 "name": "Emmental"
 },
+"Endingen am Kaiserstuhl": {
+"gn": "6558098",
+"lat": 48.142,
+"lon": 7.7043,
+"name": "Endingen am Kaiserstuhl"
+},
 "Enntzburg?": {
 "gn": "2913555",
 "lat": 48.456,
@@ -708,15 +715,9 @@
 "name": "Ertzberg"
 },
 "Esch": {
-"gn": "11746593",
-"lat": 47.8403,
-"lon": 13.0922,
 "name": "Esch"
 },
 "Esch?": {
-"gn": "11746593",
-"lat": 47.8403,
-"lon": 13.0922,
 "name": "Esch"
 },
 "Eschenbach": {
@@ -815,7 +816,7 @@
 "gn": "2925533",
 "lat": 50.1155,
 "lon": 8.6842,
-"name": "Frankfurt"
+"name": "Frankfurt am Main"
 },
 "Frankfurt am Main": {
 "gn": "2925533",
@@ -900,10 +901,7 @@
 "name": "Gyvelay"
 },
 "Gold": {
-"gn": "7729778",
-"lat": 54.4246,
-"lon": 11.0972,
-"name": "Gold"
+"drop": true
 },
 "Gramont?": {
 "gn": "2660512",
@@ -1096,6 +1094,9 @@
 "Huoben?": {
 "name": "Huoben"
 },
+"Hutzenstorff": {
+"name": "Hutzenstorff"
+},
 "Hutzenstorff?": {
 "name": "Hutzenstorff"
 },
@@ -1136,7 +1137,10 @@
 "name": "Ifenthal"
 },
 "Iffenthal": {
-"name": "Iffenthal"
+"gn": "7670221",
+"lat": 47.3736,
+"lon": 7.851,
+"name": "Ifenthal"
 },
 "Illfurth": {
 "gn": "3012845",
@@ -1200,15 +1204,9 @@
 "name": "Kaiserstuhl"
 },
 "Kals": {
-"gn": "3029144",
-"lat": 42.7587,
-"lon": 2.7543,
 "name": "Kals"
 },
 "Kals?": {
-"gn": "3029144",
-"lat": 42.7587,
-"lon": 2.7543,
 "name": "Kals"
 },
 "Kandern": {
@@ -1306,10 +1304,9 @@
 "name": "Kloten"
 },
 "Klus": {
-"gn": "2774294",
-"lat": 47.3633,
-"lon": 9.8778,
-"name": "Klus"
+"lat": 47.3075,
+"lon": 7.6925,
+"name": "Klus (Balsthal)"
 },
 "Klus (Balsthal)": {
 "lat": 47.3075,
@@ -1317,7 +1314,9 @@
 "name": "Klus (Balsthal)"
 },
 "Klus bei Balsthal": {
-"name": "Klus bei Balsthal"
+"lat": 47.3075,
+"lon": 7.6925,
+"name": "Klus (Balsthal)"
 },
 "Konstanz": {
 "gn": "2885679",
@@ -1332,15 +1331,9 @@
 "name": "Bad Krozingen"
 },
 "Krug": {
-"gn": "2773346",
-"lat": 48.6333,
-"lon": 15.5,
 "name": "Krug"
 },
 "Krug?": {
-"gn": "2773346",
-"lat": 48.6333,
-"lon": 15.5,
 "name": "Krug"
 },
 "Krutz?": {
@@ -1410,9 +1403,6 @@
 "name": "Landau"
 },
 "Landsberg": {
-"gn": "2881509",
-"lat": 48.0482,
-"lon": 10.8828,
 "name": "Landsberg"
 },
 "Landshut": {
@@ -1515,9 +1505,6 @@
 "name": "Lichtensteig"
 },
 "Liechtenstein": {
-"gn": "3042058",
-"lat": 47.1667,
-"lon": 9.5333,
 "name": "Liechtenstein"
 },
 "Liel": {
@@ -1656,9 +1643,8 @@
 "name": "March"
 },
 "Mariastein": {
-"gn": "2771902",
-"lat": 47.5277,
-"lon": 12.0548,
+"lat": 47.4756,
+"lon": 7.4917,
 "name": "Mariastein"
 },
 "Markt": {
@@ -1666,6 +1652,12 @@
 "lat": 47.6259,
 "lon": 7.5808,
 "name": "Markt"
+},
+"Marmoutier": {
+"gn": "2995622",
+"lat": 48.69,
+"lon": 7.3819,
+"name": "Marmoutier"
 },
 "Mechelen": {
 "gn": "2791537",
@@ -1704,15 +1696,9 @@
 "name": "Mell"
 },
 "Mely": {
-"gn": "12314043",
-"lat": 46.2085,
-"lon": 4.3157,
 "name": "Mely"
 },
 "Mely?": {
-"gn": "12314043",
-"lat": 46.2085,
-"lon": 4.3157,
 "name": "Mely"
 },
 "Menglertz?": {
@@ -1775,22 +1761,18 @@
 "name": "Munchusen"
 },
 "Mundelheim": {
-"gn": "2867617",
-"lat": 51.3555,
-"lon": 6.6846,
 "name": "Mundelheim"
 },
 "Mundelheim?": {
-"gn": "2867617",
-"lat": 51.3555,
-"lon": 6.6846,
 "name": "Mundelheim"
 },
 "Mundelhein?": {
 "name": "Mundelhein"
 },
 "Munster?": {
-"name": "Munster"
+"lat": 48.0403,
+"lon": 7.1392,
+"name": "Munster (Elsass)"
 },
 "Muri": {
 "lat": 47.274,
@@ -1840,16 +1822,14 @@
 "name": "Münchenstein"
 },
 "Münster": {
-"gn": "2867543",
-"lat": 51.9624,
-"lon": 7.6257,
-"name": "Münster"
+"lat": 48.0403,
+"lon": 7.1392,
+"name": "Munster (Elsass)"
 },
 "Münster?": {
-"gn": "2867543",
-"lat": 51.9624,
-"lon": 7.6257,
-"name": "Münster"
+"lat": 48.0403,
+"lon": 7.1392,
+"name": "Munster (Elsass)"
 },
 "Naberen?": {
 "drop": true
@@ -1878,10 +1858,10 @@
 "name": "Neuenburg (nicht bestimmt)"
 },
 "Neuenstadt": {
-"gn": "2865560",
-"lat": 49.235,
-"lon": 9.3322,
-"name": "Neuenstadt"
+"gn": "2660038",
+"lat": 47.0659,
+"lon": 7.0972,
+"name": "La Neuveville"
 },
 "Neuss": {
 "gn": "2864118",
@@ -1896,9 +1876,6 @@
 "name": "Neuveville"
 },
 "Neuweiler": {
-"gn": "2863876",
-"lat": 48.6667,
-"lon": 8.6,
 "name": "Neuweiler"
 },
 "Nidau": {
@@ -1920,9 +1897,6 @@
 "name": "Niedern Nügen burg"
 },
 "Niedernburg": {
-"gn": "2863085",
-"lat": 47.8951,
-"lon": 12.1547,
 "name": "Niedernburg"
 },
 "Nunningen": {
@@ -2104,9 +2078,6 @@
 "name": "Rheinfelden"
 },
 "Rheinwald": {
-"gn": "12021850",
-"lat": 46.5446,
-"lon": 9.2405,
 "name": "Rheinwald"
 },
 "Ribeauvillé": {
@@ -2121,7 +2092,16 @@
 "Richwil?": {
 "name": "Richwil"
 },
+"Rickenbach": {
+"gn": "2847442",
+"lat": 47.6189,
+"lon": 7.9787,
+"name": "Rickenbach"
+},
 "Rickenbach?": {
+"gn": "2847442",
+"lat": 47.6189,
+"lon": 7.9787,
 "name": "Rickenbach"
 },
 "Riehen": {
@@ -2134,6 +2114,9 @@
 },
 "Ringow?": {
 "name": "Ringow"
+},
+"Rinwald": {
+"name": "Rinwald"
 },
 "Rinwald?": {
 "name": "Rinwald"
@@ -2199,6 +2182,12 @@
 "lat": 48.2843,
 "lon": 6.9492,
 "name": "Saint-Dié"
+},
+"Saint-Dié-des-Vosges": {
+"gn": "2980827",
+"lat": 48.2843,
+"lon": 6.9492,
+"name": "Saint-Dié-des-Vosges"
 },
 "Saint-Hippolyte": {
 "gn": "2979479",
@@ -2273,7 +2262,9 @@
 "drop": true
 },
 "Schaffmatt": {
-"name": "Schaffmatt"
+"lat": 47.432,
+"lon": 7.956,
+"name": "Schafmatt"
 },
 "Scharnachtal": {
 "gn": "7669906",
@@ -2288,7 +2279,10 @@
 "name": "Schlettstadt"
 },
 "Schlettstatt": {
-"name": "Schlettstatt"
+"gn": "2975233",
+"lat": 48.2619,
+"lon": 7.4489,
+"name": "Sélestat"
 },
 "Schliengen": {
 "gn": "2838534",
@@ -2364,12 +2358,16 @@
 "name": "Schöntal"
 },
 "Schöntal (Langenbruck)": {
-"gn": "2836466",
-"lat": 49.345,
-"lon": 9.5339,
-"name": "Schöntal (Langenbruck)"
+"lat": 47.359,
+"lon": 7.724,
+"name": "Schöntal"
 },
 "Seltz": {
+"lat": 48.895,
+"lon": 8.107,
+"name": "Seltz"
+},
+"Selz": {
 "lat": 48.895,
 "lon": 8.107,
 "name": "Seltz"
@@ -2463,7 +2461,9 @@
 "name": "Speyer"
 },
 "St-Blaise": {
-"name": "St-Blaise"
+"lat": 47.0147,
+"lon": 6.9886,
+"name": "Saint-Blaise"
 },
 "St. Blasien": {
 "gn": "6558150",
@@ -2489,7 +2489,9 @@
 "name": "St. Jakob an der Birs"
 },
 "St. Morand": {
-"name": "St. Morand"
+"lat": 47.618,
+"lon": 7.25,
+"name": "Saint-Morand"
 },
 "St. Pantaleon": {
 "lat": 47.454,
@@ -2500,9 +2502,8 @@
 "name": "St. Peter"
 },
 "St. Urban": {
-"gn": "7871686",
-"lat": 46.7613,
-"lon": 14.1666,
+"lat": 47.2297,
+"lon": 7.841,
 "name": "St. Urban"
 },
 "Steckborn": {
@@ -2696,7 +2697,7 @@
 "gn": "2818246",
 "lat": 48.4911,
 "lon": 9.4001,
-"name": "Urach"
+"name": "Bad Urach"
 },
 "Uri": {
 "lat": 46.88,
@@ -2826,9 +2827,6 @@
 "name": "Werd"
 },
 "Werdenberg": {
-"gn": "6458880",
-"lat": 47.1774,
-"lon": 9.463,
 "name": "Werdenberg"
 },
 "Werer?": {
@@ -2844,13 +2842,10 @@
 "name": "Wertz"
 },
 "Wesen": {
-"gn": "11612381",
-"lat": 48.2155,
-"lon": 13.2425,
 "name": "Wesen"
 },
 "Wesser?": {
-"name": "Wesser"
+"drop": true
 },
 "Wiedlisbach": {
 "gn": "2658006",
@@ -3030,7 +3025,9 @@
 "name": "Ins"
 },
 "munster?": {
-"name": "munster"
+"lat": 48.0403,
+"lon": 7.1392,
+"name": "Munster (Elsass)"
 },
 "nidend zimmis?": {
 "drop": true

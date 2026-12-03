@@ -1086,6 +1086,15 @@
 "Hauptmann",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019278",
+"label": "Bernhard Schilling",
+"dates": "erwähnt 1464, † 1487",
+"grade": "wahrscheinlich",
+"note": "Ratsherr der Hohen Stube 1466–1476"
+}
 ]
 },
 "person-konrad-held": {
@@ -1511,6 +1520,15 @@
 "alt Bürgermeister",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019272",
+"label": "Peter Rot",
+"dates": "erwähnt 1452, † 1487",
+"grade": "wahrscheinlich",
+"note": "in den Akten Ritter, Hauptmann und alt Bürgermeister"
+}
 ]
 },
 "person-hans-muller": {
@@ -3522,6 +3540,15 @@
 "Alt-Zunftmeister",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019221",
+"label": "Leonhard Grieb",
+"dates": "1439–1516",
+"grade": "wahrscheinlich",
+"note": "in den Akten Oberster Zunftmeister; der gleichnamige Sohn (* um 1460) ist nicht ausgeschlossen"
+}
 ]
 },
 "person-andreas-bischoff": {
@@ -3974,6 +4001,14 @@
 "Junker",
 2
 ]
+],
+"candidates": [
+{
+"hls": "019301",
+"label": "Heinrich Zeigler",
+"dates": "um 1410–um 1481",
+"grade": "möglich"
+}
 ]
 },
 "person-konrad-von-laufen": {
@@ -5105,6 +5140,15 @@
 "Bürgermeister",
 2
 ]
+],
+"candidates": [
+{
+"hls": "014724",
+"label": "Johannes von Bärenfels",
+"dates": "bezeugt ab 1451, † 1495",
+"grade": "wahrscheinlich",
+"note": "in den Akten Ritter und Bürgermeister"
+}
 ]
 },
 "person-hans-gerster": {
@@ -9541,6 +9585,15 @@
 "Reiter",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019289",
+"label": "Heinrich Strübin",
+"dates": "vor 1450–1517",
+"grade": "möglich",
+"note": "laut HLS 1476 Wirt zur Sonne in Liestal"
+}
 ]
 },
 "person-jakob-ziegler": {
@@ -9859,6 +9912,14 @@
 "Reisiger",
 2
 ]
+],
+"candidates": [
+{
+"hls": "019244",
+"label": "Ludwig Kilchmann",
+"dates": "1450–1518",
+"grade": "wahrscheinlich"
+}
 ]
 },
 "person-peter-bischoff": {
@@ -9912,6 +9973,15 @@
 "Reisiger",
 2
 ]
+],
+"candidates": [
+{
+"hls": "019180",
+"label": "Peter Bischoff",
+"dates": "erwähnt 1470, † 1510",
+"grade": "wahrscheinlich",
+"note": "laut HLS Teilnehmer an der Schlacht bei Grandson"
+}
 ]
 },
 "person-stefan-sevogel": {
@@ -11350,6 +11420,14 @@
 "Herr",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019239",
+"label": "Heinrich Iselin",
+"dates": "1439–1490",
+"grade": "möglich"
+}
 ]
 },
 "person-heinrich-klingenberg": {
@@ -12464,6 +12542,14 @@
 "Armbruster",
 1
 ]
+],
+"candidates": [
+{
+"hls": "023778",
+"label": "Wilhelm Herter von Hertenegg",
+"dates": "1424–1477",
+"grade": "möglich"
+}
 ]
 },
 "person-anton-huttmacher": {
@@ -16265,6 +16351,14 @@
 188,
 204
 ]
+],
+"candidates": [
+{
+"hls": "018350",
+"label": "Balthasar Hützschin",
+"dates": "um 1430–1481/84",
+"grade": "möglich"
+}
 ]
 },
 "person-bartholomaus-graf": {
@@ -43703,6 +43797,14 @@
 "Erbe des Heinrich Synner",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019231",
+"label": "Eucharius Holzach",
+"dates": "vor 1480–1521",
+"grade": "möglich"
+}
 ]
 },
 "person-fruckena": {
@@ -64686,6 +64788,14 @@
 118,
 137
 ]
+],
+"candidates": [
+{
+"hls": "019307",
+"label": "Hans Zscheckenbürlin",
+"dates": "erwähnt 1408, † 1477",
+"grade": "wahrscheinlich"
+}
 ]
 },
 "person-hans-zulli": {
@@ -70194,6 +70304,14 @@
 315,
 338
 ]
+],
+"candidates": [
+{
+"hls": "017130",
+"label": "Niklaus von Scharnachtal",
+"dates": "um 1419–1489",
+"grade": "möglich"
+}
 ]
 },
 "person-klaus-von-strassburg": {
@@ -75012,6 +75130,14 @@
 "Graf",
 1
 ]
+],
+"candidates": [
+{
+"hls": "019295",
+"label": "Oswald von Thierstein",
+"dates": "um 1435–1488",
+"grade": "wahrscheinlich"
+}
 ]
 },
 "person-oswald-dyl": {
@@ -76104,6 +76230,14 @@
 25,
 40
 ]
+],
+"candidates": [
+{
+"hls": "019263",
+"label": "Peter Offenburg",
+"dates": "1458–1514",
+"grade": "möglich"
+}
 ]
 },
 "person-peter-oppeltzhofer": {

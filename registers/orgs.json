@@ -521,7 +521,7 @@
 "org-eidgenossen": {
 "kind": "org",
 "name": "Eidgenossen",
-"mentions": 19,
+"mentions": 20,
 "forms": [
 [
 "eydgnossen",
@@ -565,6 +565,10 @@
 ],
 [
 "Eidgen.",
+1
+],
+[
+"Underwalder",
 1
 ],
 [
@@ -657,6 +661,11 @@
 "g1-5-7_IMG_0386",
 31,
 42
+],
+[
+"g1-5-7_IMG_0387",
+4,
+15
 ],
 [
 "g1-5-7_IMG_0404",
@@ -951,6 +960,134 @@
 ]
 ]
 },
+"org-zunft-zu-safran": {
+"kind": "org",
+"name": "Zunft zu Safran",
+"mentions": 15,
+"forms": [
+[
+"Cremer",
+5
+],
+[
+"zunft zum Saffran",
+1
+],
+[
+"der zunft zum Saffran",
+1
+],
+[
+"zem saffran",
+1
+],
+[
+"Cremer zunft",
+1
+],
+[
+"zem Saffran",
+1
+],
+[
+"zum safferen",
+1
+],
+[
+"Saffern",
+1
+],
+[
+"zunfft zum Saffran",
+1
+],
+[
+"Kremer",
+1
+],
+[
+"Safran",
+1
+]
+],
+"occ": [
+[
+"g1-4-grandson_PXL_20260424_105535214",
+246,
+263
+],
+[
+"g1-4-lorraine_PXL_20260424_110137038",
+454,
+475
+],
+[
+"g1-4-lorraine_PXL_20260424_110836951",
+0,
+6
+],
+[
+"g1-4-lorraine_PXL_20260424_111749190",
+59,
+70
+],
+[
+"g1-4-lorraine_PXL_20260424_111757659",
+0,
+12
+],
+[
+"g1-5-7_IMG_0037",
+63,
+69
+],
+[
+"g1-5-7_IMG_0076",
+413,
+419
+],
+[
+"g1-5-7_IMG_0134",
+115,
+121
+],
+[
+"g1-5-7_IMG_0172",
+450,
+461
+],
+[
+"g1-5-7_IMG_0177",
+190,
+202
+],
+[
+"g1-5-7_IMG_0202",
+374,
+381
+],
+[
+"g1-5-7_IMG_0230",
+177,
+183
+],
+[
+"g1-5-7_IMG_0295",
+526,
+544
+],
+[
+"g1-5-7_IMG_0422",
+525,
+531
+],
+[
+"g1-5-7_IMG_0422",
+535,
+541
+]
+]
+},
 "org-zunft-zu-schuhmachern": {
 "kind": "org",
 "name": "Zunft zu Schuhmachern",
@@ -1063,129 +1200,6 @@
 ]
 ]
 },
-"org-zunft-zu-safran": {
-"kind": "org",
-"name": "Zunft zu Safran",
-"mentions": 14,
-"forms": [
-[
-"Cremer",
-4
-],
-[
-"zunft zum Saffran",
-1
-],
-[
-"der zunft zum Saffran",
-1
-],
-[
-"zem saffran",
-1
-],
-[
-"Cremer zunft",
-1
-],
-[
-"zem Saffran",
-1
-],
-[
-"zum safferen",
-1
-],
-[
-"Saffern",
-1
-],
-[
-"zunfft zum Saffran",
-1
-],
-[
-"Kremer",
-1
-],
-[
-"Safran",
-1
-]
-],
-"occ": [
-[
-"g1-4-grandson_PXL_20260424_105535214",
-246,
-263
-],
-[
-"g1-4-lorraine_PXL_20260424_110137038",
-454,
-475
-],
-[
-"g1-4-lorraine_PXL_20260424_111749190",
-59,
-70
-],
-[
-"g1-4-lorraine_PXL_20260424_111757659",
-0,
-12
-],
-[
-"g1-5-7_IMG_0037",
-63,
-69
-],
-[
-"g1-5-7_IMG_0076",
-413,
-419
-],
-[
-"g1-5-7_IMG_0134",
-115,
-121
-],
-[
-"g1-5-7_IMG_0172",
-450,
-461
-],
-[
-"g1-5-7_IMG_0177",
-190,
-202
-],
-[
-"g1-5-7_IMG_0202",
-374,
-381
-],
-[
-"g1-5-7_IMG_0230",
-177,
-183
-],
-[
-"g1-5-7_IMG_0295",
-526,
-544
-],
-[
-"g1-5-7_IMG_0422",
-525,
-531
-],
-[
-"g1-5-7_IMG_0422",
-535,
-541
-]
-]
-},
 "org-zunft-zu-webern": {
 "kind": "org",
 "name": "Zunft zu Webern",
@@ -1286,6 +1300,120 @@
 "g1-5-7_IMG_0423",
 19,
 24
+]
+]
+},
+"org-zunft-zu-fischern-und-schiffleuten": {
+"kind": "org",
+"name": "Zunft zu Fischern und Schiffleuten",
+"mentions": 13,
+"forms": [
+[
+"Vischer",
+4
+],
+[
+"vischern",
+1
+],
+[
+"Schiflut",
+1
+],
+[
+"Schiflüt",
+1
+],
+[
+"schiffleuten",
+1
+],
+[
+"die Schüfflüt und Fischer",
+1
+],
+[
+"fischer",
+1
+],
+[
+"Fischer",
+1
+],
+[
+"Schifflutten Zunfft",
+1
+],
+[
+"Schifflut",
+1
+]
+],
+"occ": [
+[
+"g1-4-lorraine_PXL_20260424_110546139",
+0,
+7
+],
+[
+"g1-4-lorraine_PXL_20260424_110546139",
+567,
+575
+],
+[
+"g1-4-lorraine_PXL_20260424_110911042",
+0,
+7
+],
+[
+"g1-5-7_IMG_0037",
+289,
+297
+],
+[
+"g1-5-7_IMG_0037",
+298,
+305
+],
+[
+"g1-5-7_IMG_0134",
+345,
+353
+],
+[
+"g1-5-7_IMG_0134",
+354,
+361
+],
+[
+"g1-5-7_IMG_0159",
+651,
+663
+],
+[
+"g1-5-7_IMG_0172",
+574,
+599
+],
+[
+"g1-5-7_IMG_0177",
+734,
+741
+],
+[
+"g1-5-7_IMG_0203",
+100,
+107
+],
+[
+"g1-5-7_IMG_0353",
+41,
+60
+],
+[
+"g1-5-7_IMG_0423",
+84,
+93
 ]
 ]
 },
@@ -1799,6 +1927,273 @@
 ]
 ]
 },
+"org-kloster-st-klara": {
+"kind": "org",
+"name": "Kloster St. Klara",
+"mentions": 11,
+"forms": [
+[
+"Sant Clore",
+2
+],
+[
+"sannt Claren",
+1
+],
+[
+"sancte Clare",
+1
+],
+[
+"sant Cloren",
+1
+],
+[
+"Sant Cloren",
+1
+],
+[
+"sant Kloren",
+1
+],
+[
+"die frowen ze sant Kloren",
+1
+],
+[
+"den frowen zu Sannt Claren",
+1
+],
+[
+"Sant Klaren",
+1
+],
+[
+"frouwen zuo sannt claren",
+1
+]
+],
+"occ": [
+[
+"g1-4-grandson_PXL_20260424_105859892",
+1736,
+1748
+],
+[
+"g1-4-grandson_PXL_20260424_105859892",
+1894,
+1906
+],
+[
+"g1-5-7_IMG_0038",
+24,
+34
+],
+[
+"g1-5-7_IMG_0060",
+1465,
+1476
+],
+[
+"g1-5-7_IMG_0118",
+636,
+647
+],
+[
+"g1-5-7_IMG_0135",
+222,
+232
+],
+[
+"g1-5-7_IMG_0170",
+170,
+181
+],
+[
+"g1-5-7_IMG_0172",
+177,
+202
+],
+[
+"g1-5-7_IMG_0269",
+237,
+263
+],
+[
+"g1-5-7_IMG_0274",
+100,
+111
+],
+[
+"g1-5-7_IMG_0279",
+242,
+266
+]
+]
+},
+"org-zunft-zu-hausgenossen": {
+"kind": "org",
+"name": "Zunft zu Hausgenossen",
+"mentions": 11,
+"forms": [
+[
+"Husgenossen",
+4
+],
+[
+"Hußgenossen",
+4
+],
+[
+"Hus",
+1
+],
+[
+"zem Beren",
+1
+],
+[
+"Hausgenossen",
+1
+]
+],
+"occ": [
+[
+"g1-4-grandson_PXL_20260424_105031163",
+595,
+606
+],
+[
+"g1-4-lorraine_PXL_20260424_110117819",
+55,
+66
+],
+[
+"g1-4-lorraine_PXL_20260424_110822092",
+52,
+63
+],
+[
+"g1-5-7_IMG_0026",
+187,
+190
+],
+[
+"g1-5-7_IMG_0037",
+36,
+47
+],
+[
+"g1-5-7_IMG_0076",
+235,
+246
+],
+[
+"g1-5-7_IMG_0134",
+88,
+99
+],
+[
+"g1-5-7_IMG_0173",
+123,
+132
+],
+[
+"g1-5-7_IMG_0230",
+0,
+11
+],
+[
+"g1-5-7_IMG_0422",
+474,
+485
+],
+[
+"g1-5-7_IMG_0422",
+489,
+501
+]
+]
+},
+"org-fugger": {
+"kind": "org",
+"name": "Fugger",
+"mentions": 10,
+"forms": [
+[
+"Fugger",
+4
+],
+[
+"Fuggern",
+3
+],
+[
+"fugger",
+1
+],
+[
+"die Fugger von Ougspurg",
+1
+],
+[
+"die Fugger",
+1
+]
+],
+"occ": [
+[
+"finanz-t1_20230616_105653",
+1308,
+1315
+],
+[
+"finanz-t1_20230616_105700",
+111,
+117
+],
+[
+"finanz-t1_20230616_105736",
+57,
+64
+],
+[
+"finanz-t1_20230616_105736",
+130,
+137
+],
+[
+"finanz-t1_20230616_105736",
+204,
+210
+],
+[
+"finanz-t1_20230616_105736",
+486,
+492
+],
+[
+"finanz-t1_20230616_105736",
+675,
+681
+],
+[
+"finanz-t1_20230616_105736",
+1045,
+1051
+],
+[
+"finanz-t1_20230616_105746",
+441,
+464
+],
+[
+"finanz-t1_20230616_105746",
+748,
+758
+]
+]
+},
 "org-kloster-klingental": {
 "kind": "org",
 "name": "Kloster Klingental",
@@ -1874,81 +2269,6 @@
 ]
 ]
 },
-"org-zunft-zu-hausgenossen": {
-"kind": "org",
-"name": "Zunft zu Hausgenossen",
-"mentions": 10,
-"forms": [
-[
-"Husgenossen",
-4
-],
-[
-"Hußgenossen",
-4
-],
-[
-"Hus",
-1
-],
-[
-"Hausgenossen",
-1
-]
-],
-"occ": [
-[
-"g1-4-grandson_PXL_20260424_105031163",
-595,
-606
-],
-[
-"g1-4-lorraine_PXL_20260424_110117819",
-55,
-66
-],
-[
-"g1-4-lorraine_PXL_20260424_110822092",
-52,
-63
-],
-[
-"g1-5-7_IMG_0026",
-187,
-190
-],
-[
-"g1-5-7_IMG_0037",
-36,
-47
-],
-[
-"g1-5-7_IMG_0076",
-235,
-246
-],
-[
-"g1-5-7_IMG_0134",
-88,
-99
-],
-[
-"g1-5-7_IMG_0230",
-0,
-11
-],
-[
-"g1-5-7_IMG_0422",
-474,
-485
-],
-[
-"g1-5-7_IMG_0422",
-489,
-501
-]
-]
-},
 "org-zunft-zu-gerbern": {
 "kind": "org",
 "name": "Zunft zu Gerbern",
@@ -2015,64 +2335,154 @@
 ]
 ]
 },
-"org-fugger": {
+"org-zunft-zum-goldenen-stern": {
 "kind": "org",
-"name": "Fugger",
-"mentions": 8,
+"name": "Zunft zum Goldenen Stern",
+"mentions": 9,
 "forms": [
 [
-"Fugger",
-4
-],
-[
-"Fuggern",
+"Scherer",
 3
 ],
 [
-"fugger",
+"der scherer zunft",
+2
+],
+[
+"scherer zunft",
+1
+],
+[
+"Scher",
+1
+],
+[
+"die Scherer moller",
+1
+],
+[
+"scherer",
 1
 ]
 ],
 "occ": [
 [
-"finanz-t1_20230616_105653",
-1308,
-1315
+"g1-4-lorraine_PXL_20260424_111439888",
+316,
+329
 ],
 [
-"finanz-t1_20230616_105700",
-111,
-117
+"g1-5-7_IMG_0026",
+497,
+502
 ],
 [
-"finanz-t1_20230616_105736",
-57,
-64
+"g1-5-7_IMG_0037",
+254,
+261
 ],
 [
-"finanz-t1_20230616_105736",
-130,
-137
+"g1-5-7_IMG_0134",
+310,
+317
 ],
 [
-"finanz-t1_20230616_105736",
-204,
-210
+"g1-5-7_IMG_0172",
+252,
+270
 ],
 [
-"finanz-t1_20230616_105736",
-486,
-492
+"g1-5-7_IMG_0256",
+870,
+877
 ],
 [
-"finanz-t1_20230616_105736",
-675,
-681
+"g1-5-7_IMG_0339",
+219,
+236
 ],
 [
-"finanz-t1_20230616_105736",
-1045,
-1051
+"g1-5-7_IMG_0341",
+335,
+352
+],
+[
+"g1-5-7_IMG_0423",
+62,
+69
+]
+]
+},
+"org-gesellschaft-zum-rebhaus": {
+"kind": "org",
+"name": "Gesellschaft zum Rebhaus",
+"mentions": 8,
+"forms": [
+[
+"Zem Rebhuse",
+2
+],
+[
+"Zem Rebhuß",
+2
+],
+[
+"Rebluten über rin",
+1
+],
+[
+"zem Heren",
+1
+],
+[
+"reblüt",
+1
+],
+[
+"zem Rebhuß",
+1
+]
+],
+"occ": [
+[
+"g1-5-7_IMG_0037",
+369,
+380
+],
+[
+"g1-5-7_IMG_0078",
+143,
+153
+],
+[
+"g1-5-7_IMG_0134",
+424,
+435
+],
+[
+"g1-5-7_IMG_0172",
+373,
+390
+],
+[
+"g1-5-7_IMG_0172",
+404,
+413
+],
+[
+"g1-5-7_IMG_0203",
+575,
+581
+],
+[
+"g1-5-7_IMG_0234",
+0,
+10
+],
+[
+"g1-5-7_IMG_0423",
+169,
+179
 ]
 ]
 },
@@ -2197,66 +2607,6 @@
 "g1-5-7_IMG_0410",
 489,
 497
-]
-]
-},
-"org-zunft-zu-fischern": {
-"kind": "org",
-"name": "Zunft zu Fischern",
-"mentions": 7,
-"forms": [
-[
-"Vischer",
-4
-],
-[
-"vischern",
-1
-],
-[
-"fischer",
-1
-],
-[
-"Fischer",
-1
-]
-],
-"occ": [
-[
-"g1-4-lorraine_PXL_20260424_110546139",
-0,
-7
-],
-[
-"g1-4-lorraine_PXL_20260424_110546139",
-567,
-575
-],
-[
-"g1-4-lorraine_PXL_20260424_110911042",
-0,
-7
-],
-[
-"g1-5-7_IMG_0037",
-298,
-305
-],
-[
-"g1-5-7_IMG_0134",
-354,
-361
-],
-[
-"g1-5-7_IMG_0177",
-734,
-741
-],
-[
-"g1-5-7_IMG_0203",
-100,
-107
 ]
 ]
 },
@@ -2387,120 +2737,6 @@
 ]
 ]
 },
-"org-gesellschaft-zum-rebhaus": {
-"kind": "org",
-"name": "Gesellschaft zum Rebhaus",
-"mentions": 6,
-"forms": [
-[
-"Zem Rebhuse",
-2
-],
-[
-"Zem Rebhuß",
-2
-],
-[
-"zem Heren",
-1
-],
-[
-"zem Rebhuß",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0037",
-369,
-380
-],
-[
-"g1-5-7_IMG_0078",
-143,
-153
-],
-[
-"g1-5-7_IMG_0134",
-424,
-435
-],
-[
-"g1-5-7_IMG_0172",
-404,
-413
-],
-[
-"g1-5-7_IMG_0234",
-0,
-10
-],
-[
-"g1-5-7_IMG_0423",
-169,
-179
-]
-]
-},
-"org-kloster-st-clara": {
-"kind": "org",
-"name": "Kloster St. Clara",
-"mentions": 6,
-"forms": [
-[
-"Sant Clore",
-2
-],
-[
-"sannt Claren",
-1
-],
-[
-"sancte Clare",
-1
-],
-[
-"Sant Cloren",
-1
-],
-[
-"frouwen zuo sannt claren",
-1
-]
-],
-"occ": [
-[
-"g1-4-grandson_PXL_20260424_105859892",
-1736,
-1748
-],
-[
-"g1-4-grandson_PXL_20260424_105859892",
-1894,
-1906
-],
-[
-"g1-5-7_IMG_0038",
-24,
-34
-],
-[
-"g1-5-7_IMG_0118",
-636,
-647
-],
-[
-"g1-5-7_IMG_0135",
-222,
-232
-],
-[
-"g1-5-7_IMG_0279",
-242,
-266
-]
-]
-},
 "org-spital-basel": {
 "kind": "org",
 "name": "Spital Basel",
@@ -2560,165 +2796,98 @@
 ]
 ]
 },
-"org-kloster-st-klara": {
+"org-kloster-steinen": {
 "kind": "org",
-"name": "Kloster St. Klara",
+"name": "Kloster Steinen",
 "mentions": 5,
 "forms": [
 [
-"sant Cloren",
+"frowen an den Steinen",
+2
+],
+[
+"Steinen",
 1
 ],
 [
-"sant Kloren",
+"an den Steinen",
 1
 ],
 [
-"die frowen ze sant Kloren",
-1
-],
-[
-"den frowen zu Sannt Claren",
-1
-],
-[
-"Sant Klaren",
+"die Frowen an den Steinen",
 1
 ]
 ],
 "occ": [
 [
-"g1-5-7_IMG_0060",
-1465,
-1476
+"finanz-t1_20230616_105808",
+546,
+567
+],
+[
+"g1-5-7_IMG_0114",
+261,
+268
 ],
 [
 "g1-5-7_IMG_0170",
-170,
-181
+139,
+153
 ],
 [
 "g1-5-7_IMG_0172",
-177,
-202
+103,
+128
 ],
 [
-"g1-5-7_IMG_0269",
-237,
-263
-],
-[
-"g1-5-7_IMG_0274",
-100,
-111
+"g1-5-7_IMG_0310",
+286,
+307
 ]
 ]
 },
-"org-zunft-zu-scherern": {
+"org-gesellschaft-zum-seufzen-hohe-stube": {
 "kind": "org",
-"name": "Zunft zu Scherern",
-"mentions": 5,
+"name": "Gesellschaft zum Seufzen (Hohe Stube)",
+"mentions": 4,
 "forms": [
 [
-"scherer zunft",
+"geselschafft zum Suffzen",
 1
 ],
 [
-"Scher",
+"Zer herren",
 1
 ],
 [
-"Scherer",
+"der hohen Stuben zum Süffzen",
 1
 ],
 [
-"scherer",
-1
-],
-[
-"der scherer zunft",
+"der hohen stuben zem süffzen",
 1
 ]
 ],
 "occ": [
 [
-"g1-4-lorraine_PXL_20260424_111439888",
-316,
-329
-],
-[
-"g1-5-7_IMG_0026",
-497,
-502
+"finanz-t1_20230616_105815",
+517,
+541
 ],
 [
 "g1-5-7_IMG_0037",
-254,
-261
+337,
+347
 ],
 [
-"g1-5-7_IMG_0256",
-870,
-877
+"g1-5-7_IMG_0342",
+947,
+975
 ],
 [
-"g1-5-7_IMG_0341",
-335,
-352
-]
-]
-},
-"org-zunft-zu-schiffleuten": {
-"kind": "org",
-"name": "Zunft zu Schiffleuten",
-"mentions": 5,
-"forms": [
-[
-"Schiflut",
-1
-],
-[
-"Schiflüt",
-1
-],
-[
-"schiffleuten",
-1
-],
-[
-"Schifflutten Zunfft",
-1
-],
-[
-"Schifflut",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0037",
-289,
-297
-],
-[
-"g1-5-7_IMG_0134",
-345,
-353
-],
-[
-"g1-5-7_IMG_0159",
-651,
-663
-],
-[
-"g1-5-7_IMG_0353",
-41,
-60
-],
-[
-"g1-5-7_IMG_0423",
-84,
-93
+"g1-5-7_IMG_0343",
+206,
+234
 ]
 ]
 },
@@ -2759,48 +2928,44 @@
 ]
 ]
 },
-"org-kloster-steinen": {
+"org-siechenhaus-st-jakob": {
 "kind": "org",
-"name": "Kloster Steinen",
+"name": "Siechenhaus St. Jakob",
 "mentions": 4,
 "forms": [
 [
-"frowen an den Steinen",
+"Sant Jacop",
+2
+],
+[
+"Sant Jacob",
 1
 ],
 [
-"Steinen",
-1
-],
-[
-"an den Steinen",
-1
-],
-[
-"die Frowen an den Steinen",
+"spittal von Sant Jacob",
 1
 ]
 ],
 "occ": [
 [
-"finanz-t1_20230616_105808",
-546,
-567
+"g1-5-7_IMG_0038",
+56,
+66
 ],
 [
-"g1-5-7_IMG_0114",
-261,
-268
+"g1-5-7_IMG_0135",
+254,
+264
 ],
 [
 "g1-5-7_IMG_0170",
-139,
-153
+89,
+99
 ],
 [
 "g1-5-7_IMG_0172",
-103,
-128
+66,
+88
 ]
 ]
 },
@@ -2881,67 +3046,75 @@
 ]
 ]
 },
-"org-siechenhaus-st-jakob": {
+"org-gemeinde-waldenburg": {
 "kind": "org",
-"name": "Siechenhaus St. Jakob",
+"name": "Gemeinde Waldenburg",
 "mentions": 3,
 "forms": [
 [
-"Sant Jacop",
-2
+"den von Waldenburg",
+1
 ],
 [
-"Sant Jacob",
+"Waldemburg",
+1
+],
+[
+"die von Waldenburg",
 1
 ]
 ],
 "occ": [
 [
-"g1-5-7_IMG_0038",
-56,
-66
+"g1-5-7_IMG_0103",
+490,
+508
 ],
 [
-"g1-5-7_IMG_0135",
-254,
-264
+"g1-5-7_IMG_0134",
+472,
+482
 ],
 [
-"g1-5-7_IMG_0170",
-89,
-99
+"g1-5-7_IMG_0205",
+136,
+154
 ]
 ]
 },
-"org-zunft-zum-goldenen-stern": {
+"org-priorat-st-ulrich": {
 "kind": "org",
-"name": "Zunft zum Goldenen Stern",
+"name": "Priorat St. Ulrich",
 "mentions": 3,
 "forms": [
 [
-"Scherer",
-2
+"Sant Ulrich",
+1
 ],
 [
-"der scherer zunft",
+"gotzhuß Sant Ulrich",
+1
+],
+[
+"prior Sand Ulrich",
 1
 ]
 ],
 "occ": [
 [
-"g1-5-7_IMG_0134",
-310,
-317
+"finanz-t1_20230616_105834",
+23,
+34
 ],
 [
-"g1-5-7_IMG_0339",
-219,
-236
+"finanz-t1_20230616_105834",
+77,
+96
 ],
 [
-"g1-5-7_IMG_0423",
-62,
-69
+"g1-5-7_IMG_0144",
+487,
+504
 ]
 ]
 },
@@ -2968,57 +3141,53 @@
 ]
 ]
 },
-"org-fugger-handelsgesellschaft-augsburg": {
+"org-gemeinde-farnsburg": {
 "kind": "org",
-"name": "Fugger (Handelsgesellschaft Augsburg)",
+"name": "Gemeinde Farnsburg",
 "mentions": 2,
 "forms": [
 [
-"die Fugger von Ougspurg",
+"die von Varnsperg",
 1
 ],
 [
-"die Fugger",
+"die fon Farnsburg",
 1
 ]
 ],
 "occ": [
 [
-"finanz-t1_20230616_105746",
-441,
-464
+"g1-4-grandson_PXL_20260424_105608520",
+1132,
+1149
 ],
 [
-"finanz-t1_20230616_105746",
-748,
-758
+"g1-5-7_IMG_0202",
+742,
+759
 ]
 ]
 },
-"org-gemeinde-waldenburg": {
+"org-gemeinde-homburg": {
 "kind": "org",
-"name": "Gemeinde Waldenburg",
+"name": "Gemeinde Homburg",
 "mentions": 2,
 "forms": [
 [
-"den von Waldenburg",
-1
-],
-[
-"die von Waldenburg",
-1
+"die von Homburg",
+2
 ]
 ],
 "occ": [
 [
-"g1-5-7_IMG_0103",
-490,
-508
+"g1-4-grandson_PXL_20260424_104942712",
+1417,
+1432
 ],
 [
 "g1-5-7_IMG_0205",
-136,
-154
+440,
+455
 ]
 ]
 },
@@ -3042,33 +3211,6 @@
 "g1-5-7_IMG_0135",
 280,
 290
-]
-]
-},
-"org-st-ulrich-basel": {
-"kind": "org",
-"name": "St. Ulrich (Basel)",
-"mentions": 2,
-"forms": [
-[
-"Sant Ulrich",
-1
-],
-[
-"gotzhuß Sant Ulrich",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_105834",
-23,
-34
-],
-[
-"finanz-t1_20230616_105834",
-77,
-96
 ]
 ]
 },
@@ -3099,39 +3241,30 @@
 ]
 ]
 },
-"org-amt-farnsburg": {
+"org-stift-jung-st-peter-strassburg": {
 "kind": "org",
-"name": "Amt Farnsburg",
-"mentions": 1,
+"name": "Stift Jung-St. Peter Strassburg",
+"mentions": 2,
 "forms": [
 [
-"die fon Farnsburg",
+"herren zum Jungen Sant Peter zu Straßburg",
+1
+],
+[
+"herren zuo dem Jungen Sannt peter zuo Straßburg",
 1
 ]
 ],
 "occ": [
 [
-"g1-5-7_IMG_0202",
-742,
-759
-]
-]
-},
-"org-amt-waldenburg": {
-"kind": "org",
-"name": "Amt Waldenburg",
-"mentions": 1,
-"forms": [
-[
-"Waldemburg",
-1
-]
+"finanz-t1_20230616_105535",
+1024,
+1065
 ],
-"occ": [
 [
-"g1-5-7_IMG_0134",
-472,
-482
+"finanz-t1_20230616_105700",
+856,
+903
 ]
 ]
 },
@@ -3225,24 +3358,6 @@
 ]
 ]
 },
-"org-gemeinde-farnsburg": {
-"kind": "org",
-"name": "Gemeinde Farnsburg",
-"mentions": 1,
-"forms": [
-[
-"die von Varnsperg",
-1
-]
-],
-"occ": [
-[
-"g1-4-grandson_PXL_20260424_105608520",
-1132,
-1149
-]
-]
-},
 "org-gemeinde-farsperg": {
 "kind": "org",
 "name": "Gemeinde Farsperg",
@@ -3258,24 +3373,6 @@
 "g1-5-7_IMG_0083",
 605,
 623
-]
-]
-},
-"org-gemeinde-homburg": {
-"kind": "org",
-"name": "Gemeinde Homburg",
-"mentions": 1,
-"forms": [
-[
-"die von Homburg",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0205",
-440,
-455
 ]
 ]
 },
@@ -3369,24 +3466,6 @@
 ]
 ]
 },
-"org-gesellschaft-der-rebleute-kleinbasel": {
-"kind": "org",
-"name": "Gesellschaft der Rebleute (Kleinbasel)",
-"mentions": 1,
-"forms": [
-[
-"reblüt",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0203",
-575,
-581
-]
-]
-},
 "org-gesellschaft-zum-baren": {
 "kind": "org",
 "name": "Gesellschaft zum Bären",
@@ -3402,96 +3481,6 @@
 "g1-5-7_IMG_0203",
 597,
 606
-]
-]
-},
-"org-gesellschaft-zum-seufzen-hohe-stube": {
-"kind": "org",
-"name": "Gesellschaft zum Seufzen (Hohe Stube)",
-"mentions": 1,
-"forms": [
-[
-"der hohen Stuben zum Süffzen",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0342",
-947,
-975
-]
-]
-},
-"org-gesellschaft-zum-sufzen": {
-"kind": "org",
-"name": "Gesellschaft zum Sufzen",
-"mentions": 1,
-"forms": [
-[
-"geselschafft zum Suffzen",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_105815",
-517,
-541
-]
-]
-},
-"org-gesellschaft-zur-hohen-stube": {
-"kind": "org",
-"name": "Gesellschaft zur Hohen Stube",
-"mentions": 1,
-"forms": [
-[
-"Zer herren",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0037",
-337,
-347
-]
-]
-},
-"org-herrschaft-homburg": {
-"kind": "org",
-"name": "Herrschaft Homburg",
-"mentions": 1,
-"forms": [
-[
-"die von Homburg",
-1
-]
-],
-"occ": [
-[
-"g1-4-grandson_PXL_20260424_104942712",
-1417,
-1432
-]
-]
-},
-"org-hohe-stube-zum-seufzen": {
-"kind": "org",
-"name": "Hohe Stube zum Seufzen",
-"mentions": 1,
-"forms": [
-[
-"der hohen stuben zem süffzen",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0343",
-206,
-234
 ]
 ]
 },
@@ -3531,24 +3520,6 @@
 ]
 ]
 },
-"org-kleinbasler-rebleute": {
-"kind": "org",
-"name": "Kleinbasler Rebleute",
-"mentions": 1,
-"forms": [
-[
-"Rebluten über rin",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0172",
-373,
-390
-]
-]
-},
 "org-kloster-schontal": {
 "kind": "org",
 "name": "Kloster Schöntal",
@@ -3585,42 +3556,6 @@
 ]
 ]
 },
-"org-kloster-an-den-steinen": {
-"kind": "org",
-"name": "Kloster an den Steinen",
-"mentions": 1,
-"forms": [
-[
-"frowen an den Steinen",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0310",
-286,
-307
-]
-]
-},
-"org-kramer": {
-"kind": "org",
-"name": "Krämer",
-"mentions": 1,
-"forms": [
-[
-"Cremer",
-1
-]
-],
-"occ": [
-[
-"g1-4-lorraine_PXL_20260424_110836951",
-0,
-6
-]
-]
-},
 "org-predigerkloster-solothurn": {
 "kind": "org",
 "name": "Predigerkloster Solothurn",
@@ -3636,24 +3571,6 @@
 "g1-5-7_IMG_0113",
 644,
 652
-]
-]
-},
-"org-priorat-st-ulrich": {
-"kind": "org",
-"name": "Priorat St. Ulrich",
-"mentions": 1,
-"forms": [
-[
-"prior Sand Ulrich",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0144",
-487,
-504
 ]
 ]
 },
@@ -3708,24 +3625,6 @@
 "g1-5-7_IMG_0342",
 720,
 725
-]
-]
-},
-"org-siechenhaus-st-jakob-an-der-birs": {
-"kind": "org",
-"name": "Siechenhaus St. Jakob an der Birs",
-"mentions": 1,
-"forms": [
-[
-"spittal von Sant Jacob",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0172",
-66,
-88
 ]
 ]
 },
@@ -3819,78 +3718,6 @@
 ]
 ]
 },
-"org-stift-jung-sankt-peter-strassburg": {
-"kind": "org",
-"name": "Stift Jung-Sankt-Peter Strassburg",
-"mentions": 1,
-"forms": [
-[
-"herren zum Jungen Sant Peter zu Straßburg",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_105535",
-1024,
-1065
-]
-]
-},
-"org-stift-jung-st-peter-strassburg": {
-"kind": "org",
-"name": "Stift Jung-St. Peter Strassburg",
-"mentions": 1,
-"forms": [
-[
-"herren zuo dem Jungen Sannt peter zuo Straßburg",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_105700",
-856,
-903
-]
-]
-},
-"org-unterwaldner": {
-"kind": "org",
-"name": "Unterwaldner",
-"mentions": 1,
-"forms": [
-[
-"Underwalder",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0387",
-4,
-15
-]
-]
-},
-"org-vasnis": {
-"kind": "org",
-"name": "Vasnis",
-"mentions": 1,
-"forms": [
-[
-"Vasnis",
-1
-]
-],
-"occ": [
-[
-"g1-4-lorraine_PXL_20260424_110900118",
-164,
-170
-]
-]
-},
 "org-werleute": {
 "kind": "org",
 "name": "Werleute",
@@ -3909,24 +3736,6 @@
 ]
 ]
 },
-"org-zunft-zu-schiffleuten-und-fischern": {
-"kind": "org",
-"name": "Zunft zu Schiffleuten und Fischern",
-"mentions": 1,
-"forms": [
-[
-"die Schüfflüt und Fischer",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0172",
-574,
-599
-]
-]
-},
 "org-zunft-zum-blumen": {
 "kind": "org",
 "name": "Zunft zum Blumen",
@@ -3942,42 +3751,6 @@
 "g1-4-lorraine_PXL_20260424_111810231",
 12,
 23
-]
-]
-},
-"org-zunft-zum-baren": {
-"kind": "org",
-"name": "Zunft zum Bären",
-"mentions": 1,
-"forms": [
-[
-"zem Beren",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0173",
-123,
-132
-]
-]
-},
-"org-zunft-zum-goldenen-stern-scherer-und-maler": {
-"kind": "org",
-"name": "Zunft zum Goldenen Stern (Scherer und Maler)",
-"mentions": 1,
-"forms": [
-[
-"die Scherer moller",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0172",
-252,
-270
 ]
 ]
 },

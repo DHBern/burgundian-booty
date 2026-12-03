@@ -558,3 +558,9 @@ a.tile:hover { border-color: var(--ink); }
 path.lf-place.ly { stroke: var(--loot2); fill: var(--loot2); }
 #maplayers .seg { flex-wrap: wrap; }
 @media (max-width: 640px) { .hbr, .hb.wide .hbr { grid-template-columns: minmax(0, 1fr) auto; } .hbr .hbb { grid-column: 1 / -1; grid-row: 2; } .hbl { white-space: normal; } }
+.sbar #lq { flex: 1 1 320px; min-width: 0; padding: 8px 10px; font: inherit; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.leaflet-tile-pane { filter: grayscale(.8) opacity(.75); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .leaflet-tile-pane { filter: grayscale(.8) invert(1) brightness(.8) contrast(.9); } }
+:root[data-theme="dark"] .leaflet-tile-pane { filter: grayscale(.8) invert(1) brightness(.8) contrast(.9); }
+.search > section { min-width: 0; }
+@media (max-width: 640px) { .tiles { grid-template-columns: 1fr 1fr; } .tile b { font-size: 1.1rem; } .grp select { max-width: 60vw; } }

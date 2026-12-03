@@ -1,0 +1,738 @@
+[
+{
+"d": "g1-7_grandson-grieb",
+"n": 3,
+"l": 42,
+"sum": 2672.0,
+"calc": 2684.0,
+"off": 0.0045
+},
+{
+"d": "g1-7_grandson-grieb",
+"n": 13,
+"l": 28,
+"sum": 6460.0,
+"calc": 6466.0,
+"off": 0.0009
+},
+{
+"d": "g1-7_grandson-grieb",
+"n": 14,
+"l": 14,
+"sum": 89520.0,
+"calc": 92400.0,
+"off": 0.0322
+},
+{
+"d": "g1-7_grandson-fuhrleute",
+"n": 8,
+"l": 19,
+"sum": 2693.0,
+"calc": 2813.0,
+"off": 0.0446
+},
+{
+"d": "g1-7_grandson-fuhrleute",
+"n": 9,
+"l": 9,
+"sum": 13920.0,
+"calc": 253920.0,
+"off": 17.2414
+},
+{
+"d": "g1-7_abschrift-neuss",
+"n": 5,
+"l": 10,
+"sum": 18288.0,
+"calc": 18360.0,
+"off": 0.0039
+},
+{
+"d": "g1-7_abschrift-neuss",
+"n": 5,
+"l": 12,
+"sum": 18112.0,
+"calc": 300.0,
+"off": 0.9834
+},
+{
+"d": "g1-7_abschrift-neuss",
+"n": 9,
+"l": 3,
+"sum": 365304.0,
+"calc": 42794.7,
+"off": 0.8829
+},
+{
+"d": "g1-7_abschrift-pontarlier",
+"n": 6,
+"l": 20,
+"sum": 3372.0,
+"calc": 3372.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-waadt",
+"n": 41,
+"l": 12,
+"sum": 4800.0,
+"calc": 4800.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 6,
+"l": 18,
+"sum": 7403.0,
+"calc": 7385.0,
+"off": 0.0024
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 9,
+"l": 13,
+"sum": 46030.0,
+"calc": 37016.0,
+"off": 0.1958
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 10,
+"l": 11,
+"sum": 19726.0,
+"calc": 17891.0,
+"off": 0.093
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 11,
+"l": 20,
+"sum": 23614.0,
+"calc": 23611.0,
+"off": 0.0001
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 12,
+"l": 24,
+"sum": 99233.0,
+"calc": 99287.0,
+"off": 0.0005
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 30,
+"l": 17,
+"sum": 217552.0,
+"calc": 222318.0,
+"off": 0.0219
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 49,
+"l": 10,
+"sum": 557856.0,
+"calc": 158654.0,
+"off": 0.7156
+},
+{
+"d": "g1-7_abschrift-blamont",
+"n": 49,
+"l": 15,
+"sum": 126998.0,
+"calc": 186432.0,
+"off": 0.468
+},
+{
+"d": "g1-7_abschrift-herbst",
+"n": 5,
+"l": 21,
+"sum": 150348.0,
+"calc": 165097.0,
+"off": 0.0981
+},
+{
+"d": "g1-7_abschrift-herbst",
+"n": 6,
+"l": 17,
+"sum": 3787.0,
+"calc": 3888.0,
+"off": 0.0267
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 4,
+"l": 10,
+"sum": 91342.0,
+"calc": 97768.0,
+"off": 0.0704
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 8,
+"l": 7,
+"sum": 41325.0,
+"calc": 23760.0,
+"off": 0.425
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 11,
+"l": 8,
+"sum": 337866.0,
+"calc": 152116.0,
+"off": 0.5498
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 14,
+"l": 8,
+"sum": 2902.0,
+"calc": 2796.0,
+"off": 0.0365
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 14,
+"l": 16,
+"sum": 266232.0,
+"calc": 258036.0,
+"off": 0.0308
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 15,
+"l": 22,
+"sum": 4798.0,
+"calc": 4779.7,
+"off": 0.0038
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 16,
+"l": 23,
+"sum": 3468.0,
+"calc": 3468.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 17,
+"l": 20,
+"sum": 6576.0,
+"calc": 6576.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 18,
+"l": 20,
+"sum": 4296.0,
+"calc": 4296.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 19,
+"l": 20,
+"sum": 7108.0,
+"calc": 7114.0,
+"off": 0.0008
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 20,
+"l": 24,
+"sum": 6844.0,
+"calc": 6788.0,
+"off": 0.0082
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 21,
+"l": 25,
+"sum": 4552.0,
+"calc": 4552.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 22,
+"l": 23,
+"sum": 4442.0,
+"calc": 4442.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 23,
+"l": 24,
+"sum": 3713.0,
+"calc": 3713.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 24,
+"l": 23,
+"sum": 8964.0,
+"calc": 8964.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 25,
+"l": 22,
+"sum": 2541.0,
+"calc": 2480.0,
+"off": 0.024
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 26,
+"l": 22,
+"sum": 2831.0,
+"calc": 2831.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 27,
+"l": 22,
+"sum": 2345.0,
+"calc": 2585.0,
+"off": 0.1023
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 28,
+"l": 18,
+"sum": 1633.0,
+"calc": 1605.5,
+"off": 0.0168
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 29,
+"l": 21,
+"sum": 15080.0,
+"calc": 15097.0,
+"off": 0.0011
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 30,
+"l": 21,
+"sum": 13912.0,
+"calc": 13912.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 31,
+"l": 20,
+"sum": 3708.0,
+"calc": 3720.0,
+"off": 0.0032
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 32,
+"l": 10,
+"sum": 89520.0,
+"calc": 92400.0,
+"off": 0.0322
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 32,
+"l": 14,
+"sum": 231708.0,
+"calc": 8508.0,
+"off": 0.9633
+},
+{
+"d": "g1-7_abschrift-grandson",
+"n": 44,
+"l": 12,
+"sum": 134532.0,
+"calc": 15432.4,
+"off": 0.8853
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 20,
+"l": 11,
+"sum": 232105.0,
+"calc": 140891.0,
+"off": 0.393
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 20,
+"l": 22,
+"sum": 240000.0,
+"calc": 240000.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 22,
+"l": 16,
+"sum": 26388.0,
+"calc": 71313.0,
+"off": 1.7025
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 22,
+"l": 23,
+"sum": 241158.0,
+"calc": 12518.0,
+"off": 0.9481
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 32,
+"l": 17,
+"sum": 26544.0,
+"calc": 26556.0,
+"off": 0.0005
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 33,
+"l": 6,
+"sum": 244190.0,
+"calc": 244190.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 34,
+"l": 8,
+"sum": 256240.0,
+"calc": 253720.0,
+"off": 0.0098
+},
+{
+"d": "g1-7_abschrift-murten",
+"n": 36,
+"l": 17,
+"sum": 5280.0,
+"calc": 6540.0,
+"off": 0.2386
+},
+{
+"d": "g1-7_abschrift-roedel",
+"n": 3,
+"l": 6,
+"sum": 2162.0,
+"calc": 2167.0,
+"off": 0.0023
+},
+{
+"d": "g1-7_abschrift-diebolt",
+"n": 4,
+"l": 8,
+"sum": 26160.0,
+"calc": 29301.0,
+"off": 0.1201
+},
+{
+"d": "g1-7_abschrift-diebolt",
+"n": 5,
+"l": 8,
+"sum": 53203.0,
+"calc": 54163.0,
+"off": 0.018
+},
+{
+"d": "g1-7_abschrift-alt",
+"n": 11,
+"l": 3,
+"sum": 129037.0,
+"calc": 23215.0,
+"off": 0.8201
+},
+{
+"d": "g1-7_abschrift-alt",
+"n": 11,
+"l": 20,
+"sum": 3780.0,
+"calc": 3804.0,
+"off": 0.0063
+},
+{
+"d": "g1-7_abschrift-alt",
+"n": 12,
+"l": 5,
+"sum": 4458.0,
+"calc": 4458.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-zschan",
+"n": 3,
+"l": 16,
+"sum": 9008.0,
+"calc": 10650.0,
+"off": 0.1823
+},
+{
+"d": "g1-7_abschrift-zschan",
+"n": 5,
+"l": 21,
+"sum": 7800.0,
+"calc": 11700.0,
+"off": 0.5
+},
+{
+"d": "g1-7_abschrift-zschan",
+"n": 6,
+"l": 11,
+"sum": 7200.0,
+"calc": 8400.0,
+"off": 0.1667
+},
+{
+"d": "g1-7_abschrift-stallmiete",
+"n": 1,
+"l": 13,
+"sum": 190050.0,
+"calc": 598.6,
+"off": 0.9969
+},
+{
+"d": "g1-7_abschrift-stallmiete",
+"n": 3,
+"l": 9,
+"sum": 120000.0,
+"calc": 120900.0,
+"off": 0.0075
+},
+{
+"d": "g1-7_abschrift-stallmiete",
+"n": 5,
+"l": 6,
+"sum": 10562.0,
+"calc": 11188.3,
+"off": 0.0593
+},
+{
+"d": "g1-7_abschrift-stallmiete",
+"n": 5,
+"l": 10,
+"sum": 3108.0,
+"calc": 168.0,
+"off": 0.9459
+},
+{
+"d": "g1-7_abschrift-banner",
+"n": 2,
+"l": 7,
+"sum": 257632.0,
+"calc": 24840.0,
+"off": 0.9036
+},
+{
+"d": "g1-7_abschrift-banner",
+"n": 3,
+"l": 9,
+"sum": 324.0,
+"calc": 1572.0,
+"off": 3.8519
+},
+{
+"d": "g1-7_abschrift-banner",
+"n": 4,
+"l": 19,
+"sum": 8760.0,
+"calc": 8747.0,
+"off": 0.0015
+},
+{
+"d": "g1-7_abschrift-landshut",
+"n": 1,
+"l": 22,
+"sum": 4969.0,
+"calc": 5067.0,
+"off": 0.0197
+},
+{
+"d": "g1-7_abschrift-landshut",
+"n": 2,
+"l": 18,
+"sum": 14805.0,
+"calc": 12825.0,
+"off": 0.1337
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 10,
+"l": 15,
+"sum": 186368.0,
+"calc": 192268.0,
+"off": 0.0317
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 12,
+"l": 21,
+"sum": 193798.0,
+"calc": 193959.0,
+"off": 0.0008
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 14,
+"l": 19,
+"sum": 57840.0,
+"calc": 58104.0,
+"off": 0.0046
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 15,
+"l": 3,
+"sum": 116391.0,
+"calc": 71881.0,
+"off": 0.3824
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 15,
+"l": 12,
+"sum": 23724.0,
+"calc": 24043.0,
+"off": 0.0134
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 16,
+"l": 10,
+"sum": 10284.0,
+"calc": 10319.0,
+"off": 0.0034
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 17,
+"l": 29,
+"sum": 13581.0,
+"calc": 13448.0,
+"off": 0.0098
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 18,
+"l": 25,
+"sum": 61104.0,
+"calc": 452394.0,
+"off": 6.4037
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 19,
+"l": 19,
+"sum": 407799.0,
+"calc": 284385.0,
+"off": 0.3026
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 20,
+"l": 22,
+"sum": 24936.2,
+"calc": 24671.2,
+"off": 0.0106
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 21,
+"l": 39,
+"sum": 42366.0,
+"calc": 50420.0,
+"off": 0.1901
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 23,
+"l": 11,
+"sum": 7504.0,
+"calc": 7516.0,
+"off": 0.0016
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 24,
+"l": 1,
+"sum": 2904.0,
+"calc": 2904.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 24,
+"l": 5,
+"sum": 21182.0,
+"calc": 19502.0,
+"off": 0.0793
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 25,
+"l": 13,
+"sum": 12420.0,
+"calc": 11465.0,
+"off": 0.0769
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 27,
+"l": 4,
+"sum": 2989.0,
+"calc": 5497.0,
+"off": 0.8391
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 28,
+"l": 1,
+"sum": 2548.0,
+"calc": 3712.0,
+"off": 0.4568
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 32,
+"l": 9,
+"sum": 19502.0,
+"calc": 16658.0,
+"off": 0.1458
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 35,
+"l": 20,
+"sum": 9552.0,
+"calc": 9492.0,
+"off": 0.0063
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 36,
+"l": 23,
+"sum": 2100.0,
+"calc": 2100.0,
+"off": 0.0
+},
+{
+"d": "g1-7_abschrift-nancy",
+"n": 37,
+"l": 22,
+"sum": 6300.0,
+"calc": 7777.8,
+"off": 0.2346
+}
+]

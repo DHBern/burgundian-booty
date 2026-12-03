@@ -31,6 +31,10 @@ Auf 42 Originalaufnahmen mit vollständiger Abschrift weicht Claude Opus im Medi
 
 Vorbehalte: Die Abschrift gleicht die Schreibung teils an («Solothurn» statt «Solotorn»), die Werte der besten Modelle liegen darum eher zu hoch. Den Text der Abschrift hat selbst Claude Opus gelesen, das kann dieses Modell leicht begünstigen. `docs/test/referenz_nachgezogen` ist am Original nachgezogen, ebenfalls mit Claude Opus, und taugt darum nicht zum Vergleich der Modelle. kraken und TrOCR lösen Abkürzungen nicht auf und schneiden auch deshalb schlechter ab.
 
+## Werkbank «Liquid Loot»
+
+`#/loot`: Geldposten, Beute und Leute suchen, filtern, gruppieren, zusammenzählen und als CSV ausgeben. Jeder Eintrag verweist auf seine Zeile. Die Einträge hat ein Sprachmodell gezogen, niemand hat sie einzeln geprüft. Zwei Gegenproben: Von 92 Summen der Schreiber treffen die Posten 39 auf 1 % und 53 auf 5 % genau; das Fugger-Register schliesst mit 39'623 Gulden Einnahmen, die Posten ergeben 39'624. In einer Zufallsstichprobe von 72 Einträgen, mit der Lesung verglichen, stimmte bei allen 30 Geldposten der Betrag; Zweck und Objektart sind Einordnungen des Modells und anfechtbar.
+
 ## Aufbau
 
 | Pfad | Inhalt |
@@ -41,6 +45,10 @@ Vorbehalte: Die Abschrift gleicht die Schreibung teils an («Solothurn» statt �
 | `data/sections.json` | Original ↔ Abschnitt der Abschrift (`scripts/sections.py`) |
 | `readings/*.jsonl` | eine Zeile pro Aufnahme und Leser; `lines.jsonl` die Zeilen im Bild (`scripts/kraken_lines.py`) |
 | `regests/drafts.jsonl` | Überschrift und Regest pro Dokument (`scripts/regest.py`) |
+| `entities/claude-opus-5-5.jsonl` | Personen, Orte, Körperschaften, Daten in jeder Lesung (`scripts/ner.py`, Job `ops/ner_job.sh`), Format wie bei den Missiven |
+| `registers/` | Register (`scripts/register.py`); von Hand: `person_names.json` (HLS), `org_names.json`; Koordinaten: `scripts/geocode_places.py` |
+| `economy/claude-opus-5-5.jsonl` | Geldposten, Beutestücke, Mannschaft (`scripts/economy.py`, Job `ops/economy_job.sh`) |
+| `economy/economy.json`, `economy/sums.json` | aufbereitet für die Werkbank, Prüfung gegen die Summen der Schreiber (`scripts/build_economy.py`, Beträge: `scripts/amounts.py`); von Hand: `economy/corrections.json` |
 | `prompts/stabs_page_v1.md` | Anweisung an die Modelle |
 | `docs/test/` | Lesungen und Referenzen des Modelltests |
 | `site/` | der Viewer; `scripts/build_site.py` baut `site/data/` |

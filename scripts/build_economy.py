@@ -45,6 +45,10 @@ def campaign(d):
 
 
 GRANDSON_SLIPS = {11, 13, 15, 16, *range(19, 31)}   # notes by the guilds: where they name a place it is Grandson, Nidau or the wagenburg, never Lorraine
+# documents that stand as a whole for one group: used where the extraction found no heading
+WHOLE = {"g1-4_04": ("Amt Münchenstein und Muttenz", "Amt"), "g1-4_05": ("Amt Münchenstein und Muttenz", "Amt"), "g1-4_12": ("Amt Münchenstein und Muttenz", "Amt"), "g1-4_16": ("Brotbecken", "Zunft"), "g1-4_19": ("Weinleute", "Zunft"), "g1-4_21": ("Metzger", "Zunft"),
+         "g1-4_22": ("Weber", "Zunft"), "g1-4_23": ("Schneider und Kürschner", "Zunft"), "g1-4_24": ("Scherer, Maler, Sattler", "Zunft"), "g1-4_25": ("Krämer (Safran)", "Zunft"), "g1-4_26": ("Schmiede", "Zunft"), "g1-4_27": ("Schmiede", "Zunft"), "g1-4_28": ("Gartner", "Zunft"),
+         "g1-4_29": ("Schuhmacher und Gerber", "Zunft"), "g1-4_30": ("Zimmerleute und Maurer", "Zunft"), "g1-7_grandson-muenchenstein": ("Amt Münchenstein und Muttenz", "Amt")}
 clean = lambda t: "\n".join(l.rstrip() for l in (t or "").splitlines() if l.strip())
 D = json.loads((ROOT / "data/documents.json").read_text(encoding="utf-8"))["documents"]
 PH = {p["key"]: p for p in json.loads((ROOT / "data/photographs.json").read_text(encoding="utf-8"))}
@@ -89,7 +93,7 @@ from register_keys import person_key  # noqa: E402
 PERS = json.loads((ROOT / "registers/persons.json").read_text(encoding="utf-8"))["entries"] if (ROOT / "registers/persons.json").exists() else {}
 BYKEY = {person_key(e["name"]): i for i, e in PERS.items() if not e.get("one")}
 PLACES = json.loads((ROOT / "registers/place_names.json").read_text(encoding="utf-8")) if (ROOT / "registers/place_names.json").exists() else {}
-ORT = lambda s: (lambda c: "" if c.get("drop") else c.get("name") or s.rstrip("?").strip())(PLACES.get(s) or PLACES.get(s.rstrip("?").strip()) or {})
+ORT = lambda s, camp="": "Bergart (wohl Baccarat)" if camp == "nancy" and s.startswith("Bergheim") else (lambda c: "" if c.get("drop") else c.get("name") or s.rstrip("?").strip())(PLACES.get(s) or PLACES.get(s.rstrip("?").strip()) or {})
 
 
 def num(l, n):
@@ -102,11 +106,12 @@ def num(l, n):
 def rec(kind, r, d, i, k, c):
     n = len(clean(RAW.get(k, "")).split("\n")); l = num(r.get("l"), n); s = lambda f: str(r.get(f) or "").strip()
     o = {"d": d["id"], "n": i + 1, "l": l, "c": c}
-    if r.get("x"):
-        o["x"] = 1
+    line = clean(RAW.get(k, "")).split("\n")[l - 1]
+    if r.get("x") or (line.startswith("[[") and line.endswith("]]") and line.count("[[") == 1):
+        o["x"] = 1          # struck out by the scribe
     for f in ("wer", "ort"):
         if s(f):
-            o[f] = ORT(s(f)) if f == "ort" else s(f)
+            o[f] = ORT(s(f), c) if f == "ort" else s(f)
     p = BYKEY.get(person_key(s("wer"))) if s("wer") else None
     if p:
         o["p"] = p
@@ -126,30 +131,48 @@ def rec(kind, r, d, i, k, c):
     else:
         for f, g in (("gr", "g"), ("ga", "ga"), ("fkt", "f"), ("fuer", "fuer"), ("her", "her")):
             if s(f):
-                o[g] = ORT(s(f)) if f == "her" else s(f)
+                o[g] = ORT(s(f), c) if f == "her" else s(f)
+        if not o.get("g") and d["id"] in WHOLE and not re.match(r"(Junker|Herr|Amtmann|Ritter|Vogt)", o.get("f", "")):
+            o["g"], o["ga"] = WHOLE[d["id"]]
     return o
 
 
+FIX = {(x["d"], x["n"], x["l"], x["f"]): x["set"] for x in json.loads((ROOT / "economy/corrections.json").read_text(encoding="utf-8"))}   # by hand, each with its reason
 OUT, left = {"geld": [], "beute": [], "leute": []}, collections.Counter(); sums = []
 for d in D:
-    c = campaign(d["id"]); run = {"d": 0.0, "n": 0}; since, pages = 0.0, []
-    rate = next(x["rate"] for x in CAMP if x["id"] == c); entries = []
+    c = campaign(d["id"])
+    rate = next(x["rate"] for x in CAMP if x["id"] == c); led = []
     for i, k in enumerate(d["pages"]):
         for kind in OUT:
             for r in E.get(k, {}).get(kind, []):
                 o = rec(kind, r, d, i, k, c)
                 if is_dup(k, o["l"]):
                     left[kind] += 1; continue
+                o.update(FIX.get((d["id"], i + 1, o["l"], kind), {}))
                 OUT[kind].append(o)
                 if kind == "geld" and d["id"].startswith("g1-7") and not o.get("x"):
-                    v = o.get("v") or {}; amt = v.get("d", 0) + v.get("gulden", 0) * rate
-                    if o["t"] == "summe":
-                        cand = [since, sum(pages) + since] + [sum(pages[-m:]) + since for m in range(1, len(pages) + 1)]
-                        if amt and v.get("d") is not None and any(cand):
-                            b = min(cand, key=lambda x: abs(x - amt)); sums.append({"d": d["id"], "n": i + 1, "l": o["l"], "sum": amt, "calc": round(b, 1), "off": round(abs(b - amt) / amt, 4)})
-                        pages.append(amt or since); since = 0.0
-                    else:
-                        since += amt
+                    v = o.get("v") or {}
+                    led.append((i, o["l"], o["t"], v.get("d", 0) + v.get("gulden", 0) * rate + v.get("plappart", 0) * rate / 29, o))
+    # the scribe's sums: a sum closes a block that begins after the last sum, at a section number or at the top of a photograph
+    heads = {(i, n) for i, k in enumerate(d["pages"]) for n, l in enumerate(clean(RAW.get(k, "")).split("\n"), 1) if re.fullmatch(r"\W*(?:[IVX]{1,4}\W+)?\d{1,2}\W*", l)}
+    for j, (i, l, t, amt, o) in enumerate(led):
+        if t != "summe" or not amt or "d" not in (o.get("v") or {}):
+            continue
+        tot, best, closed = collections.Counter(), None, 0
+        for m in range(j - 1, -1, -1):
+            i2, l2, t2, a2, _ = led[m]
+            if t2 == "summe":
+                if tot and not closed:
+                    best = min([*([best] if best else []), *((abs(x - amt), x) for x in (tot["aus"], tot["ein"], tot["aus"] + tot["ein"]) if x)], default=None)
+                closed = 1; break
+            tot[t2] += a2
+            i3, l3 = led[m - 1][:2] if m else (-1, 0)
+            if i3 != i2 or any((i2, h) in heads for h in range(l3 + 1, l2 + 1)) or not m:
+                best = min([*([best] if best else []), *((abs(x - amt), x) for x in (tot["aus"], tot["ein"], tot["aus"] + tot["ein"]) if x)], default=None)
+            if i - i2 > 3:
+                break
+        if best and tot:
+            sums.append({"d": d["id"], "n": i + 1, "l": l, "sum": round(amt, 1), "calc": round(best[1], 1), "off": round(best[0] / amt, 4)})
 # the guild of who holds a piece: from the lists, same document first, else the only group the name stands under in that campaign
 grp = collections.defaultdict(collections.Counter)
 for r in OUT["leute"]:

@@ -14,6 +14,8 @@ def roman(w):
     w = w.lower().replace("ÿ", "ij").replace("y", "ij")
     if not w or not re.fullmatch(r"[ijvxlcm]+", w):
         return None
+    if w == "xc":
+        return 90
     m = re.fullmatch(r"([ijvxl]+)(m|c)", w)      # a superscript c or m multiplies: iijc, xlm
     if m:
         return roman(m[1]) * ROM[m[2]]
@@ -32,37 +34,53 @@ def roman(w):
     return t
 
 
-UNIT = [("lib", r"libr?|lb|℔|pfund|pf|lip|pfd"), ("ß", r"ß|sch(?:illing)?|sol|s"), ("d", r"d|₰|dn|pfennig|pfenning|phenning|den"), ("gulden", r"gulden?|guldin|guld|gl|gld|fl|fr|rinsch|gulten"),
-        ("plappart", r"(?:basel|bern|basler|strosburger|dicke?n?)?\s?-?(?:d[iy]cke?n?)?(?:pla|bla|plo|ber[ae]npla|bernbla|berenpla)p{1,2}h?[ae]?r?t?(?:en|er)?"), ("blancken", r"blan[ck]+en?|blang?ken"), ("rappen", r"rap{1,2}en"), ("krützer", r"kr[uüv]i?t?z?er|crutzer|kriutzer|creutzer"),
-        ("haller", r"haller|heller|hallern"), ("kronen", r"kronen?|cronen?"), ("ort", r"ort"), ("wissd", r"wi[sß]+\s?d|wissd|weisspfennig|wisspfennig"), ("dukaten", r"dug?gaten|ducaten|dukaten"), ("mark", r"marck|mark|march"), ("lot", r"lott?")]
+UNIT = [("lib", r"libr?|lb|℔|p[fh]+un[dt]|pf|lip|pfd"), ("ß", r"ß|sch(?:illing)?|sol|s"), ("d", r"d|₰|dn|pfennig|pfenning|phenning|den"), ("gulden", r"gulden?|guldin|guld|gl|gld|fl|fr|rinsch|gulten|floren\w*"),
+        ("dickplappart", r"d[iy]c?k(?:en?|er)?-?p?h?[pb]h?l[ao]p{0,2}h?[ae]?r?t\w*|dickplaph?art\w*"), ("plappart", r"(?:beren?|bern)?-?p?(?:ph?l|bl)[ao]p{1,2}h?[ae]?r?t\w*|b(?:ere?|er)n-?[pb]l\w*|\w*[bp]la?p?h?h?ar[dt]\w*|blahart|plaph?|pl|bl|blaph|blap"),
+        ("blancken", r"[bp]la[un]{0,2}n?[ck]+h?en?|blang?ken|blachen|blaunchken"), ("rappen", r"rap{1,2}(?:en)?"), ("krützer", r"kr[uüv]i?t?z?er|crutzer|kriutzer|creutzer"),
+        ("haller", r"hall?er\w*|heller"), ("kronen", r"[kc]ron\w*"), ("ort", r"ort"), ("wissd", r"w[iy][sß]+\s(?:d|den|pf|pfen\w*)|wissd|weisspfennig|wisspfennig"), ("groschen", r"gros\w*"), ("behemsch", r"be[hc]+em[is]*ch\w*"), ("dukaten", r"dug?gaten|ducaten|dukaten"), ("mark", r"marck|mark|march"), ("lot", r"lott?")]
 NUM = r"(?:\d+|[ijvxlcmyÿ]+)"
 
 
+ONES = {"ein": 1, "eins": 1, "einen": 1, "eim": 1, "einem": 1, "eyn": 1, "zwen": 2, "zwo": 2, "zwei": 2, "zwey": 2, "zwein": 2, "zwoey": 2, "drij": 3, "drye": 3, "dry": 3, "dru": 3, "drü": 3, "druu": 3, "vier": 4, "fier": 4, "funff": 5, "fünff": 5, "fuonff": 5, "sechs": 6, "sechß": 6,
+        "syben": 7, "siben": 7, "acht": 8, "nun": 9, "nün": 9, "nuin": 9, "zehen": 10, "eilff": 11, "einliff": 11, "einilff": 11, "ailiff": 11, "aylff": 11, "zwoelff": 12, "zwelff": 12, "zwolff": 12, "drizehen": 13, "vierzehen": 14, "funffzehen": 15, "sechzehen": 16,
+        "zwentzig": 20, "zwenzig": 20, "drissig": 30, "dryssig": 30, "viertzig": 40, "vierzig": 40, "funfftzig": 50, "funffzig": 50, "fünfftzig": 50, "sechtzig": 60, "sechzig": 60, "sibentzig": 70, "achtzig": 80, "achtzigk": 80, "nuntzig": 90, "anderhalb": 1.5, "anderhalben": 1.5, "dritthalb": 2.5, "dritthalben": 2.5}
+
+
+def numerals(w):
+    """a word -> its numeral parts: 'sechstusend' -> [6, 'T'], 'iijc' -> [300], 'hundert' -> ['H']; None when it is no numeral"""
+    w = w.lower()
+    if w in ("½", "+", "halb", "halben", "halber"):
+        return [.5]
+    if w in ONES:
+        return [ONES[w]]
+    m = re.fullmatch(r"(.*?)(tusend|tusent|tausend|tausent|thusent|hundert|hundertt|c\b|m\b)", w)
+    if w in ("m", "c"):
+        return [w]
+    if m and m[2] not in ("c", "m"):
+        pre = numerals(m[1]) if m[1] else []
+        return None if pre is None else pre + ["T" if m[2][0] == "t" else "H"]
+    half = [.5] if w.endswith(("½", "+")) else []
+    w = w.rstrip("½+")
+    v = int(w) if w.isdigit() else roman(w)
+    return None if v is None else [v] + half
+
+
 def number(words):
-    """['ij', 'm', 'iijc', 'xx'] -> 2320; None when a word is no number"""
-    t = 0
+    """['ij', 'm', 'iijc', 'xx'] -> 2320, ['xl', 'iiij', 'hundert'] -> 440; None when a word is no numeral"""
+    tot = cur = last = 0
     for w in words:
-        if w in ("½", "+", "halb", "halben", "halber"):
-            t += .5; continue
-        half = w.endswith(("½", "+")); w = w.rstrip("½+")
-        if not w and half:
-            t += .5; continue
-        v = int(w) if w.isdigit() else roman(w)
-        if v is None:
-            return None
-        if w in ("m", "c") and 0 < t < 1000 and t == int(t):
-            t = t * v if w == "m" else t // 1000 * 1000 + (t % 1000) * 100 if t % 1000 < 20 else t + v
-        elif w == "c" and t >= 1000 and 0 < t % 1000 < 20:
-            t = t - t % 1000 + (t % 1000) * 100
-        else:
-            t += v
-        if half:
-            t += .5
-    return t
-
-
-WORDS = {"ein": 1, "eins": 1, "einen": 1, "eim": 1, "einem": 1, "zwen": 2, "zwo": 2, "zwei": 2, "zwein": 2, "zwoey": 2, "drij": 3, "drye": 3, "dry": 3, "dru": 3, "vier": 4, "funff": 5, "sechs": 6, "syben": 7, "siben": 7, "acht": 8, "nun": 9, "zehen": 10, "hundert": 100, "tusent": 1000,
-         "funffhundert": 500, "tusend": 1000, "zwoelff": 12, "zwelff": 12, "viertzig": 40, "drissig": 30, "zwentzig": 20, "sechtzig": 60, "eilff": 11, "einliff": 11, "ailiffhundert": 1100}
+        for x in numerals(w) or [None]:
+            if x is None:
+                return None
+            if x == "H" or (x == "c" and 0 < last < 20 and last == int(last)):
+                cur += (last or 1) * 100 - last; last = (last or 1) * 100
+            elif x == "T" or x == "m":
+                tot += (cur or 1) * 1000; cur = last = 0
+            elif x == "c":
+                cur += 100; last = 100
+            else:
+                cur += x; last = x
+    return tot + cur
 
 
 def parse(s):
@@ -70,7 +88,8 @@ def parse(s):
     s = re.sub(r"\[\[|\]\]|\(|\)|[.,:;·]", " ", (s or "").lower()).replace("-\n", "").replace("\n", " ")
     s = re.sub(r"\b(minus|minder|minre|min|on|one)\b", " minus ", s)
     s = re.sub(r"(\d)\s*½", r"\1½", s)
-    s = re.sub(r"([ijvxlcm0-9½+])(ß|℔)", r"\1 \2", s); s = re.sub(r"\b([ijvxlcm]+)(lib|fl|gl)\b", r"\1 \2", s)
+    s = re.sub(r"\b([ijvxlcm0-9]+[½+]?)(ß|℔)", r"\1 \2", s); s = re.sub(r"\b([ijvxlcm]+)(lib|fl|gl)\b", r"\1 \2", s)
+    s = re.sub(r"\b1(?=[cm]\b)", "i", s)
     haller = bool(re.search(r"\b(lib|ß|d)\s+(in\s+)?(haller|heller)", s))
     if haller:
         s = re.sub(r"\b(haller|heller)\w*", " ", s)
@@ -96,13 +115,9 @@ def parse(s):
             sign = -1
             if num:
                 return {}
-        elif w in WORDS:
-            num.append(str(WORDS[w]))
-            if len(num) > 1 and num[-1] in ("100", "1000"):
-                num = [str(int(number(num[:-1]) * WORDS[w]))]
-        elif re.fullmatch(NUM + r"[½+]?|½|\+|halb(en|er)?", w):
+        elif numerals(w) is not None:
             num.append(w)
-        elif w in ("und", "unnd", "an", "in", "gold", "golt", "muntz", "müntz", "basel", "basler", "o"):
+        elif w in ("berner", "bassell", "basell", "bern", "beren", "bernn", "strosburger", "strossburger", "baslermuntz", "dick", "dicken", "gut", "guter", "postulatus", "god", "clein", "und", "unnd", "an", "in", "gold", "golt", "muntz", "müntz", "basel", "basler", "o"):
             pass
         else:
             num = []
@@ -118,6 +133,6 @@ def parse(s):
 if __name__ == "__main__":
     T = {"ij lib xiij ß iiij d": {"d": 640}, "viij gulden": {"gulden": 8}, "xiiij lib viiij ß": {"d": 3468}, "jcxxij lib": {"d": 29280}, "iijcxvij lib": {"d": 76080}, "vc lib": {"d": 120000}, "xviij½ ß": {"d": 222},
          "xlm ijc gulden": {"gulden": 40200}, "xvm viijc v gulden": {"gulden": 15805}, "xxxixm vjc xxiij guldin": {"gulden": 39623}, "ix lib": {"d": 2160}, "x ß minus ij d": {"d": 118}, "iiijc lxix lib": {"d": 112560},
-         "vj blancken": {"blancken": 6}, "ein gulden": {"gulden": 1}, "jm lviij lib": {"d": 253920}, "j gulden j ort": {"gulden": 1.25}, "xx d": {"d": 20}, "ij m lib": {"d": 480000}, "c lxxviij gulden": {"gulden": 178}, "viij lib 1 ß viij d": {"d": 1940}, "lxxxviiij lib": {"d": 89 * 240}}
+         "vj blancken": {"blancken": 6}, "ein gulden": {"gulden": 1}, "jm lviij lib": {"d": 253920}, "j gulden j ort": {"gulden": 1.25}, "xx d": {"d": 20}, "ij m lib": {"d": 480000}, "c lxxviij gulden": {"gulden": 178}, "viij lib 1 ß viij d": {"d": 1940}, "viii Bern blaphart": {"plappart": 8}, "x wiß d": {"wissd": 10}, "xxii. Bern blaphart": {"plappart": 22}, "ii Bernbl": {"plappart": 2}, "ij phunt": {"d": 480}, "xv½ ß": {"d": 186}, "Sechstusend unnd Sechs gulden in gold": {"gulden": 6006}, "zwey hundert zwentzig unnd funff gulden": {"gulden": 225}, "Einilff hundert gulden in gold": {"gulden": 1100}, "zwey tusend druhundert gulden": {"gulden": 2300}, "xl und iiii hundert gulden": {"gulden": 440}, "iijc und xc guldin": {"gulden": 390}, "Sechstusent gulden in dicken plapphartten": {"gulden": 6000}, "viertzig tusent unnd zweyhundert gulden": {"gulden": 40200}, "ix c lxij lib": {"d": 962*240}, "xiiijm c lxxvij lib": {"d": 14177*240}, "lxxxviiij lib": {"d": 89 * 240}}
     bad = [(k, parse(k), v) for k, v in T.items() if parse(k) != v]
     print(len(T) - len(bad), "of", len(T), "right", bad)

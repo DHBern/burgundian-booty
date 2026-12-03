@@ -724,5 +724,7 @@
     tip(html, ev) { hideTip(); tipEl = document.createElement("div"); tipEl.className = "tip"; tipEl.style.pointerEvents = "none"; tipEl.innerHTML = html; document.body.appendChild(tipEl);
       tipEl.style.left = Math.max(8, Math.min(window.innerWidth - tipEl.offsetWidth - 8, ev.clientX + 12)) + "px"; tipEl.style.top = Math.max(8, Math.min(window.innerHeight - tipEl.offsetHeight - 8, ev.clientY + 14)) + "px"; } };
 
-  boot().catch((err) => { app.innerHTML = `<p>${T("Could not load the data", "Die Daten konnten nicht geladen werden")}: ${esc(err.message)}</p>`; });
+  /* start only when loot.js, the script after this one, has run */
+  const start = () => boot().catch((err) => { app.innerHTML = `<p>${T("Could not load the data", "Die Daten konnten nicht geladen werden")}: ${esc(err.message)}</p>`; });
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();

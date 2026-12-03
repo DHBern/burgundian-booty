@@ -1,0 +1,32 @@
+[
+ {
+  "d": "finanz-t1_02",
+  "n": 5,
+  "l": 30,
+  "f": "geld",
+  "set": {
+   "t": "summe"
+  },
+  "why": "Teil der 9500 Gulden, die auf Aufnahme 6, Zeile 1 als eine Zahlung stehen (2000 und 7500)"
+ },
+ {
+  "d": "finanz-t1_02",
+  "n": 3,
+  "l": 17,
+  "f": "geld",
+  "set": {
+   "k": "Geldverkehr"
+  },
+  "why": "aus anderem Stadtgeld bezahlt, nicht aus dem Fuggergeld"
+ },
+ {
+  "d": "finanz-t1_02",
+  "n": 6,
+  "l": 1,
+  "f": "geld",
+  "set": {
+   "t": "ein"
+  },
+  "why": "die ganze Zahlung der 9500 Gulden, vom Modell als Summe eingestuft"
+ }
+]

@@ -30,6 +30,7 @@
   const gul = (d, r = opt.rate || 300) => `${num(Math.round(d / r))} fl`;
 
   /* ---------- the three collections ---------- */
+  const nm = (r) => (r.p && state.reg && state.reg[r.p] ? state.reg[r.p].n : r.wer || "");   // the register's name joins the spellings
   const campFacet = { id: "c", label: () => T("Campaign", "Feldzug"), get: (r) => campName(r.c), order: () => D.campaigns.map((c) => campName(c.id)) };
   const docFacet = { id: "d", label: () => T("Document", "Dokument"), get: (r) => titleOf(D.docs.get(r.d)) };
   const ortFacet = { id: "o", label: () => T("Place", "Ort"), get: (r) => r.ort || "" };
@@ -41,19 +42,19 @@
       rows: () => D.geld.filter((r) => r.t !== "summe" && !r.x),
       intro: () => T("Every entry of the accounts. Filter, group and add up what was spent and received.", "Jeder Posten der Rechnungen. Filtern, gruppieren und zusammenzählen, was ausgegeben und eingenommen wurde."),
       value: pence,
-      facets: [{ id: "t", label: () => T("Direction", "Richtung"), get: (r) => T(...FLOW[r.t]) }, campFacet, { id: "k", label: () => T("Purpose", "Zweck"), get: (r) => r.k }, { id: "w", label: () => T("Paid to / received from", "Empfänger oder Zahler"), get: (r) => r.wer || "" }, ortFacet, docFacet],
-      groups: ["k", "c", "w", "o", "t", "d"], def: "k", text: (r) => [r.w, r.wer, r.k, r.b, r.ort],
+      facets: [{ id: "t", label: () => T("Direction", "Richtung"), get: (r) => T(...FLOW[r.t]) }, campFacet, { id: "k", label: () => T("Purpose", "Zweck"), get: (r) => r.k }, { id: "w", label: () => T("Paid to / received from", "Empfänger oder Zahler"), get: nm }, ortFacet, docFacet],
+      groups: ["k", "c", "w", "o", "t", "d"], def: "k", text: (r) => [r.w, r.wer, nm(r), r.k, r.b, r.ort],
       cols: [["w", () => T("For what", "Wofür"), (r) => `${esc(r.w)}${r.k ? `<br><span class="small muted">${esc(r.k)}</span>` : ""}`], ["wer", () => T("Who", "Wer"), who], ["c", () => T("Campaign", "Feldzug"), (r) => esc(campName(r.c)) + (r.ort ? `<br><span class="small muted">${esc(r.ort)}</span>` : "")],
         ["b", () => T("In the source", "In der Quelle"), (r) => `<span lang="und">${esc(r.b || "")}</span><br><span class="small muted">${T(...FLOW[r.t])}</span>`], ["v", () => T("Value", "Wert"), (r) => val(pence(r)), "n"]],
     },
     beute: {
       label: () => T("Booty", "Beute"), one: () => T("record", "Eintrag"), many: () => T("records", "Einträge"),
       rows: () => D.beute.filter((r) => !r.x),
-      intro: () => T("Every piece or lot the witnesses speak of: taken, bought, sold, pawned, handed in, or only seen with others. The same piece can be named by several witnesses.", "Jedes Stück oder Los, von dem die Zeugen sprechen: erobert, gekauft, verkauft, versetzt, abgeliefert oder nur bei anderen gesehen. Dasselbe Stück können mehrere Zeugen nennen."),
-      value: price,
+      intro: () => T("Every piece or lot the witnesses speak of: taken, bought, sold, pawned, handed in, or only seen with others. The same piece can be named by several witnesses. Sums count prices paid, not estimates or rumours.", "Jedes Stück oder Los, von dem die Zeugen sprechen: erobert, gekauft, verkauft, versetzt, abgeliefert oder nur bei anderen gesehen. Dasselbe Stück können mehrere Zeugen nennen. Summen zählen bezahlte Preise, keine Schätzungen und Gerüchte."),
+      value: (r) => (r.ba === "wert" ? null : price(r)),   // estimates and rumours are shown, never added up
       facets: [{ id: "a", label: () => T("Kind of object", "Objektart"), get: (r) => r.a }, { id: "m", label: () => T("Material", "Material"), get: (r) => r.m || "" }, { id: "v", label: () => T("What happened", "Vorgang"), get: (r) => r.v2, order: () => VORGANG }, campFacet,
-        { id: "w", label: () => T("Who has it", "Wer"), get: (r) => r.wer || "" }, { id: "g", label: () => T("Guild or group", "Zunft oder Gruppe"), get: (r) => r.g || "" }, ortFacet, docFacet],
-      groups: ["a", "m", "v", "w", "g", "o", "c", "d"], def: "a", text: (r) => [r.w, r.wer, r.von, r.a, r.m, r.b, r.ort],
+        { id: "w", label: () => T("Who has it", "Wer"), get: nm }, { id: "g", label: () => T("Guild or group", "Zunft oder Gruppe"), get: (r) => r.g || "" }, ortFacet, docFacet],
+      groups: ["a", "m", "v", "w", "g", "o", "c", "d"], def: "a", text: (r) => [r.w, r.wer, nm(r), r.von, r.a, r.m, r.b, r.ort],
       cols: [["w", () => T("Object", "Gegenstand"), (r) => `${r.q && r.q > 1 ? `${num(r.q)} × ` : ""}${esc(r.w)}<br><span class="small muted">${esc([r.a, r.m].filter(Boolean).join(" · "))}</span>`], ["v2", () => T("What happened", "Vorgang"), (r) => `${esc(r.v2)}${r.von ? `<br><span class="small muted">${["verkauft", "versetzt", "abgeliefert"].includes(r.v2) ? T("to", "an") : T("from", "von")} ${esc(r.von)}</span>` : ""}`],
         ["wer", () => T("Who", "Wer"), (r) => who(r) + (r.g ? `<br><span class="small muted">${esc(r.g)}</span>` : "")], ["c", () => T("Campaign", "Feldzug"), (r) => esc(campName(r.c)) + (r.ort ? `<br><span class="small muted">${esc(r.ort)}</span>` : "")],
         ["b", () => T("In the source", "In der Quelle"), (r) => `<span lang="und">${esc(r.b || "")}</span>${r.ba && r.b ? `<br><span class="small muted">${{ preis: T("price", "Preis"), "stück": T("per piece", "je Stück"), wert: T("estimate", "geschätzt") }[r.ba] || ""}</span>` : ""}`], ["v", () => T("Value", "Wert"), (r) => val(price(r)), "n"]],
@@ -64,10 +65,11 @@
       intro: () => T("Everyone listed as a participant, hired man, witness or carter, with the guild or district he stands under. Who appears on several lists counts once per campaign and group when you count persons.", "Alle, die als Teilnehmer, Söldner, Verhörte oder Fuhrleute geführt werden, mit der Zunft oder dem Amt, unter dem sie stehen. Wer auf mehreren Listen steht, zählt bei «Personen» pro Feldzug und Gruppe einmal."),
       value: null, person: (r) => (r.p || r.wer) + "|" + r.c + "|" + (r.g || ""),
       facets: [campFacet, { id: "ga", label: () => T("Kind of group", "Art der Gruppe"), get: (r) => r.ga || "" }, { id: "g", label: () => T("Guild or group", "Zunft oder Gruppe"), get: (r) => r.g || "" }, { id: "f", label: () => T("Trade or role", "Beruf oder Funktion"), get: (r) => r.f || "" }, { id: "h", label: () => T("Origin", "Herkunft"), get: (r) => r.her || "" }, { id: "s", label: () => T("Hired for another", "Söldner für andere"), get: (r) => (r.fuer ? T("yes", "ja") : T("no", "nein")) }, docFacet],
-      groups: ["g", "c", "h", "f", "ga", "s", "d"], def: "g", text: (r) => [r.wer, r.g, r.f, r.her, r.fuer],
+      groups: ["g", "c", "h", "f", "ga", "s", "d"], def: "g", text: (r) => [r.wer, nm(r), r.g, r.f, r.her, r.fuer],
       cols: [["wer", () => T("Name", "Name"), who], ["g", () => T("Guild or group", "Zunft oder Gruppe"), (r) => esc(r.g || "")], ["f", () => T("Trade or role", "Beruf oder Funktion"), (r) => esc(r.f || "") + (r.fuer ? `<br><span class="small muted">${T("for", "für")} ${esc(r.fuer)}</span>` : "")], ["her", () => T("Origin", "Herkunft"), (r) => esc(r.her || "")], ["c", () => T("Campaign", "Feldzug"), (r) => esc(campName(r.c))]],
     },
   };
+  const LATE = new Set(["jahr", "fugger"]);   // not war money: the annual accounts repeat it, the Fugger paid a generation later
   const VORGANG = ["erobert", "gekauft", "verkauft", "versetzt", "geschenkt", "abgeliefert", "besessen", "gesehen", "verloren"];
   function who(r) { return r.wer ? (r.p ? `<a href="${entryHref(r.p)}">${esc(r.wer)}</a>` : esc(r.wer)) : `<span class="muted">–</span>`; }
   const val = (d) => (d == null ? `<span class="muted">–</span>` : esc(lib(d)));
@@ -105,7 +107,8 @@
       <p class="prose small">${c.intro()}</p>
       <div class="sbar"><input id="lq" type="search" value="${esc(ui.q)}" placeholder="${tab === "geld" ? T("Search: wine, Grieb, powder…", "Suchen: Wein, Grieb, Pulver…") : tab === "beute" ? T("Search: ring, silk, horse…", "Suchen: Ring, Seide, Pferd…") : T("Search: name, trade, place…", "Suchen: Name, Beruf, Ort…")}" aria-label="${T("Search", "Suchen")}">
         ${c.value ? `<label class="small">${T("1 gulden =", "1 Gulden =")} <select id="lr"><option value="0">${T("rate in the sources", "Kurs der Quellen")}</option>${[20, 23, 23.333, 24, 25, 25.583, 30].map((s) => `<option value="${Math.round(s * 12)}" ${opt.rate === Math.round(s * 12) ? "selected" : ""}>${lib(Math.round(s * 12)).replace("1 lib ", "1 lib ")}</option>`).join("")}</select></label>` : ""}
-        ${tab === "geld" ? `<label class="small"><input type="checkbox" id="lj" ${ui.jahr ? "checked" : ""}> ${T("include annual accounts", "Jahrrechnungen mitzählen")}</label><label class="small"><input type="checkbox" id="lv" ${ui.gv ? "checked" : ""}> ${T("include transfers between officers", "Geldverkehr unter Amtsleuten mitzählen")}</label>` : ""}</div>
+        ${c.value ? `<label class="small"><input type="checkbox" id="lj" ${ui.jahr ? "checked" : ""}> ${tab === "geld" ? T("include annual accounts and Fugger money", "Jahrrechnungen und Fugger-Geld mitzählen") : T("include the jewels sold to the Fugger", "Kleinodien der Fugger mitzählen")}</label>` : ""}
+        ${tab === "geld" ? `<label class="small"><input type="checkbox" id="lv" ${ui.gv ? "checked" : ""}> ${T("include transfers between officers", "Geldverkehr unter Amtsleuten mitzählen")}</label>` : ""}</div>
       <button type="button" class="ftoggle" id="ft">${T("Filters", "Filter")}</button>
       <div class="search"><aside class="facets" id="lf"></aside><section>
         <div id="ltiles" class="tiles"></div>
@@ -118,7 +121,7 @@
         <p><button type="button" class="linkish" id="lmore" hidden>${T("Show more", "Mehr anzeigen")}</button></p></section></div>`;
     const bar = $("lbars"); bindTips(bar);
     let rows = [], groups = [];
-    const base = () => all.filter((r) => (ui.jahr || tab !== "geld" || r.c !== "jahr") && (ui.gv || tab !== "geld" || r.k !== "Geldverkehr" || f.get("k").has("Geldverkehr")));
+    const base = () => all.filter((r) => (ui.jahr || !LATE.has(r.c) || f.get("c").has(campName(r.c)) || tab === "leute") && (ui.gv || tab !== "geld" || r.k !== "Geldverkehr" || f.get("k").has("Geldverkehr")));
     const hay = (r) => r._h || (r._h = normText(c.text(r).filter(Boolean).join(" \n "), true).s);
     const pass = (r, skip) => c.facets.every((x) => x.id === skip || !f.get(x.id).size || f.get(x.id).has(x.get(r)));
     const measure = (rs) => (ui.m === "sum" ? rs.reduce((a, r) => a + (c.value(r) || 0), 0) : ui.m === "p" ? new Set(rs.map(c.person)).size : rs.length);
@@ -147,13 +150,13 @@
       }).join("") + `<p><button type="button" class="linkish" id="lreset">${T("Clear all filters", "Alle Filter löschen")}</button></p>`;
       /* headline figures */
       const tile = (l, v, s) => `<div class="tile"><span class="small muted">${l}</span><b>${v}</b>${s ? `<span class="small muted">${s}</span>` : ""}</div>`;
-      const no = c.value ? rows.filter((r) => r.b && c.value(r) == null).length : 0;
+      const no = c.value ? rows.filter((r) => r.b && pence(r) == null).length : 0;
       if (tab === "geld") {
         const s = (t) => rows.filter((r) => r.t === t).reduce((a, r) => a + (pence(r) || 0), 0), a = s("aus"), e = s("ein");
         $("ltiles").innerHTML = tile(T("Entries", "Posten"), num(rows.length), no ? T(`${num(no)} in other coins, not added`, `${num(no)} in anderen Münzen, nicht mitgezählt`) : "") + tile(T("Spent", "Ausgegeben"), lib(a), "≈ " + gul(a)) + tile(T("Received", "Eingenommen"), lib(e), "≈ " + gul(e));
       } else if (tab === "beute") {
-        const pr = rows.filter((r) => price(r) != null && r.ba !== "wert"), s = pr.reduce((a, r) => a + price(r), 0), q = rows.reduce((a, r) => a + (r.q || 1), 0);
-        $("ltiles").innerHTML = tile(T("Records", "Einträge"), num(rows.length), T(`at least ${num(q)} pieces`, `mindestens ${num(q)} Stück`)) + tile(T("With a price", "Mit Preis"), num(pr.length), rows.length ? `${Math.round((100 * pr.length) / rows.length)} %` : "") + tile(T("Sum of the prices", "Summe der Preise"), lib(s), "≈ " + gul(s)) + tile(T("Median price", "Mittlerer Preis (Median)"), pr.length ? lib(pr.map(price).sort((x, y) => x - y)[Math.floor(pr.length / 2)]) : "–");
+        const pr = rows.filter((r) => price(r) != null && r.ba !== "wert"), s = pr.reduce((a, r) => a + price(r), 0);
+        $("ltiles").innerHTML = tile(T("Records", "Einträge"), num(rows.length)) + tile(T("With a price", "Mit Preis"), num(pr.length), rows.length ? `${Math.round((100 * pr.length) / rows.length)} %` : "") + tile(T("Sum of the prices", "Summe der Preise"), lib(s), "≈ " + gul(s)) + tile(T("Median price", "Mittlerer Preis (Median)"), pr.length ? lib(pr.map(price).sort((x, y) => x - y)[Math.floor(pr.length / 2)]) : "–");
       } else $("ltiles").innerHTML = tile(T("Persons", "Personen"), num(new Set(rows.map(c.person)).size), T("by name, campaign and group", "nach Name, Feldzug und Gruppe")) + tile(T("Namings", "Nennungen"), num(rows.length)) + tile(T("Hired for another", "Söldner für andere"), num(rows.filter((r) => r.fuer).length)) + tile(T("Groups", "Gruppen"), num(new Set(rows.map((r) => r.g).filter(Boolean)).size));
       /* groups */
       const gx = c.facets.find((x) => x.id === ui.g), m = new Map();
@@ -210,7 +213,7 @@
   const sumBy = (rs, key, v) => { const m = new Map(); for (const r of rs) m.set(key(r), (m.get(key(r)) || 0) + v(r)); return [...m.entries()].sort((a, b) => b[1] - a[1]); };
   /* two columns of nodes and the bands between them */
   function sankey(links, left, right, fmt, linkHref) {
-    const W = 900, H = Math.max(360, Math.max(left.length, right.length) * 30), nw = 10, gap = 8, x0 = 230, x1 = W - 250;
+    const W = 900, H = Math.max(360, Math.max(left.length, right.length) * 30), nw = 10, gap = 8, x0 = 290, x1 = W - 240;
     const tot = links.reduce((a, l) => a + l.v, 0); if (!tot) return "";
     const lay = (ids, side) => { const k = (H - gap * (ids.length - 1)) / tot; let y = 0; return new Map(ids.map((id) => { const v = links.filter((l) => l[side] === id).reduce((a, l) => a + l.v, 0), o = { y, h: Math.max(1, v * k), v, at: 0, k }; y += o.h + gap; return [id, o]; })); };
     const A = lay(left, "a"), B = lay(right, "b");
@@ -224,7 +227,7 @@
   function overview() {
     const g = C.geld.rows(), war = g.filter((r) => !["jahr", "fugger", ""].includes(r.c) && r.k !== "Geldverkehr"), aus = war.filter((r) => r.t === "aus"), ein = war.filter((r) => r.t === "ein");
     const S = (rs) => rs.reduce((a, r) => a + (pence(r) || 0), 0);
-    const be = C.beute.rows(), le = C.leute.rows();
+    const be = C.beute.rows().filter((r) => !LATE.has(r.c)), le = C.leute.rows();
     /* 1 costs */
     const camps = D.campaigns.filter((c) => aus.some((r) => r.c === c.id)), cn = camps.map((c) => campName(c.id));
     const kats = sumBy(aus, (r) => r.k, (r) => pence(r) || 0), top = kats.slice(0, 11).map((x) => x[0]), rest = T("everything else", "alles Übrige");
@@ -238,7 +241,7 @@
     /* 3 rate, 4 jewels */
     const rated = D.campaigns.filter((c) => c.src), fg = g.filter((r) => r.c === "fugger");
     const pay = fg.filter((r) => r.d === "finanz-t1_02" && r.t === "ein"), abl = fg.filter((r) => r.d === "finanz-t1_02" && r.k === "Ablösung von Schulden" && r.t === "aus");
-    const cred = sumBy(abl, (r) => r.wer || T("not stated", "nicht genannt"), (r) => pence(r) || 0);
+    const cred = sumBy(abl, (r) => nm(r) || T("not stated", "nicht genannt"), (r) => pence(r) || 0);
     /* 5 annual accounts */
     const guilds = sumBy([...new Map(le.filter((r) => r.ga === "Zunft" || r.ga === "Kleinbasel").map((r) => [C.leute.person(r), r])).values()], (r) => r.g, () => 1);
     const chk = D.check, tile = (l, v, s, h) => `<a class="tile" href="${h}"><span class="small muted">${l}</span><b>${v}</b><span class="small muted">${s}</span></a>`;
@@ -261,11 +264,11 @@
       <details class="small"><summary>${T("All kinds of object by what happened to them", "Alle Objektarten nach Vorgang")}</summary><div class="scroll"><table class="scores heatt"><thead><tr><th></th>${VORGANG.map((v) => `<th>${esc(v)}</th>`).join("")}</tr></thead><tbody>${arts2.map((a) => `<tr><th>${esc(a)}</th>${VORGANG.map((v) => { const n = cell(a, v); return `<td style="--h:${n ? 8 + Math.round((62 * n) / mx) : 0}%">${n ? `<a href="#/loot/beute?m=n&${q({ "f.a": a, "f.v": v })}">${num(n)}</a>` : ""}</td>`; }).join("")}</tr>`).join("")}</tbody></table></div></details>
 
       <h2>${T("3. What a gulden cost", "3. Was ein Gulden kostete")}</h2>
-      <p class="small muted prose">${T("The accounts name the rate at which gulden were exchanged for Basel small money. It rises with every campaign: whoever was paid in silver coin got less gold for it.", "Die Rechnungen nennen den Kurs, zu dem Gulden in Basler Münze gewechselt wurden. Er steigt von Feldzug zu Feldzug: Wer in Münze bezahlt wurde, bekam dafür immer weniger Gold.")}</p>
+      <p class="small muted prose">${T("The accounts name the rate at which gulden were exchanged for Basel small money. It climbs from 23 ß in the summer of 1475 to 25 ß 7 d in the winter of 1476/77: a man paid in small money got less and less gold for it.", "Die Rechnungen nennen den Kurs, zu dem Gulden in Basler Münze gewechselt wurden. Er klettert von 23 ß im Sommer 1475 auf 25 ß 7 d im Winter 1476/77: Wer in Münze bezahlt wurde, bekam dafür weniger Gold.")}</p>
       <div class="scroll"><table class="scores"><thead><tr><th>${T("Campaign", "Feldzug")}</th><th>${T("1 gulden in the sources", "1 Gulden in den Quellen")}</th><th>${T("rate used here", "hier verwendet")}</th></tr></thead><tbody>${rated.map((c) => `<tr><td>${esc(campName(c.id))}</td><td><a href="${docHref(c.src[0])}">${esc(T(c.src[1].replace(" bis ", " to "), c.src[1]))}</a></td><td class="n">${lib(c.rate)}</td></tr>`).join("")}</tbody></table></div>
 
       <h2>${T("4. Jewels into debt relief", "4. Aus Kleinodien wird Schuldentilgung")}</h2>
-      <p class="small muted prose">${T(`The greatest pieces stayed in the city's chest for a generation. From 1504 the Fugger paid 40,200 gulden for them in instalments. The register of the «secret matter» shows where the money went: Basel bought back the interest it owed. Below, the creditors with the largest sums (${num(abl.length)} redemptions).`, `Die grössten Stücke lagen eine Generation lang in der Truhe der Stadt. Ab 1504 zahlten die Fugger dafür in Raten 40'200 Gulden. Das Register der «heimlichen Sache» zeigt, wohin das Geld ging: Basel löste Zinsen ab, die es schuldete. Unten die Gläubiger mit den grössten Summen (${num(abl.length)} Ablösungen).`)} <a href="${docHref("finanz-t1_02")}">${T("To the register", "Zum Register")}</a></p>
+      <p class="small muted prose">${T(`In 1502 the city debated how to sell its jewels. From 1504 the Fugger paid 40,200 gulden for them in instalments. The register of the «secret matter» shows where the money went: Basel bought back the interest it owed. Below, the creditors with the largest sums (${num(abl.length)} redemptions).`, `1502 beriet die Stadt, wie sie ihre Kleinodien verkaufen solle. Ab 1504 zahlten die Fugger dafür in Raten 40'200 Gulden. Das Register der «heimlichen Sache» zeigt, wohin das Geld ging: Basel löste Zinsen ab, die es schuldete. Unten die Gläubiger mit den grössten Summen (${num(abl.length)} Ablösungen).`)} <a href="${docHref("finanz-t1_02")}">${T("To the register", "Zum Register")}</a></p>
       <div id="crd">${bars(cred.slice(0, 15).map(([l, v]) => ({ label: l, v, tip: `${l}\n${lib(v)} ≈ ${gul(v, 276)}` })), { fmt: (v) => gul(v, opt.rate || 276), href: (r) => "#/loot/geld?m=sum&" + q({ "f.c": campName("fugger"), "f.w": r.label === T("not stated", "nicht genannt") ? "" : r.label }), cls: "wide" })}</div>
 
       <h2>${T("5. Who marched", "5. Wer mitzog")}</h2>
@@ -276,6 +279,7 @@
       <ul class="prose">
         <li>${T("The entries were taken from the uncorrected reading by a language model. Nobody has checked them one by one.", "Ein Sprachmodell hat die Einträge aus der unkorrigierten Lesung gezogen. Niemand hat sie einzeln geprüft.")}</li>
         ${chk ? `<li>${T(`The scribes added up themselves. Of ${num(chk.n)} sums in the accounts, the entries found here reach ${num(chk.p1)} to within 1 % and ${num(chk.p5)} to within 5 %.`, `Die Schreiber haben selbst gerechnet. Von ${num(chk.n)} Summen in den Rechnungen treffen die hier gefundenen Posten ${num(chk.p1)} auf 1 % genau und ${num(chk.p5)} auf 5 % genau.`)}</li>` : ""}
+        <li>${T("The Fugger register closes with 39,623 gulden received and 39,670 spent. The entries here give 39,624 and, with pounds at 23 ß to the gulden, 39,726.", "Das Fugger-Register schliesst mit 39'623 Gulden Einnahmen und 39'670 Ausgaben. Die Posten hier ergeben 39'624 und, das Pfund zu 23 ß auf den Gulden gerechnet, 39'726.")}</li>
         <li>${T("Where original and transcription give the same text, only the transcription counts. Crossed-out entries do not count.", "Wo Original und Abschrift denselben Text geben, zählt nur die Abschrift. Gestrichenes zählt nicht.")}</li>
         <li>${T("Gulden are converted at the rate of each campaign's sources, 29 plappart to the gulden as in Grieb's account. Where no rate is known (Neuss, Pontarlier, spring 1475) 23 ß are assumed. Blancken, rappen, krützer and Haller pounds stay unconverted and out of the sums.", "Gulden sind zum Kurs der Quellen des jeweiligen Feldzugs umgerechnet, 29 Plappart auf den Gulden wie in der Rechnung Griebs. Wo kein Kurs bekannt ist (Neuss, Pontarlier, Frühjahr 1475), sind 23 ß angenommen. Blancken, Rappen, Krützer und Haller-Pfund bleiben unverrechnet und fehlen in den Summen.")}</li>
         <li>${T("The witnesses often name the same piece. The number of records is not the number of pieces.", "Die Zeugen nennen oft dasselbe Stück. Die Zahl der Einträge ist nicht die Zahl der Stücke.")}</li>
@@ -300,7 +304,7 @@
       let note = "", fmt = (o) => num(o.v), what = "", href;
       if (ui.l === "m") { const ds = ui.c ? docsOf(ui.c) : null; for (const e of geo) { const n = ds ? e.p.filter((x) => ds.has(x[0])).length : e.m; if (n) by.set(e.n, { v: n, n, w: new Map() }); } note = T("Circles: how often the readings name the place. Click one for its passages.", "Kreise: wie oft die Lesungen den Ort nennen. Ein Klick öffnet die Stellen."); what = T("mentions", "Nennungen"); href = (e) => entryHref(e.id); }
       else {
-        const ok = (r) => !r.x && (!ui.c || r.c === ui.c);
+        const ok = (r) => !r.x && (ui.c ? r.c === ui.c : !LATE.has(r.c));
         if (ui.l === "geld") { for (const r of D.geld) if (ok(r) && r.t === "aus" && r.k !== "Geldverkehr") { const v = pence(r); if (v != null) add(r.ort, r, v); } fmt = (o) => lib(o.v); note = T("Circles: what the accounts spent at the place. Only entries that name a place count.", "Kreise: was die Rechnungen am Ort ausgaben. Nur Posten, die einen Ort nennen, zählen."); href = (e) => "#/loot/geld?m=sum&" + q({ "f.o": e.n, ...(ui.c ? { "f.c": campName(ui.c) } : {}) }); }
         if (ui.l === "beute") { for (const r of D.beute) if (ok(r)) add(r.ort, r, 1); note = T("Circles: pieces of booty taken, bought or sold at the place.", "Kreise: Beutestücke, die am Ort genommen, gekauft oder verkauft wurden."); what = T("records", "Einträge"); href = (e) => "#/loot/beute?m=n&" + q({ "f.o": e.n, ...(ui.c ? { "f.c": campName(ui.c) } : {}) }); }
         if (ui.l === "her") { const seen = new Set(); for (const r of D.leute) if (ok(r) && r.her && !seen.has(C.leute.person(r))) { seen.add(C.leute.person(r)); add(r.her, r, 1); } note = T("Circles: men who are named after the place.", "Kreise: Männer, die nach dem Ort genannt sind."); what = T("men", "Leute"); href = (e) => "#/loot/leute?m=p&" + q({ "f.h": e.n, ...(ui.c ? { "f.c": campName(ui.c) } : {}) }); }
