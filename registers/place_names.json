@@ -1,0 +1,3110 @@
+{
+"'s-Hertogenbosch": {
+"gn": "2747351",
+"lat": 51.6992,
+"lon": 5.3042,
+"name": "'s-Hertogenbosch"
+},
+"?lenberg?": {
+"name": "?lenberg"
+},
+"Aarau": {
+"gn": "2661881",
+"lat": 47.3925,
+"lon": 8.0442,
+"name": "Aarau"
+},
+"Aarberg": {
+"gn": "2661880",
+"lat": 47.0444,
+"lon": 7.2758,
+"name": "Aarberg"
+},
+"Aarburg": {
+"gn": "2661879",
+"lat": 47.3207,
+"lon": 7.8999,
+"name": "Aarburg"
+},
+"Aarwangen": {
+"gn": "2661874",
+"lat": 47.2385,
+"lon": 7.7685,
+"name": "Aarwangen"
+},
+"Allschwil": {
+"gn": "2661810",
+"lat": 47.5507,
+"lon": 7.536,
+"name": "Allschwil"
+},
+"Allsen?": {
+"drop": true
+},
+"Altbüron": {
+"gn": "7285056",
+"lat": 47.1812,
+"lon": 7.8847,
+"name": "Altbüron"
+},
+"Altkirch": {
+"gn": "3038012",
+"lat": 47.6242,
+"lon": 7.2395,
+"name": "Altkirch"
+},
+"Amberg": {
+"gn": "2956656",
+"lat": 49.4429,
+"lon": 11.8627,
+"name": "Amberg"
+},
+"Ameren?": {
+"name": "Ameren"
+},
+"Amt Farnsburg": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"Andernach": {
+"gn": "2956206",
+"lat": 50.4311,
+"lon": 7.4043,
+"name": "Andernach"
+},
+"Anderno?": {
+"name": "Anderno"
+},
+"Anwil": {
+"gn": "7285082",
+"lat": 47.453,
+"lon": 7.9419,
+"name": "Anwil"
+},
+"Appenzell": {
+"gn": "2661740",
+"lat": 47.331,
+"lon": 9.41,
+"name": "Appenzell"
+},
+"Augsburg": {
+"gn": "2954172",
+"lat": 48.3715,
+"lon": 10.8985,
+"name": "Augsburg"
+},
+"Augst": {
+"lat": 47.534,
+"lon": 7.716,
+"name": "Augst"
+},
+"Axely?": {
+"name": "Axely"
+},
+"Babenhausen": {
+"gn": "2953770",
+"lat": 49.9652,
+"lon": 8.9513,
+"name": "Babenhausen"
+},
+"Baccarat": {
+"lat": 48.4497,
+"lon": 6.7403,
+"name": "Bergart (wohl Baccarat)"
+},
+"Bacharach": {
+"gn": "2953702",
+"lat": 50.0573,
+"lon": 7.7695,
+"name": "Bacharach"
+},
+"Bad Kreuznach": {
+"gn": "2953416",
+"lat": 49.8414,
+"lon": 7.8671,
+"name": "Bad Kreuznach"
+},
+"Bad Krozingen": {
+"gn": "6555730",
+"lat": 47.9167,
+"lon": 7.7,
+"name": "Bad Krozingen"
+},
+"Bad Schussenried": {
+"gn": "2835635",
+"lat": 48.0047,
+"lon": 9.6574,
+"name": "Bad Schussenried"
+},
+"Bad Säckingen": {
+"gn": "2953363",
+"lat": 47.5537,
+"lon": 7.9461,
+"name": "Bad Säckingen"
+},
+"Bad Urach": {
+"gn": "2818246",
+"lat": 48.4911,
+"lon": 9.4001,
+"name": "Bad Urach"
+},
+"Baden": {
+"gn": "2661646",
+"lat": 47.4733,
+"lon": 8.3059,
+"name": "Baden"
+},
+"Baden?": {
+"gn": "2661646",
+"lat": 47.4733,
+"lon": 8.3059,
+"name": "Baden"
+},
+"Balsthal": {
+"gn": "2661626",
+"lat": 47.3161,
+"lon": 7.6932,
+"name": "Balsthal"
+},
+"Bamberg": {
+"gn": "2952984",
+"lat": 49.8987,
+"lon": 10.9007,
+"name": "Bamberg"
+},
+"Bartenheim": {
+"gn": "3034797",
+"lat": 47.6336,
+"lon": 7.4795,
+"name": "Bartenheim"
+},
+"Bartenkilch?": {
+"name": "Bartenkilch"
+},
+"Basel": {
+"gn": "2661604",
+"lat": 47.5584,
+"lon": 7.5733,
+"name": "Basel"
+},
+"Battenlans": {
+"name": "Battenlans"
+},
+"Battenlans?": {
+"name": "Battenlans"
+},
+"Baumgarten": {
+"gn": "6295405",
+"lat": 47.3792,
+"lon": 8.4211,
+"name": "Baumgarten"
+},
+"Belliken?": {
+"name": "Belliken"
+},
+"Bellikon": {
+"gn": "7285188",
+"lat": 47.3916,
+"lon": 8.3494,
+"name": "Bellikon"
+},
+"Benken": {
+"lat": 47.651,
+"lon": 8.653,
+"name": "Benken"
+},
+"Bennwil": {
+"gn": "7285199",
+"lat": 47.4032,
+"lon": 7.7799,
+"name": "Bennwil"
+},
+"Bergart": {
+"lat": 48.4497,
+"lon": 6.7403,
+"name": "Bergart (wohl Baccarat)"
+},
+"Bergart?": {
+"lat": 48.4497,
+"lon": 6.7403,
+"name": "Bergart (wohl Baccarat)"
+},
+"Bergarten?": {
+"lat": 48.4497,
+"lon": 6.7403,
+"name": "Bergart (wohl Baccarat)"
+},
+"Bergartten?": {
+"lat": 48.4497,
+"lon": 6.7403,
+"name": "Bergart (wohl Baccarat)"
+},
+"Bergheim": {
+"gn": "2950438",
+"lat": 50.9557,
+"lon": 6.6399,
+"name": "Bergheim"
+},
+"Bergheim (Elsass)": {
+"lat": 48.205,
+"lon": 7.362,
+"name": "Bergheim (Elsass)"
+},
+"Bergheim (Elsass)?": {
+"lat": 48.205,
+"lon": 7.362,
+"name": "Bergheim (Elsass)"
+},
+"Beris?": {
+"name": "Beris"
+},
+"Bern": {
+"gn": "2661552",
+"lat": 46.9481,
+"lon": 7.4474,
+"name": "Bern"
+},
+"Bevaix": {
+"gn": "2661531",
+"lat": 46.9296,
+"lon": 6.8147,
+"name": "Bevaix"
+},
+"Biberach": {
+"lat": 48.098,
+"lon": 9.79,
+"name": "Biberach"
+},
+"Biberach an der Riss": {
+"lat": 48.098,
+"lon": 9.79,
+"name": "Biberach"
+},
+"Biberach an der Riß": {
+"gn": "2949423",
+"lat": 48.0934,
+"lon": 9.7905,
+"name": "Biberach an der Riß"
+},
+"Bichs?": {
+"name": "Bichs"
+},
+"Biederthal": {
+"gn": "3032758",
+"lat": 47.4701,
+"lon": 7.4472,
+"name": "Biederthal"
+},
+"Biel": {
+"lat": 47.1368,
+"lon": 7.2468,
+"name": "Biel"
+},
+"Biel, Nidau": {
+"name": "Biel, Nidau"
+},
+"Biel/Bienne": {
+"lat": 47.1368,
+"lon": 7.2468,
+"name": "Biel"
+},
+"Bielersee": {
+"lat": 47.083,
+"lon": 7.17,
+"name": "Bielersee"
+},
+"Bilstein": {
+"gn": "6559369",
+"lat": 48.1955,
+"lon": 7.2697,
+"name": "Bilstein"
+},
+"Bilstein?": {
+"gn": "6559369",
+"lat": 48.1955,
+"lon": 7.2697,
+"name": "Bilstein"
+},
+"Birs": {
+"name": "Birs"
+},
+"Bisch?": {
+"name": "Bisch"
+},
+"Bitche": {
+"gn": "3032518",
+"lat": 49.0523,
+"lon": 7.4299,
+"name": "Bitche"
+},
+"Blamont": {
+"lat": 47.385,
+"lon": 6.848,
+"name": "Blamont"
+},
+"Blâmont": {
+"gn": "7287422",
+"lat": 46.8791,
+"lon": 6.7573,
+"name": "Vaumarcus"
+},
+"Bobenberg?": {
+"name": "Bobenberg"
+},
+"Bodman": {
+"gn": "2947070",
+"lat": 47.8015,
+"lon": 9.0322,
+"name": "Bodman"
+},
+"Bonn": {
+"gn": "2946447",
+"lat": 50.7344,
+"lon": 7.0955,
+"name": "Bonn"
+},
+"Bonpach?": {
+"name": "Bonpach"
+},
+"Bory?": {
+"name": "Bory"
+},
+"Boudry": {
+"gn": "2661429",
+"lat": 46.9499,
+"lon": 6.8376,
+"name": "Boudry"
+},
+"Bregenz": {
+"gn": "2781503",
+"lat": 47.5031,
+"lon": 9.7471,
+"name": "Bregenz"
+},
+"Breisach": {
+"gn": "2944800",
+"lat": 48.0328,
+"lon": 7.5829,
+"name": "Breisach"
+},
+"Bremgarten": {
+"gn": "2661407",
+"lat": 47.3511,
+"lon": 8.3421,
+"name": "Bremgarten"
+},
+"Bruck?": {
+"gn": "2661374",
+"lat": 47.481,
+"lon": 8.2087,
+"name": "Brugg"
+},
+"Brugg": {
+"gn": "2661374",
+"lat": 47.481,
+"lon": 8.2087,
+"name": "Brugg"
+},
+"Brunn?": {
+"name": "Brunn"
+},
+"Brunnen?": {
+"name": "Brunnen"
+},
+"Bruopach?": {
+"name": "Bruopach"
+},
+"Brupach?": {
+"name": "Brupach"
+},
+"Bruyères, Gerbéviller und Lunéville": {
+"name": "Bruyères, Gerbéviller und Lunéville"
+},
+"Brück?": {
+"gn": "2661374",
+"lat": 47.481,
+"lon": 8.2087,
+"name": "Brugg"
+},
+"Brügge": {
+"gn": "2800931",
+"lat": 51.2089,
+"lon": 3.2242,
+"name": "Brügge"
+},
+"Bubendorf": {
+"gn": "2661360",
+"lat": 47.4459,
+"lon": 7.7376,
+"name": "Bubendorf"
+},
+"Buckten": {
+"gn": "6691673",
+"lat": 47.4099,
+"lon": 7.8448,
+"name": "Buckten"
+},
+"Bunn?": {
+"name": "Bunn"
+},
+"Burgdorf": {
+"gn": "2661321",
+"lat": 47.059,
+"lon": 7.6279,
+"name": "Burgdorf"
+},
+"Burgheim": {
+"gn": "2941271",
+"lat": 48.7004,
+"lon": 11.016,
+"name": "Burgheim"
+},
+"Burgund": {
+"lat": 47.1,
+"lon": 5.6,
+"name": "Burgund"
+},
+"Burkheim": {
+"gn": "2941271",
+"lat": 48.7004,
+"lon": 11.016,
+"name": "Burkheim"
+},
+"Butken?": {
+"name": "Butken"
+},
+"Buttikon": {
+"gn": "7285412",
+"lat": 47.3282,
+"lon": 8.2683,
+"name": "Buttikon"
+},
+"Buttikon?": {
+"gn": "7285412",
+"lat": 47.3282,
+"lon": 8.2683,
+"name": "Buttikon"
+},
+"Buttken?": {
+"name": "Buttken"
+},
+"Butzwil?": {
+"name": "Butzwil"
+},
+"Buus": {
+"gn": "2661297",
+"lat": 47.5063,
+"lon": 7.8641,
+"name": "Buus"
+},
+"Byllstein?": {
+"name": "Byllstein"
+},
+"Bylstein?": {
+"name": "Bylstein"
+},
+"Bärschwil": {
+"gn": "2661607",
+"lat": 47.3822,
+"lon": 7.4723,
+"name": "Bärschwil"
+},
+"Böckten": {
+"gn": "7285275",
+"lat": 47.4673,
+"lon": 7.8344,
+"name": "Böckten"
+},
+"Büren an der Aare": {
+"gn": "7285387",
+"lat": 47.1418,
+"lon": 7.3706,
+"name": "Büren an der Aare"
+},
+"Büren?": {
+"name": "Büren"
+},
+"Büttikon": {
+"gn": "7285412",
+"lat": 47.3282,
+"lon": 8.2683,
+"name": "Büttikon"
+},
+"Cernay": {
+"lat": 47.8086,
+"lon": 7.1756,
+"name": "Cernay (Sennheim)"
+},
+"Chur": {
+"gn": "2661169",
+"lat": 46.8499,
+"lon": 9.5329,
+"name": "Chur"
+},
+"Châtenois": {
+"lat": 48.2722,
+"lon": 7.4011,
+"name": "Châtenois (Kestenholz)"
+},
+"Colmar": {
+"gn": "3024297",
+"lat": 48.0808,
+"lon": 7.3558,
+"name": "Colmar"
+},
+"Delle": {
+"gn": "3021629",
+"lat": 47.508,
+"lon": 6.9997,
+"name": "Delle"
+},
+"Delémont": {
+"gn": "2661035",
+"lat": 47.3649,
+"lon": 7.3445,
+"name": "Delémont"
+},
+"Denkingen": {
+"gn": "2938245",
+"lat": 48.1111,
+"lon": 8.7382,
+"name": "Denkingen"
+},
+"Deutschland": {
+"name": "Deutschland"
+},
+"Diegten": {
+"gn": "2661025",
+"lat": 47.4138,
+"lon": 7.8109,
+"name": "Diegten"
+},
+"Diepelßhoffen?": {
+"name": "Diepelßhoffen"
+},
+"Diepflingen": {
+"gn": "7285646",
+"lat": 47.445,
+"lon": 7.8404,
+"name": "Diepflingen"
+},
+"Dieptklichen ?": {
+"name": "Dieptklichen"
+},
+"Diessenhofen": {
+"gn": "7285651",
+"lat": 47.681,
+"lon": 8.7448,
+"name": "Diessenhofen"
+},
+"Dihttingen?": {
+"name": "Dihttingen"
+},
+"Dinkelsbühl": {
+"gn": "2936886",
+"lat": 49.0694,
+"lon": 10.3199,
+"name": "Dinkelsbühl"
+},
+"Dorf bei Biel": {
+"name": "Dorf bei Biel"
+},
+"Dornach": {
+"gn": "2660989",
+"lat": 47.4804,
+"lon": 7.6164,
+"name": "Dornach"
+},
+"Drigen enden?": {
+"drop": true
+},
+"Durlach": {
+"gn": "2934469",
+"lat": 48.9998,
+"lon": 8.4743,
+"name": "Durlach"
+},
+"Därstetten": {
+"gn": "2661044",
+"lat": 46.6595,
+"lon": 7.4911,
+"name": "Därstetten"
+},
+"Eck?": {
+"name": "Eck"
+},
+"Eglisau": {
+"gn": "7285707",
+"lat": 47.5733,
+"lon": 8.5261,
+"name": "Eglisau"
+},
+"Ehingen?": {
+"name": "Ehingen"
+},
+"Eich": {
+"lat": 47.151,
+"lon": 8.167,
+"name": "Eich"
+},
+"Eidgenossenschaft": {
+"lat": 46.95,
+"lon": 8.1,
+"name": "Eidgenossenschaft"
+},
+"Einsiedeln": {
+"gn": "2660925",
+"lat": 47.1285,
+"lon": 8.7474,
+"name": "Einsiedeln"
+},
+"Emmental": {
+"lat": 46.95,
+"lon": 7.75,
+"name": "Emmental"
+},
+"Enntzburg?": {
+"gn": "2913555",
+"lat": 48.456,
+"lon": 10.2769,
+"name": "Günzburg"
+},
+"Ensisheim": {
+"gn": "3020152",
+"lat": 47.8658,
+"lon": 7.3505,
+"name": "Ensisheim"
+},
+"Entlebuch": {
+"lat": 46.993,
+"lon": 8.064,
+"name": "Entlebuch"
+},
+"Eppingen": {
+"gn": "2929831",
+"lat": 49.1365,
+"lon": 8.9123,
+"name": "Eppingen"
+},
+"Eptingen": {
+"gn": "2660879",
+"lat": 47.3848,
+"lon": 7.821,
+"name": "Eptingen"
+},
+"Erfurt": {
+"gn": "2929670",
+"lat": 50.9773,
+"lon": 11.0354,
+"name": "Erfurt"
+},
+"Erlach": {
+"lat": 47.046,
+"lon": 7.097,
+"name": "Erlach"
+},
+"Ertzberg?": {
+"name": "Ertzberg"
+},
+"Esch": {
+"gn": "11746593",
+"lat": 47.8403,
+"lon": 13.0922,
+"name": "Esch"
+},
+"Esch?": {
+"gn": "11746593",
+"lat": 47.8403,
+"lon": 13.0922,
+"name": "Esch"
+},
+"Eschenbach": {
+"gn": "2660860",
+"lat": 47.2398,
+"lon": 8.9216,
+"name": "Eschenbach"
+},
+"Esslingen": {
+"gn": "2928751",
+"lat": 48.7396,
+"lon": 9.3047,
+"name": "Esslingen"
+},
+"Esslingen am Neckar": {
+"gn": "2928751",
+"lat": 48.7396,
+"lon": 9.3047,
+"name": "Esslingen"
+},
+"Ettingen": {
+"gn": "2660849",
+"lat": 47.4823,
+"lon": 7.5465,
+"name": "Ettingen"
+},
+"Eych?": {
+"name": "Eych"
+},
+"Eynwil?": {
+"name": "Eynwil"
+},
+"Fachen?": {
+"name": "Fachen"
+},
+"Falkenberg?": {
+"name": "Falkenberg"
+},
+"Falkensberg": {
+"name": "Falkensberg"
+},
+"Falkenstein": {
+"lat": 47.3085,
+"lon": 7.696,
+"name": "Falkenstein (Balsthal)"
+},
+"Falkenstein (Balsthal)": {
+"lat": 47.3085,
+"lon": 7.696,
+"name": "Falkenstein (Balsthal)"
+},
+"Falkenstein (SO)": {
+"lat": 47.3085,
+"lon": 7.696,
+"name": "Falkenstein (Balsthal)"
+},
+"Farnsburg": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"Farnsburg (Amt)": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"Farsperg?": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"Feldkirch": {
+"gn": "2779674",
+"lat": 47.2364,
+"lon": 9.5973,
+"name": "Feldkirch"
+},
+"Ffamerguo?": {
+"gn": "7287422",
+"lat": 46.8791,
+"lon": 6.7573,
+"name": "Vaumarcus"
+},
+"Fischingen": {
+"gn": "2926486",
+"lat": 47.65,
+"lon": 7.6,
+"name": "Fischingen"
+},
+"Flandern": {
+"lat": 51.05,
+"lon": 3.72,
+"name": "Flandern"
+},
+"Frankfurt": {
+"gn": "2925533",
+"lat": 50.1155,
+"lon": 8.6842,
+"name": "Frankfurt"
+},
+"Frankfurt am Main": {
+"gn": "2925533",
+"lat": 50.1155,
+"lon": 8.6842,
+"name": "Frankfurt am Main"
+},
+"Freiburg i. Br.": {
+"name": "Freiburg i. Br."
+},
+"Freiburg i. Ü.": {
+"name": "Freiburg i. Ü."
+},
+"Freiburg im Breisgau": {
+"gn": "6555728",
+"lat": 47.9942,
+"lon": 7.847,
+"name": "Freiburg im Breisgau"
+},
+"Frenkendorf": {
+"gn": "2660719",
+"lat": 47.5069,
+"lon": 7.7165,
+"name": "Frenkendorf"
+},
+"Friburg?": {
+"name": "Freiburg (nicht bestimmt)"
+},
+"Frick": {
+"lat": 47.507,
+"lon": 8.023,
+"name": "Frick"
+},
+"Fricktal": {
+"lat": 47.5,
+"lon": 8.0,
+"name": "Fricktal"
+},
+"Friedrichshafen": {
+"gn": "2924585",
+"lat": 47.6569,
+"lon": 9.4755,
+"name": "Friedrichshafen"
+},
+"Furstenberg?": {
+"gn": "2923644",
+"lat": 47.685,
+"lon": 9.1563,
+"name": "Fürstenberg"
+},
+"Fürstenberg": {
+"gn": "2923644",
+"lat": 47.685,
+"lon": 9.1563,
+"name": "Fürstenberg"
+},
+"Geispitz?": {
+"name": "Geispitz"
+},
+"Gelterkinden": {
+"gn": "2660656",
+"lat": 47.465,
+"lon": 7.8517,
+"name": "Gelterkinden"
+},
+"Genf": {
+"gn": "2660646",
+"lat": 46.2022,
+"lon": 6.1457,
+"name": "Genf"
+},
+"Genswald?": {
+"name": "Genswald"
+},
+"Germersheim": {
+"gn": "2921034",
+"lat": 49.2144,
+"lon": 8.3669,
+"name": "Germersheim"
+},
+"Ginelay?": {
+"name": "Gyvelay"
+},
+"Gold": {
+"gn": "7729778",
+"lat": 54.4246,
+"lon": 11.0972,
+"name": "Gold"
+},
+"Gramont?": {
+"gn": "2660512",
+"lat": 47.1921,
+"lon": 7.3959,
+"name": "Granges (Grange)"
+},
+"Grandson": {
+"gn": "2660529",
+"lat": 46.8095,
+"lon": 6.646,
+"name": "Grandson"
+},
+"Grange?": {
+"gn": "2660512",
+"lat": 47.1921,
+"lon": 7.3959,
+"name": "Granges (Grange)"
+},
+"Granges": {
+"gn": "2660512",
+"lat": 47.1921,
+"lon": 7.3959,
+"name": "Granges (Grange)"
+},
+"Granges?": {
+"gn": "2660512",
+"lat": 47.1921,
+"lon": 7.3959,
+"name": "Granges (Grange)"
+},
+"Grenchen": {
+"lat": 47.1921,
+"lon": 7.3959,
+"name": "Grenchen"
+},
+"Grenzach": {
+"gn": "2917698",
+"lat": 47.55,
+"lon": 7.6833,
+"name": "Grenzach"
+},
+"Gundelfingen": {
+"gn": "2913713",
+"lat": 48.0425,
+"lon": 7.8657,
+"name": "Gundelfingen"
+},
+"Gyvelay?": {
+"name": "Gyvelay"
+},
+"Gäu": {
+"lat": 47.31,
+"lon": 7.75,
+"name": "Gäu"
+},
+"Güntzburg?": {
+"gn": "2913555",
+"lat": 48.456,
+"lon": 10.2769,
+"name": "Günzburg"
+},
+"Günzburg": {
+"gn": "2913555",
+"lat": 48.456,
+"lon": 10.2769,
+"name": "Günzburg"
+},
+"Habsheim": {
+"gn": "3014103",
+"lat": 47.7298,
+"lon": 7.418,
+"name": "Habsheim"
+},
+"Haigerloch": {
+"gn": "2911960",
+"lat": 48.3661,
+"lon": 8.8036,
+"name": "Haigerloch"
+},
+"Hal?": {
+"name": "Hal"
+},
+"Hall?": {
+"name": "Hall"
+},
+"Haphussen?": {
+"name": "Haphussen"
+},
+"Hartheim": {
+"gn": "2910108",
+"lat": 47.9333,
+"lon": 7.6333,
+"name": "Hartheim"
+},
+"Hauenstein": {
+"lat": 47.376,
+"lon": 7.866,
+"name": "Hauenstein"
+},
+"Hegenheim": {
+"gn": "3013592",
+"lat": 47.563,
+"lon": 7.524,
+"name": "Hégenheim"
+},
+"Heidelberg": {
+"gn": "2907911",
+"lat": 49.4077,
+"lon": 8.6908,
+"name": "Heidelberg"
+},
+"Heilbronn": {
+"gn": "2907669",
+"lat": 49.1399,
+"lon": 9.2205,
+"name": "Heilbronn"
+},
+"Hemmiken": {
+"gn": "7286058",
+"lat": 47.4901,
+"lon": 7.8912,
+"name": "Hemmiken"
+},
+"Her?": {
+"name": "Her"
+},
+"Herrschaft Farnsburg": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"Hersberg": {
+"gn": "7286075",
+"lat": 47.4922,
+"lon": 7.7834,
+"name": "Hersberg"
+},
+"Herzogenbuchsee": {
+"gn": "2660355",
+"lat": 47.188,
+"lon": 7.7062,
+"name": "Herzogenbuchsee"
+},
+"Hirsingen": {
+"gn": "3013259",
+"lat": 47.5877,
+"lon": 7.253,
+"name": "Hirsingen"
+},
+"Hirsingue": {
+"gn": "3013259",
+"lat": 47.5877,
+"lon": 7.253,
+"name": "Hirsingue"
+},
+"Hirtzfelden": {
+"gn": "3013255",
+"lat": 47.9113,
+"lon": 7.4461,
+"name": "Hirtzfelden"
+},
+"Hitzkirch": {
+"gn": "7286090",
+"lat": 47.2242,
+"lon": 8.2641,
+"name": "Hitzkirch"
+},
+"Homburg": {
+"lat": 47.399,
+"lon": 7.862,
+"name": "Homburg"
+},
+"Homburg?": {
+"lat": 47.399,
+"lon": 7.862,
+"name": "Homburg"
+},
+"Horlachen?": {
+"name": "Horlachen"
+},
+"Huningue": {
+"lat": 47.5917,
+"lon": 7.5833,
+"name": "Hüningen"
+},
+"Huoben ?": {
+"name": "Huoben"
+},
+"Huoben?": {
+"name": "Huoben"
+},
+"Hutzenstorff?": {
+"name": "Hutzenstorff"
+},
+"Hyle?": {
+"name": "Hyle"
+},
+"Hégenheim": {
+"gn": "3013592",
+"lat": 47.563,
+"lon": 7.524,
+"name": "Hégenheim"
+},
+"Héricourt": {
+"lat": 47.5775,
+"lon": 6.7617,
+"name": "Héricourt"
+},
+"Höfe": {
+"lat": 47.2,
+"lon": 8.78,
+"name": "Höfe"
+},
+"Hölstein": {
+"gn": "2660311",
+"lat": 47.4229,
+"lon": 7.7704,
+"name": "Hölstein"
+},
+"Hüningen": {
+"lat": 47.5917,
+"lon": 7.5833,
+"name": "Hüningen"
+},
+"Ifenthal": {
+"gn": "7670221",
+"lat": 47.3736,
+"lon": 7.851,
+"name": "Ifenthal"
+},
+"Iffenthal": {
+"name": "Iffenthal"
+},
+"Illfurth": {
+"gn": "3012845",
+"lat": 47.6741,
+"lon": 7.2661,
+"name": "Illfurth"
+},
+"Ingersheim": {
+"gn": "3012790",
+"lat": 48.098,
+"lon": 7.3031,
+"name": "Ingersheim"
+},
+"Ingolstadt": {
+"gn": "2895992",
+"lat": 48.7651,
+"lon": 11.4237,
+"name": "Ingolstadt"
+},
+"Innsbruck": {
+"gn": "7871498",
+"lat": 47.2887,
+"lon": 11.3816,
+"name": "Innsbruck"
+},
+"Ins": {
+"lat": 47.006,
+"lon": 7.106,
+"name": "Ins"
+},
+"Ins, Neuenburg": {
+"name": "Ins, Neuenburg"
+},
+"Inzlingen": {
+"gn": "2895886",
+"lat": 47.5885,
+"lon": 7.6909,
+"name": "Inzlingen"
+},
+"Iss?": {
+"lat": 47.006,
+"lon": 7.106,
+"name": "Ins"
+},
+"Itingen": {
+"gn": "6255069",
+"lat": 47.4665,
+"lon": 7.785,
+"name": "Itingen"
+},
+"Jougne": {
+"gn": "3012211",
+"lat": 46.7629,
+"lon": 6.3884,
+"name": "Jougne"
+},
+"Kaiserstuhl": {
+"gn": "2660201",
+"lat": 47.568,
+"lon": 8.4176,
+"name": "Kaiserstuhl"
+},
+"Kals": {
+"gn": "3029144",
+"lat": 42.7587,
+"lon": 2.7543,
+"name": "Kals"
+},
+"Kals?": {
+"gn": "3029144",
+"lat": 42.7587,
+"lon": 2.7543,
+"name": "Kals"
+},
+"Kandern": {
+"gn": "2893237",
+"lat": 47.7139,
+"lon": 7.6624,
+"name": "Kandern"
+},
+"Kappelen?": {
+"name": "Kappelen"
+},
+"Katzenelnbogen": {
+"gn": "2892192",
+"lat": 50.2674,
+"lon": 7.9732,
+"name": "Katzenelnbogen"
+},
+"Kaufbeuren": {
+"gn": "2892080",
+"lat": 47.8824,
+"lon": 10.6219,
+"name": "Kaufbeuren"
+},
+"Kaysersberg": {
+"gn": "3011969",
+"lat": 48.138,
+"lon": 7.2638,
+"name": "Kaysersberg"
+},
+"Kembs": {
+"lat": 47.687,
+"lon": 7.502,
+"name": "Kembs"
+},
+"Kenzingen": {
+"gn": "2891590",
+"lat": 48.1963,
+"lon": 7.7697,
+"name": "Kenzingen"
+},
+"Kerzers": {
+"gn": "2660170",
+"lat": 46.9759,
+"lon": 7.1957,
+"name": "Kerzers"
+},
+"Kestenholz": {
+"gn": "7286190",
+"lat": 47.2763,
+"lon": 7.7533,
+"name": "Kestenholz"
+},
+"Kestenholz (Châtenois)": {
+"gn": "7286190",
+"lat": 47.2763,
+"lon": 7.7533,
+"name": "Kestenholz (Châtenois)"
+},
+"Kestlach?": {
+"name": "Kestlach"
+},
+"Kilchberg": {
+"gn": "2660161",
+"lat": 47.3244,
+"lon": 8.5455,
+"name": "Kilchberg"
+},
+"Kilchberg (BL)": {
+"lat": 47.433,
+"lon": 7.897,
+"name": "Kilchberg (BL)"
+},
+"Kilchen?": {
+"name": "Kilchen"
+},
+"Kitzingen": {
+"gn": "2890158",
+"lat": 49.7397,
+"lon": 10.1507,
+"name": "Kitzingen"
+},
+"Kleinbasel": {
+"drop": true
+},
+"Klingnau": {
+"gn": "2660135",
+"lat": 47.5836,
+"lon": 8.2488,
+"name": "Klingnau"
+},
+"Kloten": {
+"gn": "2660127",
+"lat": 47.4515,
+"lon": 8.5849,
+"name": "Kloten"
+},
+"Klus": {
+"gn": "2774294",
+"lat": 47.3633,
+"lon": 9.8778,
+"name": "Klus"
+},
+"Klus (Balsthal)": {
+"lat": 47.3075,
+"lon": 7.6925,
+"name": "Klus (Balsthal)"
+},
+"Klus bei Balsthal": {
+"name": "Klus bei Balsthal"
+},
+"Konstanz": {
+"gn": "2885679",
+"lat": 47.6603,
+"lon": 9.1758,
+"name": "Konstanz"
+},
+"Krozingen": {
+"gn": "6555730",
+"lat": 47.9167,
+"lon": 7.7,
+"name": "Bad Krozingen"
+},
+"Krug": {
+"gn": "2773346",
+"lat": 48.6333,
+"lon": 15.5,
+"name": "Krug"
+},
+"Krug?": {
+"gn": "2773346",
+"lat": 48.6333,
+"lon": 15.5,
+"name": "Krug"
+},
+"Krutz?": {
+"name": "Krutz"
+},
+"Krützen": {
+"name": "Krützen"
+},
+"Kuzseren?": {
+"name": "Kuzseren"
+},
+"Köln": {
+"gn": "2886242",
+"lat": 50.9333,
+"lon": 6.95,
+"name": "Köln"
+},
+"Köstlach": {
+"gn": "6614913",
+"lat": 47.5061,
+"lon": 7.2711,
+"name": "Köstlach"
+},
+"L'Isle-sur-le-Doubs": {
+"gn": "6614270",
+"lat": 47.4478,
+"lon": 6.5861,
+"name": "L'Isle-sur-le-Doubs"
+},
+"La Neuveville": {
+"gn": "2660038",
+"lat": 47.0659,
+"lon": 7.0972,
+"name": "La Neuveville"
+},
+"Lachen": {
+"gn": "2660075",
+"lat": 47.1922,
+"lon": 8.8532,
+"name": "Lachen"
+},
+"Lampenberg": {
+"gn": "6255070",
+"lat": 47.4256,
+"lon": 7.7588,
+"name": "Lampenberg"
+},
+"Landau": {
+"lat": 49.199,
+"lon": 8.116,
+"name": "Landau"
+},
+"Landau?": {
+"lat": 49.199,
+"lon": 8.116,
+"name": "Landau"
+},
+"Lander?": {
+"gn": "2659963",
+"lat": 47.057,
+"lon": 7.0705,
+"name": "Le Landeron"
+},
+"Landow?": {
+"lat": 49.199,
+"lon": 8.116,
+"name": "Landau"
+},
+"Landsberg": {
+"gn": "2881509",
+"lat": 48.0482,
+"lon": 10.8828,
+"name": "Landsberg"
+},
+"Landshut": {
+"gn": "2881485",
+"lat": 48.5296,
+"lon": 12.1618,
+"name": "Landshut"
+},
+"Langenbruck": {
+"gn": "2660036",
+"lat": 47.3492,
+"lon": 7.768,
+"name": "Langenbruck"
+},
+"Langenthal": {
+"gn": "2660034",
+"lat": 47.2153,
+"lon": 7.7961,
+"name": "Langenthal"
+},
+"Langnau": {
+"lat": 47.231,
+"lon": 7.989,
+"name": "Langnau"
+},
+"Langnau?": {
+"lat": 47.231,
+"lon": 7.989,
+"name": "Langnau"
+},
+"Lantsperg?": {
+"name": "Lantsperg"
+},
+"Laufen": {
+"lat": 47.422,
+"lon": 7.499,
+"name": "Laufen"
+},
+"Laufenburg": {
+"gn": "2880121",
+"lat": 47.5651,
+"lon": 8.0604,
+"name": "Laufenburg"
+},
+"Lauingen": {
+"gn": "2880099",
+"lat": 48.5677,
+"lon": 10.4271,
+"name": "Lauingen"
+},
+"Laupen": {
+"gn": "2659998",
+"lat": 46.9021,
+"lon": 7.2397,
+"name": "Laupen"
+},
+"Lausanne": {
+"gn": "2659994",
+"lat": 46.516,
+"lon": 6.6328,
+"name": "Lausanne"
+},
+"Le Landeron": {
+"gn": "2659963",
+"lat": 47.057,
+"lon": 7.0705,
+"name": "Le Landeron"
+},
+"Lechtal": {
+"name": "Lechtal"
+},
+"Lemen?": {
+"name": "Lemen"
+},
+"Lemmen?": {
+"name": "Lemmen"
+},
+"Lender?": {
+"gn": "2659963",
+"lat": 47.057,
+"lon": 7.0705,
+"name": "Le Landeron"
+},
+"Lenzburg": {
+"gn": "2659952",
+"lat": 47.3885,
+"lon": 8.175,
+"name": "Lenzburg"
+},
+"Leymen": {
+"gn": "2998697",
+"lat": 47.4963,
+"lon": 7.4852,
+"name": "Leymen"
+},
+"Lichtensteig": {
+"gn": "2659898",
+"lat": 47.3238,
+"lon": 9.0876,
+"name": "Lichtensteig"
+},
+"Liechtenstein": {
+"gn": "3042058",
+"lat": 47.1667,
+"lon": 9.5333,
+"name": "Liechtenstein"
+},
+"Liel": {
+"gn": "2877853",
+"lat": 47.7401,
+"lon": 7.6046,
+"name": "Liel"
+},
+"Lienekoffen?": {
+"name": "Lienekoffen"
+},
+"Lienstat?": {
+"gn": "2997110",
+"lat": 48.5927,
+"lon": 6.4938,
+"name": "Lunéville"
+},
+"Lienstatt?": {
+"gn": "2997110",
+"lat": 48.5927,
+"lon": 6.4938,
+"name": "Lunéville"
+},
+"Liestal": {
+"gn": "2659891",
+"lat": 47.4845,
+"lon": 7.7345,
+"name": "Liestal"
+},
+"Lionstat?": {
+"gn": "2997110",
+"lat": 48.5927,
+"lon": 6.4938,
+"name": "Lunéville"
+},
+"Lothringen": {
+"lat": 48.6,
+"lon": 6.2,
+"name": "Lothringen"
+},
+"Loufen Berg?": {
+"gn": "2880121",
+"lat": 47.5651,
+"lon": 8.0604,
+"name": "Laufenburg"
+},
+"Lougy?": {
+"name": "Lougy"
+},
+"Lumeren?": {
+"name": "Lumeren"
+},
+"Lunéville": {
+"gn": "2997110",
+"lat": 48.5927,
+"lon": 6.4938,
+"name": "Lunéville"
+},
+"Lupsingen": {
+"gn": "7286392",
+"lat": 47.4463,
+"lon": 7.6961,
+"name": "Lupsingen"
+},
+"Lutzelburg ?": {
+"name": "Lutzelburg"
+},
+"Lutzelburg?": {
+"name": "Lutzelburg"
+},
+"Luzern": {
+"gn": "2659811",
+"lat": 47.0505,
+"lon": 8.3064,
+"name": "Luzern"
+},
+"Lyle?": {
+"name": "Lyle"
+},
+"Löffingen": {
+"gn": "2876461",
+"lat": 47.8841,
+"lon": 8.3438,
+"name": "Löffingen"
+},
+"Lörrach": {
+"gn": "2875881",
+"lat": 47.615,
+"lon": 7.6646,
+"name": "Lörrach"
+},
+"Löwenburg?": {
+"name": "Löwenburg"
+},
+"Magden": {
+"lat": 47.529,
+"lon": 7.811,
+"name": "Magden"
+},
+"Mainburg": {
+"gn": "2874252",
+"lat": 48.6418,
+"lon": 11.7809,
+"name": "Mainburg"
+},
+"Mainz": {
+"gn": "2874225",
+"lat": 49.9819,
+"lon": 8.2801,
+"name": "Mainz"
+},
+"Maismünster?": {
+"gn": "2995281",
+"lat": 47.7767,
+"lon": 6.9968,
+"name": "Masevaux"
+},
+"Maisprach": {
+"gn": "2659786",
+"lat": 47.5247,
+"lon": 7.8454,
+"name": "Maisprach"
+},
+"Maisprach?": {
+"gn": "2659786",
+"lat": 47.5247,
+"lon": 7.8454,
+"name": "Maisprach"
+},
+"Malatz gassen?": {
+"drop": true
+},
+"March": {
+"lat": 47.17,
+"lon": 8.9,
+"name": "March"
+},
+"Mariastein": {
+"gn": "2771902",
+"lat": 47.5277,
+"lon": 12.0548,
+"name": "Mariastein"
+},
+"Markt": {
+"gn": "2873315",
+"lat": 47.6259,
+"lon": 7.5808,
+"name": "Markt"
+},
+"Mechelen": {
+"gn": "2791537",
+"lat": 51.0257,
+"lon": 4.4776,
+"name": "Mechelen"
+},
+"Meggen": {
+"gn": "2659708",
+"lat": 47.0469,
+"lon": 8.3747,
+"name": "Meggen"
+},
+"Meidburg?": {
+"name": "Meidburg"
+},
+"Meienberg": {
+"gn": "11587095",
+"lat": 47.1195,
+"lon": 8.1222,
+"name": "Meienberg"
+},
+"Meisenheim": {
+"gn": "2872173",
+"lat": 49.7072,
+"lon": 7.6677,
+"name": "Meisenheim"
+},
+"Melin?": {
+"gn": "2659645",
+"lat": 47.5592,
+"lon": 7.8433,
+"name": "Möhlin"
+},
+"Mell?": {
+"name": "Mell"
+},
+"Mely": {
+"gn": "12314043",
+"lat": 46.2085,
+"lon": 4.3157,
+"name": "Mely"
+},
+"Mely?": {
+"gn": "12314043",
+"lat": 46.2085,
+"lon": 4.3157,
+"name": "Mely"
+},
+"Menglertz?": {
+"name": "Menglertz"
+},
+"Messkirch": {
+"gn": "2871609",
+"lat": 47.9946,
+"lon": 9.1148,
+"name": "Messkirch"
+},
+"Metz": {
+"gn": "2994160",
+"lat": 49.1191,
+"lon": 6.1727,
+"name": "Metz"
+},
+"Meymonster?": {
+"name": "Meymonster"
+},
+"Meßkirch": {
+"gn": "2871609",
+"lat": 47.9946,
+"lon": 9.1148,
+"name": "Messkirch"
+},
+"Mindelheim": {
+"gn": "2871045",
+"lat": 48.0458,
+"lon": 10.4922,
+"name": "Mindelheim"
+},
+"Molsheim": {
+"gn": "2993476",
+"lat": 48.5404,
+"lon": 7.492,
+"name": "Molsheim"
+},
+"Montbéliard": {
+"gn": "2992938",
+"lat": 47.5096,
+"lon": 6.7982,
+"name": "Montbéliard"
+},
+"Muespach": {
+"gn": "6617442",
+"lat": 47.5479,
+"lon": 7.3808,
+"name": "Muespach"
+},
+"Mulhouse": {
+"lat": 47.7494,
+"lon": 7.3397,
+"name": "Mulhouse"
+},
+"Mumer?": {
+"name": "Mumer"
+},
+"Munchusen?": {
+"name": "Munchusen"
+},
+"Mundelheim": {
+"gn": "2867617",
+"lat": 51.3555,
+"lon": 6.6846,
+"name": "Mundelheim"
+},
+"Mundelheim?": {
+"gn": "2867617",
+"lat": 51.3555,
+"lon": 6.6846,
+"name": "Mundelheim"
+},
+"Mundelhein?": {
+"name": "Mundelhein"
+},
+"Munster?": {
+"name": "Munster"
+},
+"Muri": {
+"lat": 47.274,
+"lon": 8.338,
+"name": "Muri"
+},
+"Murten": {
+"gn": "2659529",
+"lat": 46.9283,
+"lon": 7.1171,
+"name": "Murten"
+},
+"Muttenz": {
+"gn": "2659522",
+"lat": 47.5227,
+"lon": 7.6451,
+"name": "Muttenz"
+},
+"Märkt": {
+"gn": "2873315",
+"lat": 47.6259,
+"lon": 7.5808,
+"name": "Märkt"
+},
+"Möhlin": {
+"gn": "2659645",
+"lat": 47.5592,
+"lon": 7.8433,
+"name": "Möhlin"
+},
+"Mülhausen": {
+"gn": "2991214",
+"lat": 47.752,
+"lon": 7.3287,
+"name": "Mülhausen"
+},
+"Mümliswil": {
+"gn": "2659554",
+"lat": 47.3426,
+"lon": 7.7039,
+"name": "Mümliswil"
+},
+"Münchenstein": {
+"gn": "2659551",
+"lat": 47.5185,
+"lon": 7.6097,
+"name": "Münchenstein"
+},
+"Münster": {
+"gn": "2867543",
+"lat": 51.9624,
+"lon": 7.6257,
+"name": "Münster"
+},
+"Münster?": {
+"gn": "2867543",
+"lat": 51.9624,
+"lon": 7.6257,
+"name": "Münster"
+},
+"Naberen?": {
+"drop": true
+},
+"Nancy": {
+"gn": "2990999",
+"lat": 48.6844,
+"lon": 6.185,
+"name": "Nancy"
+},
+"Neuchâtel": {
+"gn": "2659496",
+"lat": 46.9918,
+"lon": 6.931,
+"name": "Neuchâtel"
+},
+"Neuenburg": {
+"name": "Neuenburg (nicht bestimmt)"
+},
+"Neuenburg am Rhein": {
+"lat": 47.8147,
+"lon": 7.5611,
+"name": "Neuenburg am Rhein"
+},
+"Neuenburg?": {
+"name": "Neuenburg (nicht bestimmt)"
+},
+"Neuenstadt": {
+"gn": "2865560",
+"lat": 49.235,
+"lon": 9.3322,
+"name": "Neuenstadt"
+},
+"Neuss": {
+"gn": "2864118",
+"lat": 51.1981,
+"lon": 6.685,
+"name": "Neuss"
+},
+"Neuveville": {
+"gn": "11789682",
+"lat": 46.8038,
+"lon": 7.1604,
+"name": "Neuveville"
+},
+"Neuweiler": {
+"gn": "2863876",
+"lat": 48.6667,
+"lon": 8.6,
+"name": "Neuweiler"
+},
+"Nidau": {
+"gn": "2659474",
+"lat": 47.1255,
+"lon": 7.2403,
+"name": "Nidau"
+},
+"Nidau, Le Landeron": {
+"name": "Nidau, Le Landeron"
+},
+"Niederbipp": {
+"gn": "2659470",
+"lat": 47.2717,
+"lon": 7.6958,
+"name": "Niederbipp"
+},
+"Niedern Nügen burg?": {
+"name": "Niedern Nügen burg"
+},
+"Niedernburg": {
+"gn": "2863085",
+"lat": 47.8951,
+"lon": 12.1547,
+"name": "Niedernburg"
+},
+"Nunningen": {
+"gn": "2659427",
+"lat": 47.3941,
+"lon": 7.6195,
+"name": "Nunningen"
+},
+"Nuweiler?": {
+"name": "Nuweiler"
+},
+"Nuwenburg?": {
+"name": "Neuenburg (nicht bestimmt)"
+},
+"Nördlingen": {
+"gn": "2861914",
+"lat": 48.8512,
+"lon": 10.4887,
+"name": "Nördlingen"
+},
+"Nürnberg": {
+"gn": "6556832",
+"lat": 49.4541,
+"lon": 11.0768,
+"name": "Nürnberg"
+},
+"Obernai": {
+"gn": "2989796",
+"lat": 48.4631,
+"lon": 7.481,
+"name": "Obernai"
+},
+"Ochsenhausen": {
+"gn": "2858326",
+"lat": 48.0703,
+"lon": 9.9503,
+"name": "Ochsenhausen"
+},
+"Oensingen": {
+"gn": "2659311",
+"lat": 47.2876,
+"lon": 7.7161,
+"name": "Oensingen"
+},
+"Offenburg": {
+"gn": "2857798",
+"lat": 48.4738,
+"lon": 7.945,
+"name": "Offenburg"
+},
+"Olsberg": {
+"lat": 47.521,
+"lon": 7.783,
+"name": "Olsberg"
+},
+"Olten": {
+"gn": "2659297",
+"lat": 47.35,
+"lon": 7.9033,
+"name": "Olten"
+},
+"Oltingen": {
+"gn": "7286739",
+"lat": 47.4302,
+"lon": 7.9372,
+"name": "Oltingen"
+},
+"Orbe": {
+"lat": 46.7247,
+"lon": 6.532,
+"name": "Orbe"
+},
+"Ormalingen": {
+"gn": "2659286",
+"lat": 47.4694,
+"lon": 7.8725,
+"name": "Ormalingen"
+},
+"Ostheim (Elsass)": {
+"gn": "2989100",
+"lat": 48.16,
+"lon": 7.3698,
+"name": "Ostheim (Elsass)"
+},
+"Ottmarsheim": {
+"gn": "2989084",
+"lat": 47.788,
+"lon": 7.5078,
+"name": "Ottmarsheim"
+},
+"Pforzheim": {
+"gn": "2853969",
+"lat": 48.8844,
+"lon": 8.6989,
+"name": "Pforzheim"
+},
+"Pfullendorf": {
+"gn": "2853930",
+"lat": 47.9261,
+"lon": 9.2578,
+"name": "Pfullendorf"
+},
+"Ponderan?": {
+"name": "Ponderan"
+},
+"Pondevay?": {
+"name": "Pondevay"
+},
+"Pontarlier": {
+"gn": "2986302",
+"lat": 46.9035,
+"lon": 6.3554,
+"name": "Pontarlier"
+},
+"Porrentruy": {
+"gn": "2659171",
+"lat": 47.4173,
+"lon": 7.0757,
+"name": "Porrentruy"
+},
+"Rain": {
+"lat": 48.69,
+"lon": 10.916,
+"name": "Rain"
+},
+"Rapperswil": {
+"gn": "2659099",
+"lat": 47.2256,
+"lon": 8.8223,
+"name": "Rapperswil"
+},
+"Ravensburg": {
+"gn": "2849802",
+"lat": 47.782,
+"lon": 9.6106,
+"name": "Ravensburg"
+},
+"Reichenweier": {
+"gn": "2983451",
+"lat": 48.1667,
+"lon": 7.2971,
+"name": "Reichenweier"
+},
+"Reichshoffen": {
+"gn": "2984136",
+"lat": 48.9329,
+"lon": 7.6656,
+"name": "Reichshoffen"
+},
+"Reigoldswil": {
+"gn": "2659077",
+"lat": 47.3982,
+"lon": 7.6872,
+"name": "Reigoldswil"
+},
+"Reinach": {
+"lat": 47.495,
+"lon": 7.593,
+"name": "Reinach"
+},
+"Reinach?": {
+"lat": 47.495,
+"lon": 7.593,
+"name": "Reinach"
+},
+"Reutlingen": {
+"gn": "2847736",
+"lat": 48.4914,
+"lon": 9.2043,
+"name": "Reutlingen"
+},
+"Rhein": {
+"name": "Rhein"
+},
+"Rheinfelden": {
+"gn": "2847639",
+"lat": 47.5601,
+"lon": 7.7871,
+"name": "Rheinfelden"
+},
+"Rheinwald": {
+"gn": "12021850",
+"lat": 46.5446,
+"lon": 9.2405,
+"name": "Rheinwald"
+},
+"Ribeauvillé": {
+"gn": "2983705",
+"lat": 48.1951,
+"lon": 7.3194,
+"name": "Ribeauvillé"
+},
+"Richshofen?": {
+"name": "Richshofen"
+},
+"Richwil?": {
+"name": "Richwil"
+},
+"Rickenbach?": {
+"name": "Rickenbach"
+},
+"Riehen": {
+"lat": 47.5789,
+"lon": 7.6469,
+"name": "Riehen"
+},
+"Rinach?": {
+"name": "Rinach"
+},
+"Ringow?": {
+"name": "Ringow"
+},
+"Rinwald?": {
+"name": "Rinwald"
+},
+"Riquewihr": {
+"gn": "2983451",
+"lat": 48.1667,
+"lon": 7.2971,
+"name": "Riquewihr"
+},
+"Rischer?": {
+"name": "Rischer"
+},
+"Rottenburg": {
+"gn": "2843729",
+"lat": 48.4763,
+"lon": 8.9353,
+"name": "Rottenburg"
+},
+"Rottenburg?": {
+"gn": "2843729",
+"lat": 48.4763,
+"lon": 8.9353,
+"name": "Rottenburg"
+},
+"Rottweil": {
+"gn": "2843636",
+"lat": 48.1678,
+"lon": 8.6272,
+"name": "Rottweil"
+},
+"Rotz?": {
+"name": "Rotz"
+},
+"Ruswil": {
+"gn": "2658914",
+"lat": 47.0842,
+"lon": 8.1265,
+"name": "Ruswil"
+},
+"Rötteln": {
+"gn": "2843665",
+"lat": 47.6324,
+"lon": 7.6594,
+"name": "Rötteln"
+},
+"Rötz?": {
+"name": "Rötz"
+},
+"Rünenberg": {
+"gn": "2658926",
+"lat": 47.4335,
+"lon": 7.8826,
+"name": "Rünenberg"
+},
+"Saint-Blaise": {
+"lat": 47.0147,
+"lon": 6.9886,
+"name": "Saint-Blaise"
+},
+"Saint-Dié": {
+"gn": "2980827",
+"lat": 48.2843,
+"lon": 6.9492,
+"name": "Saint-Dié"
+},
+"Saint-Hippolyte": {
+"gn": "2979479",
+"lat": 47.3188,
+"lon": 6.8162,
+"name": "Saint-Hippolyte"
+},
+"Saint-Morand": {
+"lat": 47.618,
+"lon": 7.25,
+"name": "Saint-Morand"
+},
+"Saint-Nicolas-de-Port": {
+"gn": "2977880",
+"lat": 48.6286,
+"lon": 6.2967,
+"name": "Saint-Nicolas-de-Port"
+},
+"Sainte-Croix-aux-Mines": {
+"gn": "2980658",
+"lat": 48.2625,
+"lon": 7.2274,
+"name": "Sainte-Croix-aux-Mines"
+},
+"Sainte-Croix-aux-Mines?": {
+"gn": "2980658",
+"lat": 48.2625,
+"lon": 7.2274,
+"name": "Sainte-Croix-aux-Mines"
+},
+"Sainte-Croix-en-Plaine?": {
+"name": "Sainte-Croix-en-Plaine"
+},
+"Salzburg": {
+"gn": "2766823",
+"lat": 47.4167,
+"lon": 13.25,
+"name": "Salzburg"
+},
+"Sankt Ruprecht": {
+"name": "Sankt Ruprecht"
+},
+"Sant Jakop?": {
+"lat": 47.542,
+"lon": 7.62,
+"name": "St. Jakob an der Birs"
+},
+"Sant Niker?": {
+"name": "Sant Niker"
+},
+"Sant Plessy?": {
+"lat": 47.0147,
+"lon": 6.9886,
+"name": "Saint-Blaise"
+},
+"Sant Ruprecht?": {
+"name": "Sankt Ruprecht"
+},
+"Saulgau": {
+"gn": "2841125",
+"lat": 48.0168,
+"lon": 9.5006,
+"name": "Bad Saulgau"
+},
+"Schaffhausen": {
+"gn": "2658761",
+"lat": 47.6973,
+"lon": 8.6349,
+"name": "Schaffhausen"
+},
+"Schaffmat?": {
+"drop": true
+},
+"Schaffmatt": {
+"name": "Schaffmatt"
+},
+"Scharnachtal": {
+"gn": "7669906",
+"lat": 46.6162,
+"lon": 7.698,
+"name": "Scharnachtal"
+},
+"Schlettstadt": {
+"gn": "2975233",
+"lat": 48.2619,
+"lon": 7.4489,
+"name": "Schlettstadt"
+},
+"Schlettstatt": {
+"name": "Schlettstatt"
+},
+"Schliengen": {
+"gn": "2838534",
+"lat": 47.757,
+"lon": 7.5765,
+"name": "Schliengen"
+},
+"Schlierbach?": {
+"gn": "2975441",
+"lat": 47.6829,
+"lon": 7.4074,
+"name": "Schlierbach"
+},
+"Schmyringen?": {
+"name": "Schmyringen"
+},
+"Schneyt?": {
+"name": "Schneyt"
+},
+"Schopfheim": {
+"gn": "2836413",
+"lat": 47.651,
+"lon": 7.8209,
+"name": "Schopfheim"
+},
+"Schorndorf": {
+"gn": "2836320",
+"lat": 48.8054,
+"lon": 9.5272,
+"name": "Schorndorf"
+},
+"Schriesheim": {
+"gn": "2836089",
+"lat": 49.4737,
+"lon": 8.6636,
+"name": "Schriesheim"
+},
+"Schrieth?": {
+"name": "Schrieth"
+},
+"Schussenried": {
+"gn": "2835635",
+"lat": 48.0047,
+"lon": 9.6574,
+"name": "Bad Schussenried"
+},
+"Schwaz": {
+"gn": "2765390",
+"lat": 47.3517,
+"lon": 11.7101,
+"name": "Schwaz"
+},
+"Schwyz": {
+"lat": 47.0207,
+"lon": 8.6541,
+"name": "Schwyz"
+},
+"Schwäbisch Gmünd": {
+"gn": "2835482",
+"lat": 48.7995,
+"lon": 9.7981,
+"name": "Schwäbisch Gmünd"
+},
+"Schwäbisch Hall": {
+"gn": "2835481",
+"lat": 49.1113,
+"lon": 9.7391,
+"name": "Schwäbisch Hall"
+},
+"Schöntal": {
+"lat": 47.359,
+"lon": 7.724,
+"name": "Schöntal"
+},
+"Schöntal (Langenbruck)": {
+"gn": "2836466",
+"lat": 49.345,
+"lon": 9.5339,
+"name": "Schöntal (Langenbruck)"
+},
+"Seltz": {
+"lat": 48.895,
+"lon": 8.107,
+"name": "Seltz"
+},
+"Sempach": {
+"gn": "2658631",
+"lat": 47.1358,
+"lon": 8.1915,
+"name": "Sempach"
+},
+"Senheim?": {
+"lat": 47.8086,
+"lon": 7.1756,
+"name": "Cernay (Sennheim)"
+},
+"Senhein?": {
+"lat": 47.8086,
+"lon": 7.1756,
+"name": "Cernay (Sennheim)"
+},
+"Sennen?": {
+"lat": 47.8086,
+"lon": 7.1756,
+"name": "Cernay (Sennheim)"
+},
+"Sep?": {
+"lat": 47.54,
+"lon": 7.177,
+"name": "Seppois"
+},
+"Sept": {
+"lat": 47.54,
+"lon": 7.177,
+"name": "Seppois"
+},
+"Sept?": {
+"lat": 47.54,
+"lon": 7.177,
+"name": "Seppois"
+},
+"Sierentz": {
+"gn": "2974608",
+"lat": 47.6583,
+"lon": 7.4539,
+"name": "Sierentz"
+},
+"Simmental": {
+"lat": 46.6,
+"lon": 7.45,
+"name": "Simmental"
+},
+"Siritz?": {
+"gn": "2974608",
+"lat": 47.6583,
+"lon": 7.4539,
+"name": "Sierentz"
+},
+"Sissach": {
+"lat": 47.4639,
+"lon": 7.8094,
+"name": "Sissach"
+},
+"Solothurn": {
+"gn": "2658564",
+"lat": 47.2079,
+"lon": 7.5371,
+"name": "Solothurn"
+},
+"Soultz": {
+"gn": "2973993",
+"lat": 47.8885,
+"lon": 7.2286,
+"name": "Soultz (Haut-Rhin)"
+},
+"Soultz (Haut-Rhin)": {
+"gn": "2973993",
+"lat": 47.8885,
+"lon": 7.2286,
+"name": "Soultz (Haut-Rhin)"
+},
+"Soultz (Haut-Rhin)?": {
+"gn": "2973993",
+"lat": 47.8885,
+"lon": 7.2286,
+"name": "Soultz (Haut-Rhin)"
+},
+"Speyer": {
+"gn": "2830582",
+"lat": 49.3208,
+"lon": 8.4311,
+"name": "Speyer"
+},
+"St-Blaise": {
+"name": "St-Blaise"
+},
+"St. Blasien": {
+"gn": "6558150",
+"lat": 47.7667,
+"lon": 8.1333,
+"name": "St. Blasien"
+},
+"St. Blasien?": {
+"gn": "6558150",
+"lat": 47.7667,
+"lon": 8.1333,
+"name": "St. Blasien"
+},
+"St. Gallen": {
+"gn": "2658821",
+"lat": 47.25,
+"lon": 9.25,
+"name": "St. Gallen"
+},
+"St. Jakob an der Birs": {
+"lat": 47.542,
+"lon": 7.62,
+"name": "St. Jakob an der Birs"
+},
+"St. Morand": {
+"name": "St. Morand"
+},
+"St. Pantaleon": {
+"lat": 47.454,
+"lon": 7.665,
+"name": "St. Pantaleon"
+},
+"St. Peter?": {
+"name": "St. Peter"
+},
+"St. Urban": {
+"gn": "7871686",
+"lat": 46.7613,
+"lon": 14.1666,
+"name": "St. Urban"
+},
+"Steckborn": {
+"gn": "2658495",
+"lat": 47.6667,
+"lon": 8.9833,
+"name": "Steckborn"
+},
+"Stein": {
+"gn": "2658490",
+"lat": 47.544,
+"lon": 7.9526,
+"name": "Stein"
+},
+"Stein am Rhein": {
+"gn": "2658489",
+"lat": 47.6593,
+"lon": 8.8596,
+"name": "Stein am Rhein"
+},
+"Stein?": {
+"gn": "2658490",
+"lat": 47.544,
+"lon": 7.9526,
+"name": "Stein"
+},
+"Steinen": {
+"lat": 47.644,
+"lon": 7.74,
+"name": "Steinen"
+},
+"Stiffe?": {
+"name": "Stiffe"
+},
+"Strassburg": {
+"gn": "2973783",
+"lat": 48.5839,
+"lon": 7.7455,
+"name": "Strassburg"
+},
+"Strit?": {
+"drop": true
+},
+"Studa?": {
+"name": "Studa"
+},
+"Stuttgart": {
+"gn": "2825297",
+"lat": 48.7823,
+"lon": 9.177,
+"name": "Stuttgart"
+},
+"Stüsslingen": {
+"gn": "7287253",
+"lat": 47.395,
+"lon": 7.9695,
+"name": "Stüsslingen"
+},
+"Subingen?": {
+"name": "Subingen"
+},
+"Sultz?": {
+"gn": "2973993",
+"lat": 47.8885,
+"lon": 7.2286,
+"name": "Soultz (Haut-Rhin)"
+},
+"Sulz": {
+"gn": "2658452",
+"lat": 47.536,
+"lon": 8.0963,
+"name": "Sulz"
+},
+"Sumiswald": {
+"gn": "2658449",
+"lat": 47.0275,
+"lon": 7.7453,
+"name": "Sumiswald"
+},
+"Sursee": {
+"gn": "2658440",
+"lat": 47.1709,
+"lon": 8.1111,
+"name": "Sursee"
+},
+"Sélestat": {
+"gn": "2975233",
+"lat": 48.2619,
+"lon": 7.4489,
+"name": "Sélestat"
+},
+"Tanbach?": {
+"name": "Tanbach"
+},
+"Tatenriet?": {
+"gn": "3021629",
+"lat": 47.508,
+"lon": 6.9997,
+"name": "Delle"
+},
+"Tecknau": {
+"gn": "2658411",
+"lat": 47.4491,
+"lon": 7.8849,
+"name": "Tecknau"
+},
+"Tenkingen?": {
+"name": "Tenkingen"
+},
+"Tenniken": {
+"gn": "7287290",
+"lat": 47.4326,
+"lon": 7.8149,
+"name": "Tenniken"
+},
+"Tettnang": {
+"gn": "2823368",
+"lat": 47.6686,
+"lon": 9.5913,
+"name": "Tettnang"
+},
+"Thann": {
+"gn": "2973013",
+"lat": 47.8079,
+"lon": 7.103,
+"name": "Thann"
+},
+"Therwil": {
+"gn": "2658386",
+"lat": 47.4994,
+"lon": 7.5567,
+"name": "Therwil"
+},
+"Thierstein": {
+"lat": 47.413,
+"lon": 7.615,
+"name": "Thierstein"
+},
+"Thun": {
+"gn": "2658377",
+"lat": 46.7512,
+"lon": 7.6217,
+"name": "Thun"
+},
+"Thurgau": {
+"lat": 47.58,
+"lon": 9.07,
+"name": "Thurgau"
+},
+"Thuricken?": {
+"name": "Thuricken"
+},
+"Toß?": {
+"name": "Toß"
+},
+"Trimbach": {
+"gn": "2658312",
+"lat": 47.3656,
+"lon": 7.8868,
+"name": "Trimbach"
+},
+"Turstelhoff?": {
+"name": "Turstelhoff"
+},
+"Uffen?": {
+"name": "Uffen"
+},
+"Uffheim": {
+"gn": "2971402",
+"lat": 47.6503,
+"lon": 7.4423,
+"name": "Uffheim"
+},
+"Ulm": {
+"gn": "2820256",
+"lat": 48.3984,
+"lon": 9.9916,
+"name": "Ulm"
+},
+"Untersee": {
+"lat": 46.6855,
+"lon": 7.8463,
+"name": "Untersee"
+},
+"Unterwalden": {
+"lat": 46.88,
+"lon": 8.27,
+"name": "Unterwalden"
+},
+"Urach": {
+"gn": "2818246",
+"lat": 48.4911,
+"lon": 9.4001,
+"name": "Urach"
+},
+"Uri": {
+"lat": 46.88,
+"lon": 8.64,
+"name": "Uri"
+},
+"Urlen ?": {
+"name": "Urlen"
+},
+"Urlen?": {
+"name": "Urlen"
+},
+"Uttental ?": {
+"name": "Uttental"
+},
+"Uttental?": {
+"name": "Uttental"
+},
+"Utzwiler?": {
+"name": "Utzwiler"
+},
+"Uznach": {
+"gn": "2658210",
+"lat": 47.2242,
+"lon": 8.9826,
+"name": "Uznach"
+},
+"Vach?": {
+"name": "Vach"
+},
+"Varmergken?": {
+"gn": "7287422",
+"lat": 46.8791,
+"lon": 6.7573,
+"name": "Vaumarcus"
+},
+"Vasperg?": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"Vaumarcus": {
+"gn": "7287422",
+"lat": 46.8791,
+"lon": 6.7573,
+"name": "Vaumarcus"
+},
+"Volkensperg?": {
+"lat": 47.5536,
+"lon": 7.4433,
+"name": "Folgensbourg"
+},
+"Waadt": {
+"lat": 46.6,
+"lon": 6.6,
+"name": "Waadt"
+},
+"Wagenburg": {
+"gn": "6292424",
+"lat": 47.3446,
+"lon": 8.7683,
+"name": "Wagenburg"
+},
+"Waldenburg": {
+"gn": "2658071",
+"lat": 47.3833,
+"lon": 7.75,
+"name": "Waldenburg"
+},
+"Waldenburg und Liestal": {
+"name": "Waldenburg und Liestal"
+},
+"Waldshut": {
+"gn": "3214112",
+"lat": 47.7056,
+"lon": 8.255,
+"name": "Waldshut"
+},
+"Wallden?": {
+"gn": "2658071",
+"lat": 47.3833,
+"lon": 7.75,
+"name": "Waldenburg"
+},
+"Wallen?": {
+"name": "Wallen"
+},
+"Wallenberg": {
+"gn": "2658071",
+"lat": 47.3833,
+"lon": 7.75,
+"name": "Waldenburg"
+},
+"Wallenberg?": {
+"gn": "2658071",
+"lat": 47.3833,
+"lon": 7.75,
+"name": "Waldenburg"
+},
+"Wallis": {
+"lat": 46.2,
+"lon": 7.6,
+"name": "Wallis"
+},
+"Wehr": {
+"gn": "2813262",
+"lat": 47.6298,
+"lon": 7.9042,
+"name": "Wehr"
+},
+"Weissenhorn": {
+"gn": "2811879",
+"lat": 48.305,
+"lon": 10.1605,
+"name": "Weissenhorn"
+},
+"Wenslingen": {
+"gn": "7287560",
+"lat": 47.4432,
+"lon": 7.91,
+"name": "Wenslingen"
+},
+"Wer?": {
+"name": "Wer"
+},
+"Werd ?": {
+"name": "Werd"
+},
+"Werdenberg": {
+"gn": "6458880",
+"lat": 47.1774,
+"lon": 9.463,
+"name": "Werdenberg"
+},
+"Werer?": {
+"name": "Werer"
+},
+"Werlin?": {
+"name": "Werlin"
+},
+"Werr?": {
+"name": "Werr"
+},
+"Wertz?": {
+"name": "Wertz"
+},
+"Wesen": {
+"gn": "11612381",
+"lat": 48.2155,
+"lon": 13.2425,
+"name": "Wesen"
+},
+"Wesser?": {
+"name": "Wesser"
+},
+"Wiedlisbach": {
+"gn": "2658006",
+"lat": 47.2519,
+"lon": 7.6461,
+"name": "Wiedlisbach"
+},
+"Wien": {
+"gn": "2761367",
+"lat": 48.2082,
+"lon": 16.3717,
+"name": "Wien"
+},
+"Wignow?": {
+"name": "Wignow"
+},
+"Wil": {
+"lat": 47.4615,
+"lon": 9.0455,
+"name": "Wil"
+},
+"Wil SG": {
+"gn": "2657996",
+"lat": 47.4615,
+"lon": 9.0455,
+"name": "Wil SG"
+},
+"Wil?": {
+"lat": 47.4615,
+"lon": 9.0455,
+"name": "Wil"
+},
+"Willisau": {
+"gn": "2657978",
+"lat": 47.1218,
+"lon": 7.9942,
+"name": "Willisau"
+},
+"Wiltbad?": {
+"name": "Wiltbad"
+},
+"Wintersingen": {
+"gn": "7287591",
+"lat": 47.4961,
+"lon": 7.8271,
+"name": "Wintersingen"
+},
+"Winterthur": {
+"gn": "2657970",
+"lat": 47.5056,
+"lon": 8.7241,
+"name": "Winterthur"
+},
+"Wissenburg?": {
+"gn": "2967325",
+"lat": 49.0371,
+"lon": 7.9455,
+"name": "Weissenburg"
+},
+"Wisskilch": {
+"name": "Wisskilch"
+},
+"Wittelsbach": {
+"gn": "2807368",
+"lat": 47.9333,
+"lon": 7.9333,
+"name": "Wittelsbach"
+},
+"Wittelsbach?": {
+"gn": "2807368",
+"lat": 47.9333,
+"lon": 7.9333,
+"name": "Wittelsbach"
+},
+"Wittelspach?": {
+"name": "Wittelspach"
+},
+"Witterswil": {
+"gn": "7287597",
+"lat": 47.4875,
+"lon": 7.526,
+"name": "Witterswil"
+},
+"Wittnau": {
+"gn": "2657967",
+"lat": 47.4814,
+"lon": 7.9758,
+"name": "Wittnau"
+},
+"Wißkilch?": {
+"name": "Wisskilch"
+},
+"Wohlen": {
+"lat": 47.352,
+"lon": 8.278,
+"name": "Wohlen"
+},
+"Württemberg": {
+"lat": 48.65,
+"lon": 9.2,
+"name": "Württemberg"
+},
+"Würzburg": {
+"gn": "2805615",
+"lat": 49.7939,
+"lon": 9.9512,
+"name": "Würzburg"
+},
+"Zeglingen": {
+"gn": "2657934",
+"lat": 47.4172,
+"lon": 7.9062,
+"name": "Zeglingen"
+},
+"Zeiningen": {
+"gn": "7287627",
+"lat": 47.5432,
+"lon": 7.8763,
+"name": "Zeiningen"
+},
+"Ziehen?": {
+"name": "Ziehen"
+},
+"Zimmersheim": {
+"gn": "2967137",
+"lat": 47.7208,
+"lon": 7.3885,
+"name": "Zimmersheim"
+},
+"Zinlbruck?": {
+"name": "Zinlbruck"
+},
+"Zug": {
+"gn": "2657908",
+"lat": 47.1724,
+"lon": 8.5175,
+"name": "Zug"
+},
+"Zunzgen": {
+"gn": "2657899",
+"lat": 47.4492,
+"lon": 7.8079,
+"name": "Zunzgen"
+},
+"Zwingen": {
+"gn": "2657886",
+"lat": 47.4382,
+"lon": 7.5303,
+"name": "Zwingen"
+},
+"Zürich": {
+"gn": "2657896",
+"lat": 47.3667,
+"lon": 8.55,
+"name": "Zürich"
+},
+"babenhussen?": {
+"name": "babenhussen"
+},
+"bergen?": {
+"name": "bergen"
+},
+"bergt?": {
+"lat": 48.4497,
+"lon": 6.7403,
+"name": "Bergart (wohl Baccarat)"
+},
+"bewee?": {
+"name": "bewee"
+},
+"idrion?": {
+"drop": true
+},
+"is?": {
+"lat": 47.006,
+"lon": 7.106,
+"name": "Ins"
+},
+"munster?": {
+"name": "munster"
+},
+"nidend zimmis?": {
+"drop": true
+},
+"nuwenburg?": {
+"name": "Neuenburg (nicht bestimmt)"
+},
+"rort?": {
+"name": "rort"
+},
+"senhein?": {
+"lat": 47.8086,
+"lon": 7.1756,
+"name": "Cernay (Sennheim)"
+},
+"steygen?": {
+"name": "steygen"
+},
+"uinserenge?": {
+"drop": true
+},
+"varsperg?": {
+"lat": 47.4958,
+"lon": 7.8689,
+"name": "Farnsburg"
+},
+"zu roß?": {
+"drop": true
+},
+"Ägensteten?": {
+"name": "Ägensteten"
+},
+"Épinal": {
+"gn": "3020035",
+"lat": 48.1832,
+"lon": 6.453,
+"name": "Épinal"
+},
+"Öhringen": {
+"gn": "2857565",
+"lat": 49.1988,
+"lon": 9.5072,
+"name": "Öhringen"
+},
+"Öhringen?": {
+"gn": "2857565",
+"lat": 49.1988,
+"lon": 9.5072,
+"name": "Öhringen"
+},
+"Österreich": {
+"lat": 48.2,
+"lon": 15.6,
+"name": "Österreich"
+},
+"Öttingen": {
+"gn": "2857847",
+"lat": 48.9527,
+"lon": 10.6046,
+"name": "Oettingen"
+},
+"Öttingen?": {
+"gn": "2857847",
+"lat": 48.9527,
+"lon": 10.6046,
+"name": "Oettingen"
+},
+"Üttenhin?": {
+"name": "Üttenhin"
+},
+"’s-Hertogenbosch": {
+"gn": "2747351",
+"lat": 51.6992,
+"lon": 5.3042,
+"name": "'s-Hertogenbosch"
+}
+}

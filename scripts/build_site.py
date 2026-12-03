@@ -49,6 +49,14 @@ def main():
     drafts = {x["id"]: x for x in jsonl("regests/drafts.jsonl") if x.get("regest")}
     links = load("data/sections.json") if (ROOT / "data/sections.json").exists() else {}
 
+    ents = {x["key"]: x["entities"] for x in jsonl("entities/claude-opus-5-5.jsonl")}
+    reg, occ = {}, {}
+    for f in ("places", "persons", "orgs"):
+        if (ROOT / f"registers/{f}.json").exists():
+            for i, e in load(f"registers/{f}.json")["entries"].items():
+                reg[i] = e
+                for k, s, t in e["occ"]:
+                    occ[(k, s, t, e["kind"])] = i
     where = {k: (d["id"], i + 1) for d in D["documents"] for i, k in enumerate(d["pages"])}
     n_in = sum(len(d["pages"]) for d in D["documents"])
     missing = sorted(set(pages) - set(where)); unknown = sorted(set(where) - set(pages))
@@ -72,6 +80,12 @@ def main():
                 t = "\n".join(cut_loop(lines) if x.get("truncated") else lines)
                 rec["readings"][r] = {"text": t, **({"truncated": True} if x.get("truncated") else {})}
                 read[r] += 1
+            if ents.get(k) and "claude-opus-5-5" in rec["readings"]:
+                rec["ents"] = [{**{a: e[a] for a in ("type", "start", "end", "r", "when") if a in e},
+                                **({"reg": occ[q]} if (q := (k, e["start"], e["end"], {"per": "person"}.get(e["type"], e["type"]))) in occ else {})} for e in ents[k]]
+                for e in ents[k]:
+                    if rec["readings"]["claude-opus-5-5"]["text"][e["start"]:e["end"]] != e["text"]:
+                        sys.exit(f"{k}: the tagging does not fit the reading; run ops/ner_job.sh")
             rec["dis"] = {}
             for a, b in itertools.combinations([r for r in ids if rec["readings"].get(r, {}).get("text")], 2):
                 ta, tb = flat(rec["readings"][a]["text"]), flat(rec["readings"][b]["text"])
@@ -102,8 +116,22 @@ def main():
     for r in readers:
         r["pages_read"] = read[r["id"]]
         dump(OUT / "search" / f"{r['id']}.json", search[r["id"]])
+    if reg:
+        out = {}
+        for i, e in reg.items():
+            x = {"k": e["kind"], "n": e["name"], "m": e["mentions"], "f": e["forms"][:40], "p": [[*where[k], s] for k, s, _ in e["occ"]]}
+            for a, b in (("names", "o"), ("roles", "r"), ("geo", "g"), ("wikidata", "w"), ("candidates", "c"), ("one", "one")):
+                if e.get(a):
+                    x[b] = e[a]
+            if e["kind"] == "person" and not e.get("one"):
+                w = e["name"].split(); x["s"] = " ".join(w[1:] + w[:1]) if len(w) > 1 else e["name"]
+            out[i] = x
+        dump(OUT / "registers.json", out)
     dump(OUT / "readers.json", readers)
-    dump(OUT / "index.json", {"pages": len(pages), "holdings": D["holdings"], "docs": index, "test": load("data/test.json"),
+    eco = (ROOT / "economy/economy.json").exists()
+    if eco:
+        dump(OUT / "economy.json", load("economy/economy.json"))
+    dump(OUT / "index.json", {"economy": eco, "pages": len(pages), "holdings": D["holdings"], "docs": index, "test": load("data/test.json"),
                              "about": (ROOT / "data/about_de.html").read_text(encoding="utf-8"), "about_en": (ROOT / "data/about_en.html").read_text(encoding="utf-8")})
     for name in ("images", "thumbs"):
         dst = ROOT / "site" / name

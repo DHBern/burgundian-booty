@@ -1,0 +1,123 @@
+{
+"same": {},
+"hls": [
+{
+"name": "Bernhard Schilling",
+"hls": "019278",
+"label": "Bernhard Schilling",
+"dates": "erwähnt 1464, † 1487",
+"grade": "wahrscheinlich",
+"note": "Ratsherr der Hohen Stube 1466–1476"
+},
+{
+"name": "Peter Rot",
+"hls": "019272",
+"label": "Peter Rot",
+"dates": "erwähnt 1452, † 1487",
+"grade": "wahrscheinlich",
+"note": "in den Akten Ritter, Hauptmann und alt Bürgermeister"
+},
+{
+"name": "Lienhard Grieb",
+"hls": "019221",
+"label": "Leonhard Grieb",
+"dates": "1439–1516",
+"grade": "wahrscheinlich",
+"note": "in den Akten Oberster Zunftmeister; der gleichnamige Sohn (* um 1460) ist nicht ausgeschlossen"
+},
+{
+"name": "Hans von Bärenfels",
+"hls": "014724",
+"label": "Johannes von Bärenfels",
+"dates": "bezeugt ab 1451, † 1495",
+"grade": "wahrscheinlich",
+"note": "in den Akten Ritter und Bürgermeister"
+},
+{
+"name": "Oswald von Thierstein",
+"hls": "019295",
+"label": "Oswald von Thierstein",
+"dates": "um 1435–1488",
+"grade": "wahrscheinlich"
+},
+{
+"name": "Ludwig Kilchmann",
+"hls": "019244",
+"label": "Ludwig Kilchmann",
+"dates": "1450–1518",
+"grade": "wahrscheinlich"
+},
+{
+"name": "Peter Bischoff",
+"hls": "019180",
+"label": "Peter Bischoff",
+"dates": "erwähnt 1470, † 1510",
+"grade": "wahrscheinlich",
+"note": "laut HLS Teilnehmer an der Schlacht bei Grandson"
+},
+{
+"name": "Hans Zschekkenbürlin",
+"hls": "019307",
+"label": "Hans Zscheckenbürlin",
+"dates": "erwähnt 1408, † 1477",
+"grade": "wahrscheinlich"
+},
+{
+"name": "Heinrich Zeigler",
+"hls": "019301",
+"label": "Heinrich Zeigler",
+"dates": "um 1410–um 1481",
+"grade": "möglich"
+},
+{
+"name": "Heinrich Iselin",
+"hls": "019239",
+"label": "Heinrich Iselin",
+"dates": "1439–1490",
+"grade": "möglich"
+},
+{
+"name": "Peter Offenburg",
+"hls": "019263",
+"label": "Peter Offenburg",
+"dates": "1458–1514",
+"grade": "möglich"
+},
+{
+"name": "Heinrich Strübin",
+"hls": "019289",
+"label": "Heinrich Strübin",
+"dates": "vor 1450–1517",
+"grade": "möglich",
+"note": "laut HLS 1476 Wirt zur Sonne in Liestal"
+},
+{
+"name": "Eucharius Holzach",
+"hls": "019231",
+"label": "Eucharius Holzach",
+"dates": "vor 1480–1521",
+"grade": "möglich"
+},
+{
+"name": "Niklaus von Scharnachtal",
+"hls": "017130",
+"label": "Niklaus von Scharnachtal",
+"dates": "um 1419–1489",
+"grade": "möglich"
+},
+{
+"name": "Wilhelm Herter",
+"hls": "023778",
+"label": "Wilhelm Herter von Hertenegg",
+"dates": "1424–1477",
+"grade": "möglich"
+},
+{
+"name": "Balthasar Hutschi",
+"hls": "018350",
+"label": "Balthasar Hützschin",
+"dates": "um 1430–1481/84",
+"grade": "möglich"
+}
+]
+}

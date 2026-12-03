@@ -1,0 +1,37 @@
+{
+"Kloster St. Clara": "Kloster St. Klara",
+"Kloster an den Steinen": "Kloster Steinen",
+"Fugger (Handelsgesellschaft Augsburg)": "Fugger",
+"Gesellschaft zum Sufzen": "Gesellschaft zum Seufzen (Hohe Stube)",
+"Gesellschaft zur Hohen Stube": "Gesellschaft zum Seufzen (Hohe Stube)",
+"Hohe Stube zum Seufzen": "Gesellschaft zum Seufzen (Hohe Stube)",
+"Zunft zum Bären": "Zunft zu Hausgenossen",
+"Krämer": "Zunft zu Safran",
+"Zunft zum Goldenen Stern (Scherer und Maler)": "Zunft zum Goldenen Stern",
+"Zunft zu Scherern": "Zunft zum Goldenen Stern",
+"Zunft zu Schiffleuten und Fischern": "Zunft zu Fischern und Schiffleuten",
+"Zunft zu Fischern": "Zunft zu Fischern und Schiffleuten",
+"Zunft zu Schiffleuten": "Zunft zu Fischern und Schiffleuten",
+"Amt Farnsburg": "Gemeinde Farnsburg",
+"Gemeinde Farsperg": "Gemeinde Farnsburg",
+"Amt Waldenburg": "Gemeinde Waldenburg",
+"Herrschaft Homburg": "Gemeinde Homburg",
+"Siechenhaus St. Jakob an der Birs": "Siechenhaus St. Jakob",
+"St. Ulrich (Basel)": "Priorat St. Ulrich",
+"Stift Jung-Sankt-Peter Strassburg": "Stift Jung-St. Peter Strassburg",
+"Gesellschaft der Rebleute (Kleinbasel)": "Gesellschaft zum Rebhaus",
+"Kleinbasler Rebleute": "Gesellschaft zum Rebhaus",
+"Unterwaldner": "Eidgenossen",
+"collegio": {
+"drop": true
+},
+"Vasnis": {
+"drop": true
+},
+"Werleute": {
+"drop": true
+},
+"Schinder": {
+"drop": true
+}
+}

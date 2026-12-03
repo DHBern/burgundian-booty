@@ -71,6 +71,10 @@ def parse(s):
     s = re.sub(r"\b(minus|minder|minre|min|on|one)\b", " minus ", s)
     s = re.sub(r"(\d)\s*½", r"\1½", s)
     s = re.sub(r"([ijvxlcm0-9½+])(ß|℔)", r"\1 \2", s); s = re.sub(r"\b([ijvxlcm]+)(lib|fl|gl)\b", r"\1 \2", s)
+    haller = bool(re.search(r"\b(lib|ß|d)\s+(in\s+)?(haller|heller)", s))
+    if haller:
+        s = re.sub(r"\b(haller|heller)\w*", " ", s)
+    s = re.sub(r"\bsant\s+andres", " ", s)
     toks, out, num, sign = s.split(), {}, [], 1
     i = 0
     while i < len(toks):
@@ -106,7 +110,8 @@ def parse(s):
     if out.get("ort"):                                # a quarter of a gulden
         out["gulden"] = out.get("gulden", 0) + out.pop("ort") / 4
     if any(u in out for u in ("lib", "ß", "d")):
-        out["d"] = out.pop("lib", 0) * 240 + out.pop("ß", 0) * 12 + out.pop("d", 0)
+        v = out.pop("lib", 0) * 240 + out.pop("ß", 0) * 12 + out.pop("d", 0)
+        out["haller" if haller else "d"] = v          # pounds in Haller money are not Basel pounds
     return out
 
 

@@ -23,7 +23,7 @@
   function applyLang() {
     document.documentElement.lang = LANG;
     document.title = T("Basel and the Burgundian Booty", "Basel und die Burgunderbeute");
-    const nav = { docs: T("Documents", "Dokumente"), search: T("Search", "Suche"), readers: T("Readers", "Leser"), about: T("About", "Über") };
+    const nav = { docs: T("Documents", "Dokumente"), search: T("Search", "Suche"), loot: T("Workbench", "Werkbank"), places: T("Map", "Karte"), names: T("Names", "Namen"), readers: T("Readers", "Leser"), about: T("About", "Über") };
     document.querySelectorAll("[data-nav]").forEach((a) => { a.textContent = nav[a.dataset.nav]; });
     document.querySelector(".brand").innerHTML = `${T("Basel and the Burgundian Booty", "Basel und die Burgunderbeute")} <span>· ${T("readings", "Lesungen")}</span>`;
     document.querySelectorAll("[data-lang]").forEach((b) => {
@@ -63,9 +63,14 @@
     const view = parts[0] === "doc" ? "doc/" + parts[1] : path;
     if (state.lastView !== undefined && state.lastView !== view) window.scrollTo(0, 0);
     state.lastView = view;
+    destroyMap(); hideTip();
     if (parts[0] !== "doc") { destroyOsd(); cur = null; }
     if (parts[0] === "search") return showSearch(new URLSearchParams(qs || ""));
     if (parts[0] === "doc" && parts[1]) return showDoc(parts[1], +(parts[2] || 1), parts[3]);
+    if (parts[0] === "loot" && window.LOOT) return window.LOOT.show(parts[1] || "", new URLSearchParams(qs || ""));
+    if (parts[0] === "places") return showRegister("place", new URLSearchParams(qs || ""));
+    if (parts[0] === "names") return showRegister(new URLSearchParams(qs || "").get("k") === "org" ? "org" : "person", new URLSearchParams(qs || ""));
+    if (parts[0] === "entry" && parts[1]) return showEntry(parts[1]);
     if (parts[0] === "readers") return showReaders();
     if (parts[0] === "about") return showAbout();
     return showList();
@@ -244,6 +249,7 @@
           <h1>${esc(titleOf(d))}</h1>
           ${loc(d, "note") ? `<p class="small">${esc(loc(d, "note"))}${d.link ? ` <a href="${esc(d.link)}" target="_blank" rel="noopener">${esc(d.link_label || d.link)} ↗</a>` : ""}</p>` : ""}
           ${draftBlock(d.draft)}
+          <div id="dnames" class="dnames"></div>
           <div class="pages"><span class="lbl">${T("Photo", "Aufnahme")}</span>${pages.map((p, i) => `<a class="pg ${i + 1 === pageNo ? "on" : ""}" href="${docHref(id, i + 1)}" ${i + 1 === pageNo ? 'aria-current="page"' : ""}${p.label ? ` title="${esc(p.label)}"` : ""}>${i + 1}</a>`).join("")}
             <button type="button" class="linkish imgtoggle" id="imgtoggle" aria-pressed="${showImg}">${showImg ? T("Hide image", "Bild ausblenden") : T("Show image", "Bild zeigen")}</button></div>
           ${refLinks(page)}
@@ -268,6 +274,9 @@
     const det = app.querySelector("details.regest");
     det && det.addEventListener("toggle", () => store.set("regest", det.open));
     const rd = document.getElementById("reading");
+    rd.addEventListener("mouseover", entTip);
+    rd.addEventListener("click", entTip);
+    if (state.reg) fillNames(id); else loadReg().then(() => fillNames(id)).catch(() => {});
     rd.addEventListener("mouseover", onLineHover);
     rd.addEventListener("mouseleave", () => { if (!pinned) clearRows(); });
     rd.addEventListener("click", onLineClick);
@@ -283,6 +292,152 @@
       <p class="small muted">${T(`Drafted by ${esc(d.model)} from the uncorrected reading ${esc(readerLabel(d.reader))}, not checked by anyone; in German.`,
         `Entworfen von ${esc(d.model)} aus der unkorrigierten Lesung ${esc(readerLabel(d.reader))}, von niemandem geprüft.`)}</p>
     </details>`;
+  }
+
+
+  /* ---------- register (registers/*.json, scripts/register.py): generated, unchecked ---------- */
+  const KINDS = { place: ["place", "Ort", "places", "Orte"], person: ["person", "Person", "persons", "Personen"], org: ["organisation", "Organisation", "organisations", "Organisationen"] };
+  const kindName = (k, n = 1) => { const x = KINDS[k] || [k, k, k, k]; return n === 1 ? T(x[0], x[1]) : T(x[2], x[3]); };
+  const entryHref = (id) => `#/entry/${encodeURIComponent(id)}`;
+  function loadReg() {
+    if (!state.regP) state.regP = json("data/registers.json").then((r) => {
+      state.reg = r;
+      state.regDocs = new Map();
+      for (const [id, e] of Object.entries(r)) { e.id = id; for (const [d] of e.p) { if (!state.regDocs.has(d)) state.regDocs.set(d, new Map()); const m = state.regDocs.get(d); m.set(id, (m.get(id) || 0) + 1); } }
+      return r;
+    });
+    return state.regP;
+  }
+  const nDocs = (e) => new Set(e.p.map((x) => x[0])).size;
+  const isFirst = (e) => e.one;   // a forename only: kept per document
+  const autoBadge = () => `<span class="badge auto" title="${esc(T("Generated from the automatic tagging; unchecked", "Aus der automatischen Auszeichnung erzeugt; ungeprüft"))}">${T("automatic", "automatisch")}</span>`;
+  let map = null;
+  function destroyMap() { if (map) { map.remove(); map = null; } }
+  function drawMap(el, entries, zoomTo, opt = {}) {
+    if (!window.L || !el) return;
+    destroyMap();
+    map = L.map(el, { scrollWheelZoom: false, attributionControl: true });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "© OpenStreetMap", maxZoom: 17 }).addTo(map);
+    const b = [];
+    for (const e of entries.slice().sort((x, y) => y.m - x.m)) {
+      const c = L.circleMarker(e.g, { radius: zoomTo ? 9 : opt.r ? opt.r(e) : 4 + 2.2 * Math.sqrt(nDocs(e)), weight: 1.5, fillOpacity: .45, className: "lf-place" + (opt.cls ? " " + opt.cls(e) : "") }).addTo(map);
+      c.bindTooltip(opt.tip ? opt.tip(e) : `<b>${esc(e.n)}</b> · ${num(e.m)} ${P(e.m, "mention", "mentions", "Nennung", "Nennungen")}`);
+      if (!zoomTo) c.on("click", () => { location.hash = opt.href ? opt.href(e) : entryHref(e.id); });
+      b.push(e.g);
+    }
+    if (zoomTo) map.setView(entries[0].g, 9); else map.fitBounds(L.latLngBounds(b.filter((g) => g[0] > 45.8 && g[0] < 49.8 && g[1] > 5 && g[1] < 11.5)), { padding: [20, 20] });
+  }
+  function regRow(e) {
+    const roles = (e.r || []).slice(0, 3).map(([r]) => r).join(", ");
+    const forms = e.f.slice(0, 5).map(([f]) => f).join(", ");
+    return `<div class="row rrow2"><span class="body"><a class="who" href="${entryHref(e.id)}">${esc(e.n)}</a>${e.c ? ` <span class="badge">HLS ${esc(e.c[0].grade)}</span>` : ""}
+      ${roles ? `<span class="small muted" lang="de">${esc(roles)}</span>` : ""}<span class="reg small" lang="und">${esc(forms)}</span></span>
+      <span class="num small">${num(e.m)} ${P(e.m, "mention", "mentions", "Nennung", "Nennungen")}<br>${num(nDocs(e))} ${P(nDocs(e), "document", "documents", "Dokument", "Dokumente")}</span></div>`;
+  }
+  async function showRegister(kind, params) {
+    setNav(kind === "place" ? "places" : "names");
+    app.innerHTML = `<p class="loading">…</p>`;
+    const r = await loadReg();
+    if (!location.hash.startsWith(kind === "place" ? "#/places" : "#/names")) return;
+    const all = Object.values(r).filter((e) => e.k === kind);
+    const geo = all.filter((e) => e.g);
+    const intro = {
+      place: T(`${num(all.length)} places named in the readings, ${num(geo.length)} of them on the map. A circle grows with the number of documents that name the place.`, `${num(all.length)} Orte, die in den Lesungen vorkommen, ${num(geo.length)} davon auf der Karte. Ein Kreis wächst mit der Zahl der Dokumente, die den Ort nennen.`),
+      person: T(`${num(all.length)} names of persons. An entry stands for one name, not certainly for one person: two men called Hans Scherer share it. Forenames without a surname are kept apart by document.`, `${num(all.length)} Personennamen. Ein Eintrag steht für einen Namen, nicht sicher für eine Person: Zwei Männer namens Hans Scherer teilen ihn sich. Blosse Vornamen sind nach Dokument getrennt.`),
+      org: T(`${num(all.length)} guilds, monasteries, communities and other bodies.`, `${num(all.length)} Zünfte, Klöster, Gemeinden und andere Körperschaften.`) }[kind];
+    app.innerHTML = `<section class="intro"><h1>${kind === "place" ? T("Places", "Orte") : T("Names", "Namen")} ${autoBadge()}</h1>
+      ${kind !== "place" ? `<p class="seg"><button type="button" data-k="person" class="${kind === "person" ? "on" : ""}">${kindName("person", 2)}</button><button type="button" data-k="org" class="${kind === "org" ? "on" : ""}">${kindName("org", 2)}</button></p>` : ""}
+      <p>${intro}</p><p class="small muted">${T("Tagged by Claude Sonnet 5.5 in the Claude Opus reading and joined by rule; nobody has checked the entries. The transcription and the original it copies both count.", "Von Claude Sonnet 5.5 in der Lesung von Claude Opus ausgezeichnet und nach Regeln zusammengeführt; niemand hat die Einträge geprüft. Abschrift und Original zählen beide.")}</p></section>
+      ${kind === "place" ? `<div id="maplayers" class="sbar"></div><div class="bigmap" id="map"></div><p class="small muted" id="mapnote"></p>` : ""}
+      <div class="filters"><input id="rq" type="search" value="${esc(params.get("q") || "")}" placeholder="${T("Filter by name, spelling, occupation…", "Nach Name, Schreibung, Beruf filtern…")}" aria-label="${T("Filter", "Filtern")}">
+        <select id="rs" aria-label="${T("Order", "Reihenfolge")}"><option value="m">${T("most mentions first", "häufigste zuerst")}</option><option value="a">${T("alphabetical", "alphabetisch")}</option></select><span id="rc" class="small muted"></span></div>
+      <div class="list" id="rl"></div><p><button type="button" class="linkish" id="rm" hidden>${T("Show more", "Mehr anzeigen")}</button></p>`;
+    const $ = (i) => document.getElementById(i);
+    let shown = 150;
+    const sortName = (e) => (e.s || e.n).toLocaleLowerCase("de");
+    const draw = () => {
+      const terms = parseQuery($("rq").value, true);
+      const hay = (e) => e.h || (e.h = normText([e.n, ...e.f.map((x) => x[0]), ...(e.r || []).map((x) => x[0])].join(" \n "), true).s);
+      const rows = all.filter((e) => terms.every((t) => hay(e).includes(t))).sort($("rs").value === "a" ? (a, b) => sortName(a).localeCompare(sortName(b), "de") : (a, b) => b.m - a.m || sortName(a).localeCompare(sortName(b), "de"));
+      $("rc").textContent = `${num(rows.length)} ${kindName(kind, rows.length)}`;
+      $("rl").innerHTML = rows.slice(0, shown).map(regRow).join("") || `<p class="empty">${T("Nothing found.", "Nichts gefunden.")}</p>`;
+      $("rm").hidden = rows.length <= shown;
+    };
+    $("rq").addEventListener("input", () => { shown = 150; draw(); }); $("rs").addEventListener("change", draw);
+    $("rm").addEventListener("click", () => { shown += 300; draw(); });
+    app.querySelectorAll("[data-k]").forEach((b) => b.addEventListener("click", () => { location.hash = b.dataset.k === "org" ? "#/names?k=org" : "#/names"; }));
+    draw();
+    if (kind === "place") { if (window.LOOT && state.index.economy) window.LOOT.map($("map"), geo); else drawMap($("map"), geo); }
+  }
+  async function showEntry(id) {
+    app.innerHTML = `<p class="loading">…</p>`;
+    const r = await loadReg(), e = r[id];
+    if (!e) { app.innerHTML = `<p>${T("No entry", "Kein Eintrag")} ${esc(id)}. <a href="#/names">${T("Names", "Namen")}</a></p>`; return; }
+    setNav(e.k === "place" ? "places" : "names");
+    const tx = await searchTexts("claude-opus-5-5").catch(() => ({}));
+    if (location.hash !== entryHref(id)) return;
+    const byDoc = new Map();
+    for (const [d, n, s] of e.p) { if (!byDoc.has(d)) byDoc.set(d, []); byDoc.get(d).push([n, s]); }
+    const line = (d, n, s) => { const t = (tx[d] || [])[n - 1] || ""; const a = t.lastIndexOf("\n", s - 1) + 1, b = t.indexOf("\n", s); return t.slice(a, b < 0 ? t.length : b).replace(/\[\[|\]\]/g, ""); };
+    const links = [...(e.c || []).map((c) => `<a href="https://hls-dhs-dss.ch/de/articles/${esc(c.hls)}/" target="_blank" rel="noopener">HLS: ${esc(c.label)} ↗</a> <span class="small muted">${esc(c.dates)} · ${esc(c.grade)}${c.note ? " · " + esc(c.note) : ""}</span>`),
+      ...(e.w ? [`<a href="https://www.wikidata.org/wiki/${esc(e.w)}" target="_blank" rel="noopener">Wikidata ↗</a>`] : [])];
+    app.innerHTML = `<article class="entry">
+      <p class="small"><a href="${e.k === "place" ? "#/places" : e.k === "org" ? "#/names?k=org" : "#/names"}">← ${kindName(e.k, 2)}</a></p>
+      <h1>${esc(e.n)} ${autoBadge()}</h1>
+      <p class="muted small">${kindName(e.k)} · ${num(e.m)} ${P(e.m, "mention", "mentions", "Nennung", "Nennungen")} ${T("in", "in")} ${num(byDoc.size)} ${P(byDoc.size, "document", "documents", "Dokument", "Dokumenten")}</p>
+      ${e.o ? `<p class="small">${esc(T("In the readings also taken as", "In der Auszeichnung auch als"))}: ${esc(e.o.join(", "))}</p>` : ""}
+      ${(e.r || []).length ? `<p><b>${T("Named as", "Genannt als")}:</b> <span lang="de">${e.r.map(([x, n]) => `${esc(x)}${n > 1 ? ` (${n})` : ""}`).join(", ")}</span></p>` : ""}
+      <p><b>${T("Spellings", "Schreibungen")}:</b> <span lang="und">${e.f.map(([f, n]) => `${esc(f)}${n > 1 ? ` <span class="muted small">${n}</span>` : ""}`).join(", ")}</span></p>
+      ${links.length ? `<p class="links2">${links.join("<br>")}</p>` : ""}
+      ${e.k === "person" && e.one ? `<p class="small muted">${T("Only a forename or byname: the entry holds the mentions of one document.", "Nur ein Vor- oder Beiname: Der Eintrag fasst die Nennungen eines einzigen Dokuments.")}</p>` : ""}
+      ${e.g ? `<div class="emap" id="map"></div>` : ""}
+      <h2>${T("Mentions", "Nennungen")}</h2><div class="list">${state.index.docs.filter((d) => byDoc.has(d.id)).map((d) => docRow(d, byDoc.get(d.id).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 40).map(([n, s]) =>
+        `<a class="hit" href="${docHref(d.id, n)}/claude-opus-5-5"><span class="muted small">${T("Photo", "Aufnahme")} ${n}</span> ${esc(line(d.id, n, s))}</a>`).join("") + (byDoc.get(d.id).length > 40 ? `<span class="small muted">+ ${byDoc.get(d.id).length - 40}</span>` : ""))).join("")}</div></article>`;
+    if (e.g) drawMap(document.getElementById("map"), [e], true);
+  }
+  /* the names of a document, most mentioned first */
+  function fillNames(id) {
+    const el = document.getElementById("dnames");
+    if (!el || !state.regDocs) return;
+    const m = [...(state.regDocs.get(id) || new Map()).entries()].map(([x, n]) => [state.reg[x], n]).sort((a, b) => b[1] - a[1]);
+    const part = (k) => { const xs = m.filter(([e]) => e.k === k); return xs.length ? `<div class="kw"><span class="kwlab">${kindName(k, 2)}:</span>${xs.slice(0, 10).map(([e, n]) => `<a href="${entryHref(e.id)}">${esc(e.n)}${n > 1 ? ` <span class="n">${n}</span>` : ""}</a>`).join("")}${xs.length > 10 ? `<span class="muted small kwlab">+ ${num(xs.length - 10)}</span>` : ""}</div>` : ""; };
+    el.innerHTML = ["person", "place", "org"].map(part).join("");
+  }
+
+  /* ---------- names in the reading ---------- */
+  function legend() { return `<div class="legend"><span class="per"><i></i>${kindName("person")}</span><span class="org"><i></i>${kindName("org")}</span><span class="place"><i></i>${kindName("place")}</span><span class="date"><i></i>${T("date", "Datum")}</span></div>`; }
+  function entHtml(text, ents) {
+    const list = [...ents].sort((a, b) => a.start - b.start || b.end - a.end);
+    const render = (a, b, xs) => {
+      let out = "", at = a;
+      for (let i = 0; i < xs.length; i++) {
+        const e = xs[i];
+        if (e.start < at || e.end > b) continue;
+        const inner = xs.slice(i + 1).filter((x) => x.start >= e.start && x.end <= e.end);
+        out += esc(text.slice(at, e.start));
+        const at2 = `class="ent ${esc(e.type)}" data-reg="${esc(e.reg || "")}" data-when="${esc(e.when || "")}" data-r="${esc(e.r || "")}"`;
+        out += `<span ${at2}>${render(e.start, e.end, inner).split("\n").join(`</span>\n<span ${at2}>`)}</span>`;
+        at = e.end;
+      }
+      return out + esc(text.slice(at, b));
+    };
+    return render(0, text.length, list);
+  }
+  let tipEl = null;
+  function hideTip() { if (tipEl) { tipEl.remove(); tipEl = null; } }
+  document.addEventListener("click", (ev) => { if (tipEl && !tipEl.contains(ev.target) && !ev.target.closest(".ent")) hideTip(); });
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") hideTip(); });
+  function entTip(ev) {
+    const el = ev.target.closest(".ent");
+    if (!el) return;
+    const k = ["per", "place", "org", "date"].find((c) => el.classList.contains(c)), e = state.reg && state.reg[el.dataset.reg];
+    hideTip();
+    tipEl = document.createElement("div"); tipEl.className = "tip";
+    tipEl.innerHTML = `<span class="small muted">${k === "date" ? T("date", "Datum") : kindName(k === "per" ? "person" : k)}${T(" · automatic", " · automatisch")}</span><br>${e ? `<a href="${entryHref(e.id)}">${esc(e.n)}</a>` : esc(el.dataset.when || "")}${el.dataset.r ? `<br><span class="small" lang="de">${esc(el.dataset.r)}</span>` : ""}`;
+    document.body.appendChild(tipEl);
+    const r = el.getBoundingClientRect();
+    tipEl.style.left = Math.max(8, Math.min(window.innerWidth - tipEl.offsetWidth - 8, r.left)) + "px";
+    tipEl.style.top = (r.bottom + 6 + tipEl.offsetHeight > window.innerHeight ? r.top - tipEl.offsetHeight - 6 : r.bottom + 6) + "px";
   }
 
   /* [[struck words]] of the reading */
@@ -302,6 +457,7 @@
      tagging exists), or a comparison with each other reading of the page */
   function modes(page, reader) {
     const out = [["plain", T("Text only", "Nur Text")]];
+    if (page.ents && reader === "claude-opus-5-5") out.push(["ents", T("Names", "Namen")]);
         for (const r of state.readers) if (r.id !== reader && page.readings[r.id] && page.readings[r.id].text) out.push(["cmp:" + r.id, T(`Compare with ${loc(r, "label")}`, `Vergleichen mit ${loc(r, "label")}`)]);
     return out;
   }
@@ -340,9 +496,10 @@
         ${x != null ? T(` The two disagree on ${pct(x)} of the characters of this page — disagreement, not quality: neither is a reference.`,
           ` Die beiden weichen auf dieser Seite in ${pct(x)} der Zeichen voneinander ab – Abweichung, nicht Qualität: Keine der beiden ist eine Referenz.`) : ""}</p>`;
       body = diffHtml(page.readings[other].text, rd.text);
-    } else body = marks(esc(rd.text));
-    return head + trunc + note + lineNote(rd.ln, page) +
-      `<div class="text">${numberLines(body)}</div>`;
+    } else if (mode === "ents") body = marks(entHtml(rd.text, page.ents));
+    else body = marks(esc(rd.text));
+    return head + trunc + note + (mode === "ents" ? legend() : "") + lineNote(rd.ln, page) +
+      `<div class="text ${mode === "ents" ? "ents" : ""}">${numberLines(body)}</div>`;
   }
 
   function numberLines(body) {
@@ -561,6 +718,11 @@
     setNav("about");
     app.innerHTML = `<div class="prose">${LANG === "de" ? state.index.about : state.index.about_en}</div>`;
   }
+
+  /* what loot.js builds on */
+  window.SBB = { app, state, store, T, P, esc, num, pct, loc, json, docHref, titleOf, entryHref, loadReg, setNav, parseQuery, normText, drawMap, destroyMap, hideTip, isDe: () => LANG === "de",
+    tip(html, ev) { hideTip(); tipEl = document.createElement("div"); tipEl.className = "tip"; tipEl.style.pointerEvents = "none"; tipEl.innerHTML = html; document.body.appendChild(tipEl);
+      tipEl.style.left = Math.max(8, Math.min(window.innerWidth - tipEl.offsetWidth - 8, ev.clientX + 12)) + "px"; tipEl.style.top = Math.max(8, Math.min(window.innerHeight - tipEl.offsetHeight - 8, ev.clientY + 14)) + "px"; } };
 
   boot().catch((err) => { app.innerHTML = `<p>${T("Could not load the data", "Die Daten konnten nicht geladen werden")}: ${esc(err.message)}</p>`; });
 })();
