@@ -1,0 +1,44 @@
+[
+ {
+  "id": "claude-opus-5-5",
+  "label": "Claude Opus 5.5",
+  "kind": "Vision language model (uncorrected)",
+  "kind_de": "Vision-Sprachmodell (unkorrigiert)",
+  "about": "Every photograph read whole and in two enlarged halves (3 December 2026, prompt stabs_page_v1, Claude Code). Abbreviations are resolved silently; struck words are shown struck.",
+  "about_de": "Jede Aufnahme ganz und in zwei vergrösserten Hälften gelesen (3. Dezember 2026, Prompt stabs_page_v1, Claude Code). Abkürzungen sind stillschweigend aufgelöst, Gestrichenes ist durchgestrichen.",
+  "caveat": "Best reader in the test. It does not mark uncertain words; check names and sums against the image.",
+  "caveat_de": "Im Test der beste Leser. Er markiert unsichere Wörter nicht; Namen und Beträge am Bild prüfen."
+ },
+ {
+  "id": "abschrift",
+  "label": "Transcription by hand (20th century)",
+  "label_de": "Abschrift von Hand (20. Jahrhundert)",
+  "kind": "Made by a person, kept with the file",
+  "kind_de": "Von Menschenhand, liegt der Akte bei",
+  "about": "The pen transcription on squared paper in Politisches G 1.7, shown under the original it transcribes. Its text was itself read from the photographs by Claude Opus 5.5.",
+  "about_de": "Die Abschrift auf Karopapier in Politisches G 1.7, gezeigt beim Original, das sie wiedergibt. Ihr Text ist seinerseits von Claude Opus 5.5 aus den Aufnahmen gelesen.",
+  "caveat": "Only for 48 photographs of originals. Its line breaks and partly its spelling are the transcriber's.",
+  "caveat_de": "Nur zu 48 Aufnahmen von Originalen. Zeilenumbrüche und teils auch die Schreibung stammen von der abschreibenden Person."
+ },
+ {
+  "id": "qwen3.5-4b-kurrent-page-v1",
+  "label": "Qwen3.5-4B, Kurrent pages",
+  "label_de": "Qwen3.5-4B, Kurrent-Seiten",
+  "kind": "Open model, fine-tuned at the University of Bern",
+  "kind_de": "Offenes Modell, an der Universität Bern feinjustiert",
+  "about": "dh-unibe/qwen3.5-4b-german-kurrent-xvi-xix-page-v1, whole photographs, run on the university's own cards.",
+  "about_de": "dh-unibe/qwen3.5-4b-german-kurrent-xvi-xix-page-v1, ganze Aufnahmen, auf den eigenen Karten der Universität gerechnet.",
+  "caveat": "Trained on hands of the 16th to 19th century; best open reader in the test, but far behind. 31 photographs ran into the length limit.",
+  "caveat_de": "Trainiert an Händen des 16. bis 19. Jahrhunderts; im Test der beste offene Leser, aber mit grossem Abstand. 31 Aufnahmen liefen in die Längengrenze."
+ },
+ {
+  "id": "kraken-medieval-german-v2",
+  "label": "kraken Medieval German v2",
+  "kind": "Line model (uncorrected)",
+  "kind_de": "Zeilenmodell (unkorrigiert)",
+  "about": "dh-unibe/kraken-medieval-german-v2 on kraken's own line segmentation. Its lines mark the text on the image.",
+  "about_de": "dh-unibe/kraken-medieval-german-v2 auf der Zeilenerkennung von kraken. Seine Zeilen markieren den Text im Bild.",
+  "caveat": "Keeps abbreviations unresolved and also reads the archive's label and the neighbouring page.",
+  "caveat_de": "Lässt Abkürzungen stehen und liest auch das Archivschild und die Nachbarseite mit."
+ }
+]

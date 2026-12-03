@@ -1,0 +1,1497 @@
+{
+ "holdings": [
+  {
+   "id": "g1-4",
+   "shelf": "StABS, Politisches G 1.4",
+   "title": "Kundschaften wegen des eroberten Guts von Grandson und Lothringen",
+   "title_en": "Testimonies on the goods taken at Grandson and in Lorraine",
+   "note": "Zeugen sagen unter Eid aus, was sie genommen, gekauft oder bei anderen gesehen haben.",
+   "note_en": "Witnesses state under oath what they took, bought or saw with others."
+  },
+  {
+   "id": "finanz-t1",
+   "shelf": "StABS, Finanz T 1",
+   "title": "Verkauf von Kleinodien an die Fugger",
+   "title_en": "Sale of jewels to the Fugger",
+   "note": "Register, Briefe und Quittungen der «heimlichen Sache», 1502 bis 1507.",
+   "note_en": "Register, letters and receipts of the «secret matter», 1502 to 1507."
+  },
+  {
+   "id": "g1-5",
+   "shelf": "StABS, Politisches G 1.5",
+   "title": "Beuten zu Lausanne und Murten",
+   "title_en": "Booty of Lausanne and Murten",
+   "note": "",
+   "note_en": ""
+  },
+  {
+   "id": "g1-6",
+   "shelf": "StABS, Politisches G 1.6",
+   "title": "Kriegskosten",
+   "title_en": "Costs of war",
+   "note": "",
+   "note_en": ""
+  },
+  {
+   "id": "g1-7",
+   "shelf": "StABS, Politisches G 1.7",
+   "title": "Burgunderkriege: Rechnungen und Rödel",
+   "title_en": "Burgundian Wars: accounts and rolls",
+   "note": "Originale von 1475 bis 1477 und eine Abschrift von Hand auf Karopapier aus dem 20. Jahrhundert. Wo eine Seite des Originals einem Abschnitt der Abschrift entspricht, sind beide verknüpft.",
+   "note_en": "Originals of 1475 to 1477 and a transcription by hand on squared paper from the 20th century. Where a page of the original corresponds to a section of the transcription, the two are linked."
+  }
+ ],
+ "documents": [
+  {
+   "id": "g1-4_umschlag",
+   "holding": "g1-4",
+   "kind": "umschlag",
+   "title": "Umschlag und Titelblatt der Kundschaften",
+   "title_en": "Cover and title leaf of the testimonies",
+   "date": "1476–1477",
+   "date_en": "1476–1477",
+   "pages": [
+    "g1-4-x_PXL_20260424_112223567",
+    "g1-4-grandson_PXL_20260424_104435656"
+   ]
+  },
+  {
+   "id": "g1-4_01",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Kundschaften über das eroberte Gut von Grandson",
+   "title_en": "Testimonies on the booty of Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_104717016-MP",
+    "g1-4-grandson_PXL_20260424_104730544",
+    "g1-4-grandson_PXL_20260424_104738589",
+    "g1-4-grandson_PXL_20260424_104817842",
+    "g1-4-grandson_PXL_20260424_104824777",
+    "g1-4-grandson_PXL_20260424_104836545",
+    "g1-4-grandson_PXL_20260424_104844056",
+    "g1-4-grandson_PXL_20260424_104900998",
+    "g1-4-grandson_PXL_20260424_104910490",
+    "g1-4-grandson_PXL_20260424_104930324",
+    "g1-4-grandson_PXL_20260424_104942712",
+    "g1-4-grandson_PXL_20260424_104955161",
+    "g1-4-grandson_PXL_20260424_105031163",
+    "g1-4-grandson_PXL_20260424_105045159",
+    "g1-4-grandson_PXL_20260424_105105390",
+    "g1-4-grandson_PXL_20260424_105116147",
+    "g1-4-grandson_PXL_20260424_105122217",
+    "g1-4-grandson_PXL_20260424_105138614"
+   ]
+  },
+  {
+   "id": "g1-4_02",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Erkenntnis der Dreizehn über das Hehlen und weitere Kundschaften",
+   "title_en": "Ruling of the Thirteen on concealment, and further testimonies",
+   "date": "1476, 1. Mai",
+   "date_en": "1 May 1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105144632"
+   ]
+  },
+  {
+   "id": "g1-4_03",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Zeugen über das zu Grandson eroberte Gut",
+   "title_en": "Witnesses on the goods taken at Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105216984",
+    "g1-4-grandson_PXL_20260424_105227281",
+    "g1-4-grandson_PXL_20260424_105232077",
+    "g1-4-grandson_PXL_20260424_105253893",
+    "g1-4-grandson_PXL_20260424_105258889",
+    "g1-4-grandson_PXL_20260424_105308994"
+   ]
+  },
+  {
+   "id": "g1-4_04",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Verhörte aus Muttenz",
+   "title_en": "Witnesses from Muttenz",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105319748",
+    "g1-4-grandson_PXL_20260424_105328456",
+    "g1-4-grandson_PXL_20260424_105332844"
+   ]
+  },
+  {
+   "id": "g1-4_05",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Verhörte aus Münchenstein",
+   "title_en": "Witnesses from Münchenstein",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105343413",
+    "g1-4-grandson_PXL_20260424_105346981"
+   ]
+  },
+  {
+   "id": "g1-4_06",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Weitere Kundschaften zu Grandson",
+   "title_en": "Further testimonies on Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105515780",
+    "g1-4-grandson_PXL_20260424_105519657",
+    "g1-4-grandson_PXL_20260424_105535214",
+    "g1-4-grandson_PXL_20260424_105540309",
+    "g1-4-grandson_PXL_20260424_105554768",
+    "g1-4-grandson_PXL_20260424_105559529",
+    "g1-4-grandson_PXL_20260424_105608520"
+   ]
+  },
+  {
+   "id": "g1-4_07",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Aussagen aus Kleinbasel über das Beutegut von Grandson",
+   "title_en": "Statements from Kleinbasel on the booty of Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105752051",
+    "g1-4-grandson_PXL_20260424_105803802",
+    "g1-4-grandson_PXL_20260424_105813632",
+    "g1-4-grandson_PXL_20260424_105854152",
+    "g1-4-grandson_PXL_20260424_105859892",
+    "g1-4-grandson_PXL_20260424_105914085",
+    "g1-4-grandson_PXL_20260424_105918677",
+    "g1-4-grandson_PXL_20260424_110031485"
+   ]
+  },
+  {
+   "id": "g1-4_08",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Auszüge aus den Zeugenaussagen",
+   "title_en": "Extracts from the testimonies",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_105937543",
+    "g1-4-grandson_PXL_20260424_105950351"
+   ]
+  },
+  {
+   "id": "g1-4_09",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Eingelegte Zettel mit Namen",
+   "title_en": "Inserted slips with names",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-4-grandson_PXL_20260424_110007190"
+   ]
+  },
+  {
+   "id": "g1-4_10",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Rechtfertigung des eroberten Guts in Lothringen, nach Zünften",
+   "title_en": "Inquiry into the goods taken in Lorraine, by guild",
+   "date": "1477",
+   "date_en": "1477",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_110058434",
+    "g1-4-lorraine_PXL_20260424_110112720",
+    "g1-4-lorraine_PXL_20260424_110117819",
+    "g1-4-lorraine_PXL_20260424_110131347",
+    "g1-4-lorraine_PXL_20260424_110137038",
+    "g1-4-lorraine_PXL_20260424_110152425",
+    "g1-4-lorraine_PXL_20260424_110158102",
+    "g1-4-lorraine_PXL_20260424_110210959",
+    "g1-4-lorraine_PXL_20260424_110216908",
+    "g1-4-lorraine_PXL_20260424_110254424",
+    "g1-4-lorraine_PXL_20260424_110305593",
+    "g1-4-lorraine_PXL_20260424_110322392",
+    "g1-4-lorraine_PXL_20260424_110332777",
+    "g1-4-lorraine_PXL_20260424_110349131",
+    "g1-4-lorraine_PXL_20260424_110404185",
+    "g1-4-lorraine_PXL_20260424_110409701",
+    "g1-4-lorraine_PXL_20260424_110436864",
+    "g1-4-lorraine_PXL_20260424_110449842",
+    "g1-4-lorraine_PXL_20260424_110456107",
+    "g1-4-lorraine_PXL_20260424_110507182",
+    "g1-4-lorraine_PXL_20260424_110513232",
+    "g1-4-lorraine_PXL_20260424_110525606",
+    "g1-4-lorraine_PXL_20260424_110534901",
+    "g1-4-lorraine_PXL_20260424_110546139",
+    "g1-4-lorraine_PXL_20260424_110553070"
+   ]
+  },
+  {
+   "id": "g1-4_11",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Die Ämter des eroberten Guts zu Lothringen",
+   "title_en": "The offices for the goods taken in Lorraine",
+   "date": "1477",
+   "date_en": "1477",
+   "note": "Ein Zettel liegt auf dem Titelblatt; die zweite Aufnahme zeigt seine Rückseite, die von der Schlacht zu Grandson spricht.",
+   "note_en": "A slip lies on the title leaf; the second photograph shows its back, which speaks of the battle of Grandson.",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_110603363",
+    "g1-4-lorraine_PXL_20260424_110615912",
+    "g1-4-lorraine_PXL_20260424_110622840"
+   ]
+  },
+  {
+   "id": "g1-4_12",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Muttenz und Münchenstein: Aussagen zu Lothringen",
+   "title_en": "Muttenz and Münchenstein: statements on Lorraine",
+   "date": "1477",
+   "date_en": "1477",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_110633126",
+    "g1-4-lorraine_PXL_20260424_110650395",
+    "g1-4-lorraine_PXL_20260424_110706799"
+   ]
+  },
+  {
+   "id": "g1-4_13",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Zettel des Caspar von Arx",
+   "title_en": "Note by Caspar von Arx",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_110720233",
+    "g1-4-lorraine_PXL_20260424_110742204"
+   ]
+  },
+  {
+   "id": "g1-4_14",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Der Zünfte Angeben: Namenlisten",
+   "title_en": "Returns of the guilds: lists of names",
+   "date": "1477",
+   "date_en": "1477",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_110805043",
+    "g1-4-lorraine_PXL_20260424_110815699",
+    "g1-4-lorraine_PXL_20260424_110822092",
+    "g1-4-lorraine_PXL_20260424_110832422",
+    "g1-4-lorraine_PXL_20260424_110836951",
+    "g1-4-lorraine_PXL_20260424_110855181",
+    "g1-4-lorraine_PXL_20260424_110900118",
+    "g1-4-lorraine_PXL_20260424_110911042",
+    "g1-4-lorraine_PXL_20260424_110918349",
+    "g1-4-lorraine_PXL_20260424_110937337"
+   ]
+  },
+  {
+   "id": "g1-4_15",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben des Anthoni Waltenheim",
+   "title_en": "Statement by Anthoni Waltenheim",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_110950981"
+   ]
+  },
+  {
+   "id": "g1-4_16",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Brotbecken",
+   "title_en": "Returns of the bakers",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111004112",
+    "g1-4-lorraine_PXL_20260424_111014984"
+   ]
+  },
+  {
+   "id": "g1-4_17",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Aussagen der drei Gesellschaften in Kleinbasel",
+   "title_en": "Statements of the three societies of Kleinbasel",
+   "date": "1477",
+   "date_en": "1477",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111020549",
+    "g1-4-lorraine_PXL_20260424_111033568",
+    "g1-4-lorraine_PXL_20260424_111059842",
+    "g1-4-lorraine_PXL_20260424_111105037",
+    "g1-4-lorraine_PXL_20260424_111116102",
+    "g1-4-lorraine_PXL_20260424_111125392",
+    "g1-4-lorraine_PXL_20260424_111138628"
+   ]
+  },
+  {
+   "id": "g1-4_18",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Aussagen der Hauptleute, Söldner, Reisigen und Wachtmeister",
+   "title_en": "Statements of captains, mercenaries, horsemen and watch masters",
+   "date": "1477",
+   "date_en": "1477",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111151669",
+    "g1-4-lorraine_PXL_20260424_111225487",
+    "g1-4-lorraine_PXL_20260424_111242716",
+    "g1-4-lorraine_PXL_20260424_111248052",
+    "g1-4-lorraine_PXL_20260424_111259554",
+    "g1-4-lorraine_PXL_20260424_111308450",
+    "g1-4-lorraine_PXL_20260424_111321764"
+   ]
+  },
+  {
+   "id": "g1-4_19",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Weinleute",
+   "title_en": "Returns of the guilds: wine merchants",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111346626",
+    "g1-4-lorraine_PXL_20260424_111422230"
+   ]
+  },
+  {
+   "id": "g1-4_20",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Namenliste mit Kreuzen und Zeugen",
+   "title_en": "List of names with crosses and witnesses",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111439888",
+    "g1-4-lorraine_PXL_20260424_111457549"
+   ]
+  },
+  {
+   "id": "g1-4_21",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Metzger",
+   "title_en": "Returns of the guilds: butchers",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111509456",
+    "g1-4-lorraine_PXL_20260424_111528896",
+    "g1-4-lorraine_PXL_20260424_111538794",
+    "g1-4-lorraine_PXL_20260424_111552785",
+    "g1-4-lorraine_PXL_20260424_111602913",
+    "g1-4-lorraine_PXL_20260424_111617006",
+    "g1-4-lorraine_PXL_20260424_111625582"
+   ]
+  },
+  {
+   "id": "g1-4_22",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Weber",
+   "title_en": "Returns of the guilds: weavers",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111641044",
+    "g1-4-lorraine_PXL_20260424_111659118"
+   ]
+  },
+  {
+   "id": "g1-4_23",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Schneider",
+   "title_en": "Returns of the guilds: tailors",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111712305",
+    "g1-4-lorraine_PXL_20260424_111721698"
+   ]
+  },
+  {
+   "id": "g1-4_24",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Scherer, Maler und Sattler",
+   "title_en": "Returns of the guilds: barbers, painters and saddlers",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111732193",
+    "g1-4-lorraine_PXL_20260424_111740047"
+   ]
+  },
+  {
+   "id": "g1-4_25",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Krämer: Liste der Reisigen",
+   "title_en": "Returns of the guilds: grocers: list of horsemen",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111749190",
+    "g1-4-lorraine_PXL_20260424_111757659"
+   ]
+  },
+  {
+   "id": "g1-4_26",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Schmied zum Blumen",
+   "title_en": "Returns of the guilds: the smith «zum Blumen»",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111810231",
+    "g1-4-lorraine_PXL_20260424_111819978"
+   ]
+  },
+  {
+   "id": "g1-4_27",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Schmiede",
+   "title_en": "Returns of the guilds: smiths",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111832750"
+   ]
+  },
+  {
+   "id": "g1-4_28",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Gartner",
+   "title_en": "Returns of the guilds: gardeners",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111843967",
+    "g1-4-lorraine_PXL_20260424_111851804"
+   ]
+  },
+  {
+   "id": "g1-4_29",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Schuhmacher und Gerber",
+   "title_en": "Returns of the guilds: shoemakers and tanners",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111900085",
+    "g1-4-lorraine_PXL_20260424_111907912"
+   ]
+  },
+  {
+   "id": "g1-4_30",
+   "holding": "g1-4",
+   "kind": "original",
+   "title": "Angaben der Zünfte: Zimmerleute und Maurer",
+   "title_en": "Returns of the guilds: carpenters and masons",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "pages": [
+    "g1-4-lorraine_PXL_20260424_111924796",
+    "g1-4-lorraine_PXL_20260424_111956394"
+   ]
+  },
+  {
+   "id": "g1-5",
+   "holding": "g1-5",
+   "kind": "original",
+   "title": "Beutenrodel von Lausanne und Murten",
+   "title_en": "Booty roll of Lausanne and Murten",
+   "date": "1476",
+   "date_en": "1476",
+   "note": "Nur Umschlag, Vorsatzblatt und die erste Seite sind aufgenommen. Der Rodel ist gedruckt bei G. F. Ochsenbein, Die Urkunden der Belagerung und Schlacht von Murten, Freiburg 1876, S. 552–564.",
+   "note_en": "Only the cover, the flyleaf and the first page were photographed. The roll is printed in G. F. Ochsenbein, Die Urkunden der Belagerung und Schlacht von Murten, Freiburg 1876, pp. 552–564.",
+   "link": "https://archive.org/details/dieurkundenderbe00ochs",
+   "link_label": "Internet Archive",
+   "pages": [
+    "g1-5-7_IMG_0024",
+    "g1-5-7_IMG_0025",
+    "g1-5-7_IMG_0026"
+   ]
+  },
+  {
+   "id": "g1-6",
+   "holding": "g1-6",
+   "kind": "original",
+   "title": "Berechnung der burgundischen und anderer Kriegskosten",
+   "title_en": "Account of the costs of the Burgundian and other wars",
+   "date": "1473–1492",
+   "date_en": "1473–1492",
+   "note": "Auszug aus den Jahrrechnungen. Der Umschlag nennt 1475–1478, die Posten reichen weiter.",
+   "note_en": "Extract from the annual accounts. The cover says 1475–1478; the entries go beyond that.",
+   "pages": [
+    "g1-5-7_IMG_0027",
+    "g1-5-7_IMG_0028",
+    "g1-5-7_IMG_0029",
+    "g1-5-7_IMG_0030",
+    "g1-5-7_IMG_0031",
+    "g1-5-7_IMG_0032",
+    "g1-5-7_IMG_0033",
+    "g1-5-7_IMG_0034"
+   ]
+  },
+  {
+   "id": "g1-7_grandson-butt",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Vom Beutegut, zu Grandson erobert: Lieferung bei der Küche",
+   "title_en": "On the booty taken at Grandson: supplies from the kitchen",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0035",
+    "g1-5-7_IMG_0036",
+    "g1-5-7_IMG_0037",
+    "g1-5-7_IMG_0038",
+    "g1-5-7_IMG_0039"
+   ]
+  },
+  {
+   "id": "g1-7_grandson-knechte",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Knechte und Gesellen aus Liestal und der Herrschaft Farnsburg vor Grandson",
+   "title_en": "Men from Liestal and the lordship of Farnsburg at Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0046",
+    "g1-5-7_IMG_0045",
+    "g1-5-7_IMG_0044",
+    "g1-5-7_IMG_0047",
+    "g1-5-7_IMG_0048"
+   ]
+  },
+  {
+   "id": "g1-7_grandson-muenchenstein",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Münchenstein: die Seinen vor Grandson",
+   "title_en": "Münchenstein: its men at Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0064",
+    "g1-5-7_IMG_0063"
+   ]
+  },
+  {
+   "id": "g1-7_grandson-karrer",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Karrer und Zehrung: Ausgaben auf dem Zug nach Grandson",
+   "title_en": "Carters and board: expenses on the march to Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0042",
+    "g1-5-7_IMG_0043",
+    "g1-5-7_IMG_0040",
+    "g1-5-7_IMG_0041"
+   ]
+  },
+  {
+   "id": "g1-7_grandson-grieb",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Rechnung des Hans Heinrich Grieb über den Zug nach Grandson",
+   "title_en": "Account of Hans Heinrich Grieb for the Grandson campaign",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0049",
+    "g1-5-7_IMG_0050",
+    "g1-5-7_IMG_0051",
+    "g1-5-7_IMG_0052",
+    "g1-5-7_IMG_0053",
+    "g1-5-7_IMG_0054",
+    "g1-5-7_IMG_0055",
+    "g1-5-7_IMG_0056",
+    "g1-5-7_IMG_0057",
+    "g1-5-7_IMG_0058",
+    "g1-5-7_IMG_0059",
+    "g1-5-7_IMG_0060",
+    "g1-5-7_IMG_0061",
+    "g1-5-7_IMG_0062"
+   ]
+  },
+  {
+   "id": "g1-7_grandson-fuhrleute",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Ausgaben an Fuhrleute und andere für den Zug zu den Eidgenossen",
+   "title_en": "Payments to carters and others for the march to the Confederates",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0065",
+    "g1-5-7_IMG_0066",
+    "g1-5-7_IMG_0067",
+    "g1-5-7_IMG_0068",
+    "g1-5-7_IMG_0069",
+    "g1-5-7_IMG_0070",
+    "g1-5-7_IMG_0071",
+    "g1-5-7_IMG_0072",
+    "g1-5-7_IMG_0073",
+    "g1-5-7_IMG_0074"
+   ]
+  },
+  {
+   "id": "g1-7_blamont-angeben",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Angeben der Unsern: Mannschaft des Zugs nach Blamont",
+   "title_en": "Roll of Basel's men on the Blamont campaign",
+   "date": "1475, August",
+   "date_en": "August 1475",
+   "pages": [
+    "g1-5-7_IMG_0075",
+    "g1-5-7_IMG_0076",
+    "g1-5-7_IMG_0077",
+    "g1-5-7_IMG_0078",
+    "g1-5-7_IMG_0079",
+    "g1-5-7_IMG_0080",
+    "g1-5-7_IMG_0081"
+   ]
+  },
+  {
+   "id": "g1-7_blamont-rechnung",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Empfangen und Ausgeben auf dem Zug nach Blamont",
+   "title_en": "Receipts and expenses of the Blamont campaign",
+   "date": "1475",
+   "date_en": "1475",
+   "pages": [
+    "g1-5-7_IMG_0082",
+    "g1-5-7_IMG_0083",
+    "g1-5-7_IMG_0084",
+    "g1-5-7_IMG_0085",
+    "g1-5-7_IMG_0086"
+   ]
+  },
+  {
+   "id": "g1-7_waadt-zehrung",
+   "holding": "g1-7",
+   "kind": "original",
+   "title": "Zehrung auf dem Zug in die Waadt",
+   "title_en": "Board on the march to the Vaud",
+   "date": "1475",
+   "date_en": "1475",
+   "pages": [
+    "g1-5-7_IMG_0087",
+    "g1-5-7_IMG_0088"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-neuss",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Neusser Zug",
+   "title_en": "Transcription: Campaign of Neuss",
+   "date": "1475, April",
+   "date_en": "April 1475",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0142",
+    "g1-5-7_IMG_0143",
+    "g1-5-7_IMG_0144",
+    "g1-5-7_IMG_0145",
+    "g1-5-7_IMG_0146",
+    "g1-5-7_IMG_0147",
+    "g1-5-7_IMG_0148",
+    "g1-5-7_IMG_0149",
+    "g1-5-7_IMG_0150",
+    "g1-5-7_IMG_0151",
+    "g1-5-7_IMG_0152",
+    "g1-5-7_IMG_0153",
+    "g1-5-7_IMG_0154",
+    "g1-5-7_IMG_0155",
+    "g1-5-7_IMG_0156",
+    "g1-5-7_IMG_0157",
+    "g1-5-7_IMG_0158",
+    "g1-5-7_IMG_0159",
+    "g1-5-7_IMG_0160",
+    "g1-5-7_IMG_0161",
+    "g1-5-7_IMG_0162",
+    "g1-5-7_IMG_0163",
+    "g1-5-7_IMG_0164",
+    "g1-5-7_IMG_0165",
+    "g1-5-7_IMG_0166",
+    "g1-5-7_IMG_0167"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-pontarlier",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Zug nach Pontarlier",
+   "title_en": "Transcription: Campaign of Pontarlier",
+   "date": "1475, April",
+   "date_en": "April 1475",
+   "pages": [
+    "g1-5-7_IMG_0168",
+    "g1-5-7_IMG_0169",
+    "g1-5-7_IMG_0170",
+    "g1-5-7_IMG_0171",
+    "g1-5-7_IMG_0172",
+    "g1-5-7_IMG_0173",
+    "g1-5-7_IMG_0174",
+    "g1-5-7_IMG_0175"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-waadt",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Frühjahrszug in die Waadt",
+   "title_en": "Transcription: Spring campaign in the Vaud",
+   "date": "1475",
+   "date_en": "1475",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0176",
+    "g1-5-7_IMG_0177",
+    "g1-5-7_IMG_0178",
+    "g1-5-7_IMG_0179",
+    "g1-5-7_IMG_0180",
+    "g1-5-7_IMG_0181",
+    "g1-5-7_IMG_0182",
+    "g1-5-7_IMG_0183",
+    "g1-5-7_IMG_0184",
+    "g1-5-7_IMG_0185",
+    "g1-5-7_IMG_0186",
+    "g1-5-7_IMG_0187",
+    "g1-5-7_IMG_0188",
+    "g1-5-7_IMG_0189",
+    "g1-5-7_IMG_0190",
+    "g1-5-7_IMG_0191",
+    "g1-5-7_IMG_0192",
+    "g1-5-7_IMG_0193",
+    "g1-5-7_IMG_0194",
+    "g1-5-7_IMG_0195",
+    "g1-5-7_IMG_0196",
+    "g1-5-7_IMG_0197",
+    "g1-5-7_IMG_0198",
+    "g1-5-7_IMG_0199",
+    "g1-5-7_IMG_0200",
+    "g1-5-7_IMG_0201",
+    "g1-5-7_IMG_0202",
+    "g1-5-7_IMG_0203",
+    "g1-5-7_IMG_0204",
+    "g1-5-7_IMG_0205",
+    "g1-5-7_IMG_0206",
+    "g1-5-7_IMG_0207",
+    "g1-5-7_IMG_0208",
+    "g1-5-7_IMG_0209",
+    "g1-5-7_IMG_0210",
+    "g1-5-7_IMG_0211",
+    "g1-5-7_IMG_0212",
+    "g1-5-7_IMG_0213",
+    "g1-5-7_IMG_0214",
+    "g1-5-7_IMG_0215",
+    "g1-5-7_IMG_0216"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-blamont",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Zug auf Blamont",
+   "title_en": "Transcription: Campaign of Blamont",
+   "date": "1475, Juli–August",
+   "date_en": "July–August 1475",
+   "pages": [
+    "g1-5-7_IMG_0217",
+    "g1-5-7_IMG_0218",
+    "g1-5-7_IMG_0219",
+    "g1-5-7_IMG_0220",
+    "g1-5-7_IMG_0221",
+    "g1-5-7_IMG_0222",
+    "g1-5-7_IMG_0223",
+    "g1-5-7_IMG_0224",
+    "g1-5-7_IMG_0225",
+    "g1-5-7_IMG_0226",
+    "g1-5-7_IMG_0227",
+    "g1-5-7_IMG_0228",
+    "g1-5-7_IMG_0229",
+    "g1-5-7_IMG_0230",
+    "g1-5-7_IMG_0231",
+    "g1-5-7_IMG_0232",
+    "g1-5-7_IMG_0233",
+    "g1-5-7_IMG_0234",
+    "g1-5-7_IMG_0235",
+    "g1-5-7_IMG_0236",
+    "g1-5-7_IMG_0237",
+    "g1-5-7_IMG_0238",
+    "g1-5-7_IMG_0239",
+    "g1-5-7_IMG_0240",
+    "g1-5-7_IMG_0241",
+    "g1-5-7_IMG_0242",
+    "g1-5-7_IMG_0243",
+    "g1-5-7_IMG_0244",
+    "g1-5-7_IMG_0245",
+    "g1-5-7_IMG_0246",
+    "g1-5-7_IMG_0247",
+    "g1-5-7_IMG_0248",
+    "g1-5-7_IMG_0249",
+    "g1-5-7_IMG_0250",
+    "g1-5-7_IMG_0251",
+    "g1-5-7_IMG_0252",
+    "g1-5-7_IMG_0253",
+    "g1-5-7_IMG_0254",
+    "g1-5-7_IMG_0255",
+    "g1-5-7_IMG_0256",
+    "g1-5-7_IMG_0257",
+    "g1-5-7_IMG_0258",
+    "g1-5-7_IMG_0259",
+    "g1-5-7_IMG_0260",
+    "g1-5-7_IMG_0261",
+    "g1-5-7_IMG_0262",
+    "g1-5-7_IMG_0263",
+    "g1-5-7_IMG_0264",
+    "g1-5-7_IMG_0265"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-herbst",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Herbstfeldzug in die Waadt und Zug nach Lothringen",
+   "title_en": "Transcription: Autumn campaign in the Vaud and march to Lorraine",
+   "date": "1475, Oktober–November",
+   "date_en": "October–November 1475",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0365",
+    "g1-5-7_IMG_0366",
+    "g1-5-7_IMG_0367",
+    "g1-5-7_IMG_0368",
+    "g1-5-7_IMG_0369",
+    "g1-5-7_IMG_0370",
+    "g1-5-7_IMG_0371"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-grandson",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Schlacht bei Grandson",
+   "title_en": "Transcription: Battle of Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0089",
+    "g1-5-7_IMG_0090",
+    "g1-5-7_IMG_0091",
+    "g1-5-7_IMG_0092",
+    "g1-5-7_IMG_0093",
+    "g1-5-7_IMG_0094",
+    "g1-5-7_IMG_0095",
+    "g1-5-7_IMG_0096",
+    "g1-5-7_IMG_0097",
+    "g1-5-7_IMG_0098",
+    "g1-5-7_IMG_0099",
+    "g1-5-7_IMG_0100",
+    "g1-5-7_IMG_0101",
+    "g1-5-7_IMG_0102",
+    "g1-5-7_IMG_0103",
+    "g1-5-7_IMG_0104",
+    "g1-5-7_IMG_0105",
+    "g1-5-7_IMG_0106",
+    "g1-5-7_IMG_0107",
+    "g1-5-7_IMG_0108",
+    "g1-5-7_IMG_0109",
+    "g1-5-7_IMG_0110",
+    "g1-5-7_IMG_0111",
+    "g1-5-7_IMG_0112",
+    "g1-5-7_IMG_0113",
+    "g1-5-7_IMG_0114",
+    "g1-5-7_IMG_0115",
+    "g1-5-7_IMG_0116",
+    "g1-5-7_IMG_0117",
+    "g1-5-7_IMG_0118",
+    "g1-5-7_IMG_0119",
+    "g1-5-7_IMG_0120",
+    "g1-5-7_IMG_0121",
+    "g1-5-7_IMG_0122",
+    "g1-5-7_IMG_0123",
+    "g1-5-7_IMG_0124",
+    "g1-5-7_IMG_0125",
+    "g1-5-7_IMG_0126",
+    "g1-5-7_IMG_0127",
+    "g1-5-7_IMG_0128",
+    "g1-5-7_IMG_0129",
+    "g1-5-7_IMG_0130",
+    "g1-5-7_IMG_0131",
+    "g1-5-7_IMG_0132",
+    "g1-5-7_IMG_0133",
+    "g1-5-7_IMG_0134",
+    "g1-5-7_IMG_0135",
+    "g1-5-7_IMG_0136"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-murten",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Schlacht bei Murten",
+   "title_en": "Transcription: Battle of Murten",
+   "date": "1476",
+   "date_en": "1476",
+   "pages": [
+    "g1-5-7_IMG_0137",
+    "g1-5-7_IMG_0138",
+    "g1-5-7_IMG_0139",
+    "g1-5-7_IMG_0140",
+    "g1-5-7_IMG_0141",
+    "g1-5-7_IMG_0269",
+    "g1-5-7_IMG_0270",
+    "g1-5-7_IMG_0271",
+    "g1-5-7_IMG_0272",
+    "g1-5-7_IMG_0273",
+    "g1-5-7_IMG_0274",
+    "g1-5-7_IMG_0275",
+    "g1-5-7_IMG_0276",
+    "g1-5-7_IMG_0277",
+    "g1-5-7_IMG_0278",
+    "g1-5-7_IMG_0279",
+    "g1-5-7_IMG_0280",
+    "g1-5-7_IMG_0281",
+    "g1-5-7_IMG_0282",
+    "g1-5-7_IMG_0283",
+    "g1-5-7_IMG_0284",
+    "g1-5-7_IMG_0285",
+    "g1-5-7_IMG_0286",
+    "g1-5-7_IMG_0287",
+    "g1-5-7_IMG_0288",
+    "g1-5-7_IMG_0289",
+    "g1-5-7_IMG_0290",
+    "g1-5-7_IMG_0291",
+    "g1-5-7_IMG_0292",
+    "g1-5-7_IMG_0293",
+    "g1-5-7_IMG_0294",
+    "g1-5-7_IMG_0295",
+    "g1-5-7_IMG_0296",
+    "g1-5-7_IMG_0297",
+    "g1-5-7_IMG_0298",
+    "g1-5-7_IMG_0299"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-roedel",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Rödel, von Murten und Grandson herrührend",
+   "title_en": "Transcription: Rolls stemming from Murten and Grandson",
+   "date": "1476",
+   "date_en": "1476",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0307",
+    "g1-5-7_IMG_0308",
+    "g1-5-7_IMG_0309",
+    "g1-5-7_IMG_0310"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-diebolt",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Diebolts Rechnung über den Zug nach Lothringen",
+   "title_en": "Transcription: Diebolt's account of the Lorraine campaign",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0300",
+    "g1-5-7_IMG_0301",
+    "g1-5-7_IMG_0302",
+    "g1-5-7_IMG_0303",
+    "g1-5-7_IMG_0304",
+    "g1-5-7_IMG_0305",
+    "g1-5-7_IMG_0306"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-pferde",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Bestimmung der Pferde zum dritten Zug nach Lothringen",
+   "title_en": "Transcription: Assignment of horses for the third Lorraine campaign",
+   "date": "1476",
+   "date_en": "1476",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0311",
+    "g1-5-7_IMG_0312"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-alt",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Hans Alts Rechnung über den Zug nach Lothringen",
+   "title_en": "Transcription: Hans Alt's account of the Lorraine campaign",
+   "date": "1476/77",
+   "date_en": "1476/77",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0313",
+    "g1-5-7_IMG_0314",
+    "g1-5-7_IMG_0315",
+    "g1-5-7_IMG_0316",
+    "g1-5-7_IMG_0317",
+    "g1-5-7_IMG_0318",
+    "g1-5-7_IMG_0319",
+    "g1-5-7_IMG_0320",
+    "g1-5-7_IMG_0321",
+    "g1-5-7_IMG_0322",
+    "g1-5-7_IMG_0323",
+    "g1-5-7_IMG_0324"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-zschan",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Zschans Rechnung",
+   "title_en": "Transcription: Zschan's account",
+   "date": "1475 oder 1476/77",
+   "date_en": "1475 or 1476/77",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0325",
+    "g1-5-7_IMG_0326",
+    "g1-5-7_IMG_0327",
+    "g1-5-7_IMG_0328",
+    "g1-5-7_IMG_0329",
+    "g1-5-7_IMG_0330"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-wein",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Rechnung über Weinfässer",
+   "title_en": "Transcription: Account of wine casks",
+   "date": "undatiert",
+   "date_en": "undated",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0331",
+    "g1-5-7_IMG_0332",
+    "g1-5-7_IMG_0333"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-stallmiete",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Peter Briefers Stallmiete zu Bern und weitere Zettel",
+   "title_en": "Transcription: Peter Briefer's stabling at Bern and other slips",
+   "date": "1476",
+   "date_en": "1476",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0334",
+    "g1-5-7_IMG_0335",
+    "g1-5-7_IMG_0336",
+    "g1-5-7_IMG_0337",
+    "g1-5-7_IMG_0338"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-banner",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Zettel über Hauptbanner, Arztlohn und anderes; Beilage zum Frühjahrszug in die Waadt",
+   "title_en": "Transcription: Slips on the main banner, surgeons' pay and other matters; enclosure to the spring campaign in the Vaud",
+   "date": "1475–1476",
+   "date_en": "1475–1476",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0339",
+    "g1-5-7_IMG_0340",
+    "g1-5-7_IMG_0341",
+    "g1-5-7_IMG_0342"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-osterlaemmer",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Quittung des Peter Rot und Liste der Osterlämmer",
+   "title_en": "Transcription: Receipt of Peter Rot and list of Easter lambs",
+   "date": "1473",
+   "date_en": "1473",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0343",
+    "g1-5-7_IMG_0344",
+    "g1-5-7_IMG_0345",
+    "g1-5-7_IMG_0346",
+    "g1-5-7_IMG_0347",
+    "g1-5-7_IMG_0348"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-fronfasten",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Fronfastengeld",
+   "title_en": "Transcription: Ember-day payments",
+   "date": "undatiert",
+   "date_en": "undated",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0349",
+    "g1-5-7_IMG_0350",
+    "g1-5-7_IMG_0351",
+    "g1-5-7_IMG_0352"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-stosskorb",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Rechnung des Hans Stosskorb",
+   "title_en": "Transcription: Account of Hans Stosskorb",
+   "date": "1475",
+   "date_en": "1475",
+   "pages": [
+    "g1-5-7_IMG_0353",
+    "g1-5-7_IMG_0354",
+    "g1-5-7_IMG_0355",
+    "g1-5-7_IMG_0356",
+    "g1-5-7_IMG_0357",
+    "g1-5-7_IMG_0358",
+    "g1-5-7_IMG_0359",
+    "g1-5-7_IMG_0360",
+    "g1-5-7_IMG_0361",
+    "g1-5-7_IMG_0362",
+    "g1-5-7_IMG_0363",
+    "g1-5-7_IMG_0364"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-landshut",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Reise nach Landshut",
+   "title_en": "Transcription: Journey to Landshut",
+   "date": "1475?",
+   "date_en": "1475?",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0372",
+    "g1-5-7_IMG_0373",
+    "g1-5-7_IMG_0374",
+    "g1-5-7_IMG_0375"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-knechte",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Register der Knechte von den Eidgenossen",
+   "title_en": "Transcription: Register of men from the Confederation",
+   "date": "1476?",
+   "date_en": "1476?",
+   "note": "Zwischen den Blättern liegen Originale; wo sie aufliegen, sind sie mit aufgenommen.",
+   "note_en": "Originals lie between the sheets; where they lie on top, they are in the photographs.",
+   "pages": [
+    "g1-5-7_IMG_0376",
+    "g1-5-7_IMG_0377",
+    "g1-5-7_IMG_0378",
+    "g1-5-7_IMG_0379",
+    "g1-5-7_IMG_0380",
+    "g1-5-7_IMG_0381",
+    "g1-5-7_IMG_0382",
+    "g1-5-7_IMG_0383",
+    "g1-5-7_IMG_0384",
+    "g1-5-7_IMG_0385",
+    "g1-5-7_IMG_0386",
+    "g1-5-7_IMG_0387",
+    "g1-5-7_IMG_0388",
+    "g1-5-7_IMG_0389",
+    "g1-5-7_IMG_0390",
+    "g1-5-7_IMG_0391",
+    "g1-5-7_IMG_0392",
+    "g1-5-7_IMG_0393"
+   ]
+  },
+  {
+   "id": "g1-7_abschrift-nancy",
+   "holding": "g1-7",
+   "kind": "abschrift",
+   "title": "Abschrift: Zug nach Lothringen (Nancy)",
+   "title_en": "Transcription: March to Lorraine (Nancy)",
+   "date": "1476, Dezember – 1477, Januar",
+   "date_en": "December 1476 – January 1477",
+   "pages": [
+    "g1-5-7_IMG_0394",
+    "g1-5-7_IMG_0395",
+    "g1-5-7_IMG_0396",
+    "g1-5-7_IMG_0397",
+    "g1-5-7_IMG_0398",
+    "g1-5-7_IMG_0399",
+    "g1-5-7_IMG_0400",
+    "g1-5-7_IMG_0401",
+    "g1-5-7_IMG_0402",
+    "g1-5-7_IMG_0403",
+    "g1-5-7_IMG_0404",
+    "g1-5-7_IMG_0405",
+    "g1-5-7_IMG_0406",
+    "g1-5-7_IMG_0407",
+    "g1-5-7_IMG_0408",
+    "g1-5-7_IMG_0409",
+    "g1-5-7_IMG_0410",
+    "g1-5-7_IMG_0411",
+    "g1-5-7_IMG_0412",
+    "g1-5-7_IMG_0413",
+    "g1-5-7_IMG_0414",
+    "g1-5-7_IMG_0415",
+    "g1-5-7_IMG_0416",
+    "g1-5-7_IMG_0417",
+    "g1-5-7_IMG_0418",
+    "g1-5-7_IMG_0419",
+    "g1-5-7_IMG_0420",
+    "g1-5-7_IMG_0421",
+    "g1-5-7_IMG_0422",
+    "g1-5-7_IMG_0423",
+    "g1-5-7_IMG_0424",
+    "g1-5-7_IMG_0425",
+    "g1-5-7_IMG_0426",
+    "g1-5-7_IMG_0427",
+    "g1-5-7_IMG_0428",
+    "g1-5-7_IMG_0429",
+    "g1-5-7_IMG_0430"
+   ]
+  },
+  {
+   "id": "g1-7_umschlag",
+   "holding": "g1-7",
+   "kind": "umschlag",
+   "title": "Umschlag und Einlagen von Teil 1",
+   "title_en": "Cover and inserts of part 1",
+   "date": "",
+   "date_en": "",
+   "pages": [
+    "g1-5-7_IMG_0266",
+    "g1-5-7_IMG_0267",
+    "g1-5-7_IMG_0268"
+   ]
+  },
+  {
+   "id": "finanz-t1_01",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Verzeichnis der Kleinodien",
+   "title_en": "List of the jewels",
+   "date": "1502",
+   "date_en": "1502",
+   "note": "Nennt das «Federli» mit fünf Balassen, vier Diamanten und Perlen.",
+   "note_en": "Names the «Federli» (little feather) with five balas rubies, four diamonds and pearls.",
+   "pages": [
+    "finanz-t1_20230616_105125"
+   ]
+  },
+  {
+   "id": "finanz-t1_02",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Register des Empfangens und Wiederausgebens der heimlichen Sache",
+   "title_en": "Register of receipts and payments of the secret matter",
+   "date": "1504–1507",
+   "date_en": "1504–1507",
+   "pages": [
+    "finanz-t1_20230616_105212",
+    "finanz-t1_20230616_105242",
+    "finanz-t1_20230616_105452",
+    "finanz-t1_20230616_105535",
+    "finanz-t1_20230616_105653",
+    "finanz-t1_20230616_105700",
+    "finanz-t1_20230616_105736",
+    "finanz-t1_20230616_105746",
+    "finanz-t1_20230616_105808",
+    "finanz-t1_20230616_105815",
+    "finanz-t1_20230616_105834"
+   ]
+  },
+  {
+   "id": "finanz-t1_03",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Quittung der Basler Anwälte für die Fugger",
+   "title_en": "Receipt of Basel's agents for the Fugger",
+   "date": "1504, 23. September",
+   "date_en": "23 September 1504",
+   "pages": [
+    "finanz-t1_20230616_111020"
+   ]
+  },
+  {
+   "id": "finanz-t1_04",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Ulrich, Jörg und Jakob Fugger an Michel Meyer, Hans Hiltprand und Johannes Gerster",
+   "title_en": "Ulrich, Jörg and Jakob Fugger to Michel Meyer, Hans Hiltprand and Johannes Gerster",
+   "date": "1504, 13. Dezember",
+   "date_en": "13 December 1504",
+   "pages": [
+    "finanz-t1_20230616_110004",
+    "finanz-t1_20230616_110020"
+   ]
+  },
+  {
+   "id": "finanz-t1_05",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Jakob Fugger an die drei Basler Anwälte",
+   "title_en": "Jakob Fugger to the three agents of Basel",
+   "date": "1505, 16. August",
+   "date_en": "16 August 1505",
+   "pages": [
+    "finanz-t1_20230616_110108",
+    "finanz-t1_20230616_110123"
+   ]
+  },
+  {
+   "id": "finanz-t1_06",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Die drei Basler Anwälte an Jakob Fugger",
+   "title_en": "The three agents of Basel to Jakob Fugger",
+   "date": "1506, 21. März",
+   "date_en": "21 March 1506",
+   "pages": [
+    "finanz-t1_20230616_110542",
+    "finanz-t1_20230616_110557"
+   ]
+  },
+  {
+   "id": "finanz-t1_07",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Jakob Fugger an die drei Basler Anwälte",
+   "title_en": "Jakob Fugger to the three agents of Basel",
+   "date": "1506, Juni",
+   "date_en": "June 1506",
+   "note": "Die Bleistiftnotiz des Archivs nennt den 8. Juni, die Lesung den 18. Juni.",
+   "note_en": "The archive's pencil note says 8 June, the reading 18 June.",
+   "pages": [
+    "finanz-t1_20230616_110841",
+    "finanz-t1_20230616_110853"
+   ]
+  },
+  {
+   "id": "finanz-t1_08",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Jakob Fugger an die drei Basler Anwälte",
+   "title_en": "Jakob Fugger to the three agents of Basel",
+   "date": "1506, 7. September",
+   "date_en": "7 September 1506",
+   "pages": [
+    "finanz-t1_20230616_110909",
+    "finanz-t1_20230616_110921"
+   ]
+  },
+  {
+   "id": "finanz-t1_09",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Jakob Fugger an die drei Basler Anwälte",
+   "title_en": "Jakob Fugger to the three agents of Basel",
+   "date": "1506, 28. September",
+   "date_en": "28 September 1506",
+   "pages": [
+    "finanz-t1_20230616_110934",
+    "finanz-t1_20230616_110947"
+   ]
+  },
+  {
+   "id": "finanz-t1_10",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Quittung der drei Basler Anwälte für Ulrich und Jakob Fugger",
+   "title_en": "Receipt of the three agents of Basel for Ulrich and Jakob Fugger",
+   "date": "1506, 19. Oktober",
+   "date_en": "19 October 1506",
+   "pages": [
+    "finanz-t1_20230616_111032"
+   ]
+  },
+  {
+   "id": "finanz-t1_11",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Hans Koler bestätigt den Empfang der Ware für die Fugger",
+   "title_en": "Hans Koler confirms receipt of the goods for the Fugger",
+   "date": "1506, 19. Oktober",
+   "date_en": "19 October 1506",
+   "pages": [
+    "finanz-t1_20230616_111120"
+   ]
+  },
+  {
+   "id": "finanz-t1_12",
+   "holding": "finanz-t1",
+   "kind": "original",
+   "title": "Jakob Fugger an die drei Basler Anwälte: Glas statt Edelsteine",
+   "title_en": "Jakob Fugger to the three agents of Basel: glass for gems",
+   "date": "1506, 26. November",
+   "date_en": "26 November 1506",
+   "pages": [
+    "finanz-t1_20230616_111258"
+   ]
+  }
+ ]
+}

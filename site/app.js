@@ -1,0 +1,566 @@
+/* Basler Akten zur Burgunderbeute — readings viewer. No build step, no framework.
+   Derived from the Thun Missives viewer (DHBern/thun-missiven-data). The unit is the
+   document (data/documents.json), each with its photographs, the machine readings and,
+   where one exists, a heading and summary drafted by a language model. */
+(() => {
+  "use strict";
+  const app = document.getElementById("app");
+  const state = { index: null, readers: null, docs: new Map(), filter: "", osd: null };
+  const store = {
+    get(k, d) { try { const v = localStorage.getItem("sbb:" + k); return v === null ? d : JSON.parse(v); } catch { return d; } },
+    set(k, v) { try { localStorage.setItem("sbb:" + k, JSON.stringify(v)); } catch { /* private mode */ } },
+  };
+  state.reader = store.get("reader", "");
+  state.mode = store.get("mode", "plain");
+
+  const urlLang = new URLSearchParams(location.search).get("lang");
+  let LANG = ["de", "en"].includes(urlLang) ? urlLang
+    : store.get("lang", (navigator.language || "de").toLowerCase().startsWith("de") ? "de" : "en");
+  const T = (en, de) => (LANG === "de" ? de : en);
+  const P = (n, en1, enN, de1, deN) => (n === 1 ? T(en1, de1) : T(enN, deN));
+  const loc = (r, k) => r[k + "_" + LANG] || r[k] || "";   // data holds k plus k_de and/or k_en
+  const num = (n) => Number(n).toLocaleString(LANG === "de" ? "de-CH" : "en-GB");
+  function applyLang() {
+    document.documentElement.lang = LANG;
+    document.title = T("Basel and the Burgundian Booty", "Basel und die Burgunderbeute");
+    const nav = { docs: T("Documents", "Dokumente"), search: T("Search", "Suche"), readers: T("Readers", "Leser"), about: T("About", "Über") };
+    document.querySelectorAll("[data-nav]").forEach((a) => { a.textContent = nav[a.dataset.nav]; });
+    document.querySelector(".brand").innerHTML = `${T("Basel and the Burgundian Booty", "Basel und die Burgunderbeute")} <span>· ${T("readings", "Lesungen")}</span>`;
+    document.querySelectorAll("[data-lang]").forEach((b) => {
+      b.classList.toggle("on", b.dataset.lang === LANG);
+      b.setAttribute("aria-pressed", String(b.dataset.lang === LANG));
+    });
+  }
+  function setLang(l) {
+    LANG = l; store.set("lang", l);
+    const u = new URL(location.href); u.searchParams.set("lang", l); history.replaceState(null, "", u);
+    applyLang(); destroyOsd(); route();
+  }
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const pct = (x) => (x == null ? "–" : (x * 100).toFixed(1).replace(".", LANG === "de" ? "," : ".") + " %");
+  const json = (p) => fetch(p).then((r) => { if (!r.ok) throw new Error(p + ": " + r.status); return r.json(); });
+  const readerLabel = (id) => { const r = (state.readers || []).find((x) => x.id === id); return r ? loc(r, "label") : (id || ""); };
+  const docHref = (id, n = 1) => `#/doc/${encodeURIComponent(id)}/${n}`;
+  const holdingOf = (d) => state.index.holdings.find((h) => h.id === d.holding);
+  const titleOf = (d) => loc(d, "title");
+  const KIND = { original: ["original", "Original"], abschrift: ["20th-century transcription", "Abschrift 20. Jh."], umschlag: ["cover and insert", "Umschlag und Einlage"] };
+  const kindLabel = (k) => (KIND[k] ? T(...KIND[k]) : k);
+  const CREDIT = () => T("Staatsarchiv Basel-Stadt · photographs from the reading room", "Staatsarchiv Basel-Stadt · Aufnahmen aus dem Lesesaal");
+
+  async function boot() {
+    [state.index, state.readers] = await Promise.all([json("data/index.json"), json("data/readers.json")]);
+    state.pos = new Map(state.index.docs.map((l, i) => [l.id, i]));
+    if (!state.readers.some((r) => r.id === state.reader)) state.reader = state.readers.length ? state.readers[0].id : "";
+    window.addEventListener("hashchange", route);
+    document.querySelectorAll("[data-lang]").forEach((b) => b.addEventListener("click", () => setLang(b.dataset.lang)));
+    document.addEventListener("keydown", pageKeys);
+    applyLang(); route();
+  }
+  function setNav(which) { document.querySelectorAll("[data-nav]").forEach((a) => a.classList.toggle("on", a.dataset.nav === which)); }
+  function route() {
+    const [path, qs] = location.hash.replace(/^#\/?/, "").split("?");
+    const parts = path.split("/").map(decodeURIComponent);
+    const view = parts[0] === "doc" ? "doc/" + parts[1] : path;
+    if (state.lastView !== undefined && state.lastView !== view) window.scrollTo(0, 0);
+    state.lastView = view;
+    if (parts[0] !== "doc") { destroyOsd(); cur = null; }
+    if (parts[0] === "search") return showSearch(new URLSearchParams(qs || ""));
+    if (parts[0] === "doc" && parts[1]) return showDoc(parts[1], +(parts[2] || 1), parts[3]);
+    if (parts[0] === "readers") return showReaders();
+    if (parts[0] === "about") return showAbout();
+    return showList();
+  }
+
+  /* ---------- documents ---------- */
+  const draftMark = () => `<span class="badge auto" title="${T("Drafted by a language model from an uncorrected machine reading", "Von einem Sprachmodell aus einer unkorrigierten maschinellen Lesung entworfen")}">${T("machine draft", "Maschinenentwurf")}</span>`;
+  function docRow(d, extra = "", href = docHref(d.id)) {
+    return `<div class="row lrow">
+      <span class="th"><img src="thumbs/${esc(d.thumb)}.jpg" alt="" loading="lazy" width="54" height="72"></span>
+      <span class="num">${esc(loc(d, "date"))}</span>
+      <span class="body"><a class="who" href="${href}">${esc(titleOf(d))}</a>
+        <span class="small muted">${esc(kindLabel(d.kind))} · ${num(d.n)} ${P(d.n, "photograph", "photographs", "Aufnahme", "Aufnahmen")}</span>
+        ${d.h ? `<span class="reg" lang="de">${esc(d.h)}</span>` : ""}${extra}</span>
+    </div>`;
+  }
+  function showList() {
+    setNav("docs");
+    const docs = state.index.docs, hs = state.index.holdings;
+    app.innerHTML = `
+      <section class="intro">
+        <h1>${T("Basel and the Burgundian booty", "Basel und die Burgunderbeute")}</h1>
+        <p>${T(`Files of the Staatsarchiv Basel-Stadt on the Burgundian Wars and what Basel took from them: accounts and pay rolls of the campaigns of 1475 to 1477, the inquiries into booty carried off at Grandson and in Lorraine, and the sale of jewels to the Fugger from 1504. ${num(docs.length)} documents on ${num(state.index.pages)} photographs, read by machines.`,
+          `Akten des Staatsarchivs Basel-Stadt zu den Burgunderkriegen und zu dem, was Basel aus ihnen mitnahm: Rechnungen und Rödel der Züge von 1475 bis 1477, die Verhöre über unterschlagene Beute von Grandson und aus Lothringen und der Verkauf der Kleinodien an die Fugger ab 1504. ${num(docs.length)} Dokumente auf ${num(state.index.pages)} Aufnahmen, von Maschinen gelesen.`)}</p>
+        <p class="small muted">${T("This is no edition: the readings are uncorrected. Headings and summaries were drafted by a language model and checked by nobody.",
+          "Das ist keine Edition: Die Lesungen sind unkorrigiert. Überschriften und Regesten hat ein Sprachmodell entworfen, niemand hat sie geprüft.")}</p>
+      </section>
+      <div class="filters">
+        <input id="q" type="search" placeholder="${T("Filter documents…", "Dokumente filtern…")}" value="${esc(state.filter)}" aria-label="${T("Filter documents", "Dokumente filtern")}">
+        <span id="count" class="muted small"></span>
+        <a class="small" href="#/search">${T("Search the text →", "Im Text suchen →")}</a>
+      </div><div id="list"></div>`;
+    const q = document.getElementById("q");
+    const draw = () => {
+      state.filter = q.value;
+      const words = q.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const rows = docs.filter((d) => { const hay = [d.id, d.title, d.title_en, d.date, d.h, d.r, kindLabel(d.kind)].join(" ").toLowerCase(); return words.every((w) => hay.includes(w)); });
+      document.getElementById("count").textContent = `${num(rows.length)} ${P(rows.length, "document", "documents", "Dokument", "Dokumente")}`;
+      document.getElementById("list").innerHTML = hs.map((h) => {
+        const ls = rows.filter((d) => d.holding === h.id);
+        return ls.length ? `<h2 class="shelf">${esc(h.shelf)} <span class="muted small">${esc(loc(h, "title"))}</span></h2><p class="small muted hnote">${esc(loc(h, "note"))}</p><div class="list">${ls.map((d) => docRow(d)).join("")}</div>` : "";
+      }).join("") || `<p class="empty">${T("No document matches.", "Kein Dokument passt.")}</p>`;
+    };
+    q.addEventListener("input", draw); draw();
+  }
+
+  /* ---------- search ---------- */
+  const texts = new Map();
+  function searchTexts(r) { if (!texts.has(r)) texts.set(r, json(`data/search/${encodeURIComponent(r)}.json`)); return texts.get(r); }
+
+  /* Normalise for matching, keeping for every output character the position it
+     came from (for highlighting). Tolerant: the old spelling's variants count as
+     one: u/v/w, i/y/j, ſ/s, doubled letters, ů = uo = u, ä = ae = a, and a word
+     broken at the line end. */
+  function normText(str, tol) {
+    let out = "", map = [], last = " ";
+    for (let i = 0; i < str.length; i++) {
+      const c = str[i];
+      if (tol && (c === "-" || c === "¬" || c === "=") && /^[ \t]*\n/.test(str.slice(i + 1, i + 4))) {
+        while (i + 1 < str.length && str[i + 1] !== "\n") i++;
+        i++; // the line break: the word continues on the next line
+        continue;
+      }
+      let d = c.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace("ß", "ss").replace("ſ", "s");
+      if (tol) d = d.replace(/[vw]/g, "u").replace(/[yj]/g, "i");
+      for (let ch of d) {
+        if (!/[a-z0-9]/.test(ch)) ch = " ";
+        if (ch === " " && last === " ") continue;
+        if (tol && ch !== " " && ch === last) continue;
+        if (tol && ((ch === "e" && /[aou]/.test(last)) || (ch === "o" && last === "u"))) continue;
+        out += ch; map.push(i); last = ch;
+      }
+    }
+    return { s: out, map };
+  }
+
+  function parseQuery(q, tol) {
+    const terms = [];
+    q.replace(/"([^"]+)"|(\S+)/g, (_, ph, w) => { const t = normText(ph || w, tol).s.trim(); if (t) terms.push(t); });
+    return terms;
+  }
+
+  function snippet(text, terms, tol) {
+    const { s: t, map } = normText(text, tol);
+    const spans = [];
+    for (const x of terms) { let i = t.indexOf(x); while (i >= 0 && spans.length < 40) { spans.push([map[i], map[i + x.length - 1] + 1]); i = t.indexOf(x, i + x.length); } }
+    spans.sort((a, b) => a[0] - b[0]);
+    if (!spans.length) return "";
+    const a = Math.max(0, spans[0][0] - 70), b = Math.min(text.length, spans[0][1] + 110);
+    let out = "", at = a;
+    for (const [x, y] of spans) { if (x < at || y > b) continue; out += esc(text.slice(at, x)) + `<mark>${esc(text.slice(x, y))}</mark>`; at = y; }
+    out += esc(text.slice(at, b));
+    return (a > 0 ? "…" : "") + out.replace(/\[\[|\]\]/g, "").replace(/\n/g, " / ") + (b < text.length ? "…" : "") + (spans.length > 1 ? ` <span class="muted">(${spans.length}×)</span>` : "");
+  }
+
+  let searchTimer = null;
+  async function showSearch(params) {
+    setNav("search");
+    const ui = { q: params.get("q") || "", r: params.get("r") || state.readers[0].id, tol: params.get("t") !== "0", h: params.get("h") || "", k: params.get("k") || "" };
+    app.innerHTML = `<h1>${T("Search the readings", "Suche in den Lesungen")}</h1>
+      <div class="sbar">
+        <input id="sq" type="search" value="${esc(ui.q)}" placeholder="${T('Words, or "a phrase"', 'Wörter oder "eine Wendung"')}" aria-label="${T("Search", "Suche")}">
+        <select id="sr" aria-label="${T("Reading", "Lesung")}">${state.readers.map((r) => `<option value="${esc(r.id)}" ${r.id === ui.r ? "selected" : ""}>${esc(loc(r, "label"))}</option>`).join("")}</select>
+        <select id="sh" aria-label="${T("Shelfmark", "Signatur")}"><option value="">${T("all shelfmarks", "alle Signaturen")}</option>${state.index.holdings.map((h) => `<option value="${esc(h.id)}" ${h.id === ui.h ? "selected" : ""}>${esc(h.shelf)}</option>`).join("")}</select>
+        <select id="sk" aria-label="${T("Kind", "Art")}"><option value="">${T("originals and transcriptions", "Originale und Abschriften")}</option>${["original", "abschrift"].map((k) => `<option value="${k}" ${k === ui.k ? "selected" : ""}>${esc(T(k === "original" ? "originals only" : "transcriptions only", k === "original" ? "nur Originale" : "nur Abschriften"))}</option>`).join("")}</select>
+        <label class="small"><input id="st" type="checkbox" ${ui.tol ? "checked" : ""}> ${T("allow spelling variants", "Schreibvarianten zulassen")}</label>
+      </div>
+      <p class="small muted" id="scount"></p><div id="sres" class="list"></div>`;
+    const $ = (i) => document.getElementById(i);
+    let shown = 50, token = 0;
+    const run = async () => {
+      ui.q = $("sq").value.trim(); ui.r = $("sr").value; ui.h = $("sh").value; ui.k = $("sk").value; ui.tol = $("st").checked;
+      const p = new URLSearchParams(); if (ui.q) p.set("q", ui.q); p.set("r", ui.r); if (ui.h) p.set("h", ui.h); if (ui.k) p.set("k", ui.k); if (!ui.tol) p.set("t", "0");
+      history.replaceState(null, "", location.pathname + location.search + "#/search?" + p);
+      const me = ++token, terms = parseQuery(ui.q, ui.tol);
+      if (!terms.length) { $("scount").textContent = ui.q ? T("No searchable word.", "Kein suchbares Wort.") : T("Try: guldin ring, Fugger, stein, sant Gallen", "Zum Beispiel: guldin ring, Fugger, stein, sant Gallen"); $("sres").innerHTML = ""; return; }
+      const tx = await searchTexts(ui.r);
+      if (me !== token || !$("sres")) return;
+      const hits = [];
+      let pages = 0;
+      for (const d of state.index.docs) {
+        if ((ui.h && d.holding !== ui.h) || (ui.k && d.kind !== ui.k)) continue;
+        const pg = (tx[d.id] || []).map((t, i) => [i, t]).filter(([, t]) => { if (!t) return false; const n = normText(t, ui.tol).s; return terms.every((x) => n.includes(x)); });
+        if (pg.length) { hits.push([d, pg]); pages += pg.length; }
+      }
+      $("scount").textContent = `${num(hits.length)} ${P(hits.length, "document", "documents", "Dokument", "Dokumente")}, ${num(pages)} ${P(pages, "photograph", "photographs", "Aufnahme", "Aufnahmen")}`;
+      $("sres").innerHTML = hits.slice(0, shown).map(([d, pg]) => docRow(d, pg.slice(0, 12).map(([i, t]) =>
+        `<a class="hit" href="${docHref(d.id, i + 1)}/${encodeURIComponent(ui.r)}"><span class="muted small">${T("Photo", "Aufnahme")} ${i + 1}</span> ${snippet(t, terms, ui.tol)}</a>`).join("") + (pg.length > 12 ? `<span class="small muted">+ ${pg.length - 12}</span>` : ""), `${docHref(d.id, pg[0][0] + 1)}/${encodeURIComponent(ui.r)}`)).join("") || `<p class="empty">${T("Nothing found.", "Nichts gefunden.")}</p>`;
+    };
+    $("sq").addEventListener("input", () => { clearTimeout(searchTimer); searchTimer = setTimeout(run, 200); });
+    ["sr", "sh", "sk", "st"].forEach((i) => $(i).addEventListener("change", run));
+    if (!ui.q) $("sq").focus();
+    await run();
+  }
+
+  /* ---------- document ---------- */
+  function getDoc(id) { if (!state.pos.has(id)) return null; if (!state.docs.has(id)) state.docs.set(id, json(`data/docs/${encodeURIComponent(id)}.json`)); return state.docs.get(id); }
+  let cur = null;
+  function pageKeys(ev) {
+    if (!cur || ev.target.closest("input, select, textarea, #osd") || ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    const to = ev.key === "ArrowLeft" ? cur.prev : ev.key === "ArrowRight" ? cur.next : null;
+    if (to) { location.hash = to; ev.preventDefault(); }
+  }
+  function refLinks(page) {
+    const out = [];
+    if (page.abschrift && page.abschrift.length) out.push(`${T("20th-century transcription of this page", "Abschrift des 20. Jahrhunderts zu dieser Seite")}: ${page.abschrift.map((a) => `<a href="${docHref(a.doc, a.n)}">${T("section", "Abschnitt")} ${esc(a.s)}</a>`).join(", ")}`);
+    if (page.original && page.original.length) out.push(`${T("Original", "Original")}: ${page.original.map((a) => `<a href="${docHref(a.doc, a.n)}">${T("section", "Abschnitt")} ${esc(a.s)}</a>`).join(", ")}`);
+    return out.length ? `<p class="small reflinks">${out.join("<br>")}</p>` : "";
+  }
+  async function showDoc(id, pageNo, readerId) {
+    setNav("docs"); cur = null;
+    let d = null;
+    try { d = await getDoc(id); } catch { d = null; }
+    if (!d) { destroyOsd(); app.innerHTML = `<p>${T("No document", "Kein Dokument")} ${esc(id)}. <a href="#/">${T("All documents", "Alle Dokumente")}</a></p>`; return; }
+    const pages = d.pages;
+    pageNo = Math.min(Math.max(pageNo || 1, 1), pages.length);
+    const page = pages[pageNo - 1];
+    if (readerId && state.readers.some((r) => r.id === readerId)) { state.reader = readerId; store.set("reader", readerId); }
+    let reader = state.reader;
+    if (!page.readings[reader]) { const first = state.readers.find((x) => page.readings[x.id]); if (first) reader = first.id; }
+    const pos = state.pos.get(id), prevD = state.index.docs[pos - 1], nextD = state.index.docs[pos + 1];
+    const prev = pageNo > 1 ? docHref(id, pageNo - 1) : prevD ? docHref(prevD.id, prevD.n) : null;
+    const next = pageNo < pages.length ? docHref(id, pageNo + 1) : nextD ? docHref(nextD.id, 1) : null;
+    cur = { prev, next };
+    state.view = { page, reader };
+    const showImg = store.get("image", true), h = holdingOf(d);
+    const html = `
+      <div class="letter ${showImg ? "" : "noimgpane"}">
+        <section class="pane textpane">
+          <div class="lnav">
+            ${prevD ? `<a href="${docHref(prevD.id)}" title="${esc(titleOf(prevD))}">← ${T("previous", "voriges")}</a>` : "<span></span>"}
+            <a href="#/">${T("All documents", "Alle Dokumente")}</a>
+            ${nextD ? `<a href="${docHref(nextD.id)}" title="${esc(titleOf(nextD))}">${T("next", "nächstes")} →</a>` : "<span></span>"}
+          </div>
+          <div class="muted small">${esc(h.shelf)} · ${esc(kindLabel(d.kind))}${loc(d, "date") ? " · " + esc(loc(d, "date")) : ""}</div>
+          <h1>${esc(titleOf(d))}</h1>
+          ${loc(d, "note") ? `<p class="small">${esc(loc(d, "note"))}${d.link ? ` <a href="${esc(d.link)}" target="_blank" rel="noopener">${esc(d.link_label || d.link)} ↗</a>` : ""}</p>` : ""}
+          ${draftBlock(d.draft)}
+          <div class="pages"><span class="lbl">${T("Photo", "Aufnahme")}</span>${pages.map((p, i) => `<a class="pg ${i + 1 === pageNo ? "on" : ""}" href="${docHref(id, i + 1)}" ${i + 1 === pageNo ? 'aria-current="page"' : ""}${p.label ? ` title="${esc(p.label)}"` : ""}>${i + 1}</a>`).join("")}
+            <button type="button" class="linkish imgtoggle" id="imgtoggle" aria-pressed="${showImg}">${showImg ? T("Hide image", "Bild ausblenden") : T("Show image", "Bild zeigen")}</button></div>
+          ${refLinks(page)}
+          <div class="readers" role="tablist" aria-label="${T("Readings", "Lesungen")}">${readerButtons(page, reader)}</div>
+          ${modeSelect(page, reader)}
+          <div id="reading">${readingHtml(page, reader)}</div>
+        </section>
+        ${showImg ? `<section class="pane imgpane">
+          <div id="osd" role="img" aria-label="${T("Photograph of", "Aufnahme von")} ${esc(titleOf(d))}, ${pageNo}"></div>
+          <div class="imgbar"><span><b>${T("Photo", "Aufnahme")} ${pageNo}</b> <span class="muted">· ${esc(page.file)}</span></span><a href="images/${esc(page.key)}.jpg" target="_blank" rel="noopener">${T("Full image", "Ganzes Bild")} ↗</a></div>
+          <p class="imgcredit small muted">${CREDIT()}</p>
+        </section>` : ""}
+      </div>
+      <footer class="foot">${T("Staatsarchiv Basel-Stadt · machine readings, uncorrected · DH Bern", "Staatsarchiv Basel-Stadt · maschinelle Lesungen, unkorrigiert · DH Bern")}</footer>`;
+    const keep = showImg && state.osd && app.querySelector("#osd") && app.dataset.tk === page.key;
+    if (keep) app.querySelector(".textpane").outerHTML = new DOMParser().parseFromString(html, "text/html").querySelector(".textpane").outerHTML;
+    else { destroyOsd(); app.innerHTML = html; if (showImg) { app.dataset.tk = page.key; openImage(page); } }
+    app.querySelectorAll(".rd").forEach((b) => b.addEventListener("click", () => { if (!b.disabled) location.hash = `${docHref(id, pageNo)}/${encodeURIComponent(b.dataset.reader)}`; }));
+    document.getElementById("imgtoggle").addEventListener("click", () => { store.set("image", !showImg); destroyOsd(); route(); });
+    const m = document.getElementById("t-mode");
+    m && m.addEventListener("change", () => { state.mode = m.value; store.set("mode", m.value); route(); });
+    const det = app.querySelector("details.regest");
+    det && det.addEventListener("toggle", () => store.set("regest", det.open));
+    const rd = document.getElementById("reading");
+    rd.addEventListener("mouseover", onLineHover);
+    rd.addEventListener("mouseleave", () => { if (!pinned) clearRows(); });
+    rd.addEventListener("click", onLineClick);
+    clearRows();
+  }
+  function draftBlock(d) {
+    if (!d) return "";
+    return `<details class="regest draft" ${store.get("regest", true) ? "open" : ""}>
+      <summary>${T("Summary — machine draft", "Regest – Maschinenentwurf")}</summary>
+      ${d.heading ? `<div class="meta"><span class="parties" lang="de">${esc(d.heading)}</span></div>` : ""}
+      <p lang="de">${esc(d.regest)}</p>
+      ${d.date_text ? `<p class="small muted">${T("Date in the text", "Datierung im Text")}: <q lang="und">${esc(d.date_text)}</q></p>` : ""}
+      <p class="small muted">${T(`Drafted by ${esc(d.model)} from the uncorrected reading ${esc(readerLabel(d.reader))}, not checked by anyone; in German.`,
+        `Entworfen von ${esc(d.model)} aus der unkorrigierten Lesung ${esc(readerLabel(d.reader))}, von niemandem geprüft.`)}</p>
+    </details>`;
+  }
+
+  /* [[struck words]] of the reading */
+  const marks = (h) => h.replace(/\[\[([^\]]*)\]\]/g, '<s class="struck">$1</s>');
+
+  function readerButtons(page, current) {
+    return state.readers.map((r) => {
+      const rd = page.readings[r.id];
+      const lines = rd && rd.text ? rd.text.split("\n").length : 0;
+      const badge = rd ? `<span class="cer">${rd.text ? `${lines} ${P(lines, "line", "lines", "Zeile", "Zeilen")}` : T("empty", "leer")}</span>` : "";
+      return `<button class="rd ${r.id === current ? "on" : ""}" role="tab" aria-selected="${r.id === current}" data-reader="${esc(r.id)}" ${rd ? "" : `disabled title="${T("not read on this page", "auf dieser Seite nicht gelesen")}"`}>
+        <span>${esc(loc(r, "label"))}<span class="k">${esc(loc(r, "kind"))}</span></span>${badge}</button>`;
+    }).join("");
+  }
+
+  /* the ways a reading can be shown on this page: the text, the entities (if a
+     tagging exists), or a comparison with each other reading of the page */
+  function modes(page, reader) {
+    const out = [["plain", T("Text only", "Nur Text")]];
+        for (const r of state.readers) if (r.id !== reader && page.readings[r.id] && page.readings[r.id].text) out.push(["cmp:" + r.id, T(`Compare with ${loc(r, "label")}`, `Vergleichen mit ${loc(r, "label")}`)]);
+    return out;
+  }
+  function modeFor(page, reader) {
+    const ms = modes(page, reader);
+    return ms.some(([id]) => id === state.mode) ? state.mode : "plain";
+  }
+  function modeSelect(page, reader) {
+    const ms = modes(page, reader);
+    if (ms.length < 2) return "";
+    const cur = modeFor(page, reader);
+    return `<div class="viewmode"><label for="t-mode">${T("View", "Ansicht")}</label>
+      <select id="t-mode">${ms.map(([id, label]) => `<option value="${esc(id)}" ${id === cur ? "selected" : ""}>${esc(label)}</option>`).join("")}</select></div>`;
+  }
+
+  function disagreement(page, a, b) {
+    const d = page.dis || {};
+    return d[`${a}|${b}`] ?? d[`${b}|${a}`];
+  }
+
+  function readingHtml(page, readerId) {
+    const r = state.readers.find((x) => x.id === readerId);
+    if (!r) return `<p class="empty">${T("No reading of this page yet.", "Von dieser Seite gibt es noch keine Lesung.")}</p>`;
+    const head = `${r.about ? `<p class="about-reader">${esc(loc(r, "about"))}</p>` : ""}${r.caveat ? `<p class="caveat">${esc(loc(r, "caveat"))}</p>` : ""}`;
+    const rd = page.readings[readerId];
+    if (!rd) return head + `<p class="empty">${T("Not read on this page.", "Auf dieser Seite nicht gelesen.")}</p>`;
+    if (!rd.text) return head + `<p class="empty">${T("Empty reading: the machine found no text on this page.", "Leere Lesung: Die Maschine hat auf dieser Seite keinen Text gefunden.")}</p>`;
+    const trunc = rd.truncated ? `<p class="caveat">${T("This reading hit the model's length limit and stops early.", "Diese Lesung hat die Längengrenze des Modells erreicht und bricht vorzeitig ab.")}</p>` : "";
+    const mode = modeFor(page, readerId);
+    let body, note = "";
+    if (mode.startsWith("cmp:")) {
+      const other = mode.slice(4);
+      const x = disagreement(page, readerId, other);
+      note = `<p class="cmp-note small">${T(`<ins>green</ins>: words this reading has and ${esc(readerLabel(other))} has not; <del>red</del>: words of ${esc(readerLabel(other))} missing here.`,
+        `<ins>grün</ins>: Wörter, die diese Lesung hat und ${esc(readerLabel(other))} nicht; <del>rot</del>: Wörter von ${esc(readerLabel(other))}, die hier fehlen.`)}
+        ${x != null ? T(` The two disagree on ${pct(x)} of the characters of this page — disagreement, not quality: neither is a reference.`,
+          ` Die beiden weichen auf dieser Seite in ${pct(x)} der Zeichen voneinander ab – Abweichung, nicht Qualität: Keine der beiden ist eine Referenz.`) : ""}</p>`;
+      body = diffHtml(page.readings[other].text, rd.text);
+    } else body = marks(esc(rd.text));
+    return head + trunc + note + lineNote(rd.ln, page) +
+      `<div class="text">${numberLines(body)}</div>`;
+  }
+
+  function numberLines(body) {
+    return body.split("\n").map((l, i) => `<span class="line" data-i="${i}"><span class="ln">${i + 1}</span>${l}</span>`).join("");
+  }
+
+  /* ---------- lines on the image ----------
+     Adapted from the St. Gallen viewer. build_site.py gives a page with
+     kraken lines `rows` (each line's outline: x, y, x, y, … in
+     ten-thousandths of the image width, the unit of OpenSeadragon's overlays)
+     and every reading `ln`: per line the rows it is linked to (empty where no
+     link was good enough). Pointing at a line shows its row on the image,
+     pointing at the image shows the line; a click (a tap) on a line also brings
+     the image to it, a click on the image brings the text to the line. */
+  function lineNote(ln, page) {
+    if (!ln || !page.rows) return "";
+    const lines = ln.length, linked = ln.filter((x) => x.length).length;
+    return `<p class="line-note small muted">${T(`${linked} of ${lines} lines linked to the image: point at or tap a line, or the image.`,
+      `${linked} von ${lines} Zeilen mit dem Bild verknüpft: auf eine Zeile oder ins Bild zeigen oder tippen.`)}</p>`;
+  }
+  function currentLn() {
+    const v = state.view || {};
+    if (!v.page || !v.page.rows) return null;
+    const rd = v.page.readings[v.reader];
+    return (rd && rd.ln) || null;
+  }
+  function rowBox(poly) {
+    let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+    for (let k = 0; k + 1 < poly.length; k += 2) {
+      x0 = Math.min(x0, poly[k]); x1 = Math.max(x1, poly[k]);
+      y0 = Math.min(y0, poly[k + 1]); y1 = Math.max(y1, poly[k + 1]);
+    }
+    return [x0, y0, x1, y1];
+  }
+  const imageOpen = () => !!(state.osd && state.osd.world.getItemCount() && window.OpenSeadragon);
+  let hlEls = [], pinned = false, pinUntil = 0;
+  function clearRows() {
+    hlEls.forEach((el) => state.osd && state.osd.removeOverlay(el));
+    hlEls = [];
+    pinned = false;
+    app.querySelectorAll("#reading .line.hl").forEach((el) => el.classList.remove("hl"));
+  }
+  function showRows(rows) {
+    const v = state.view || {};
+    if (!imageOpen() || !v.page || !v.page.rows) return;
+    for (const j of rows) {
+      const poly = v.page.rows[j];
+      if (!poly) continue;
+      const [x0, y0, x1, y1] = rowBox(poly);
+      const w = x1 - x0, h = y1 - y0;
+      if (w <= 0 || h <= 0) continue;
+      const el = document.createElement("div");
+      el.className = "row-hl";
+      const pts = [];
+      for (let k = 0; k + 1 < poly.length; k += 2) pts.push(`${poly[k] - x0},${poly[k + 1] - y0}`);
+      el.innerHTML = `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><polygon points="${pts.join(" ")}"/></svg>`;
+      state.osd.addOverlay({ element: el, location: new OpenSeadragon.Rect(x0 / 1e4, y0 / 1e4, w / 1e4, h / 1e4) });
+      hlEls.push(el);
+    }
+  }
+  function lineRows(line) {
+    const ln = currentLn();
+    return (line && ln && ln[+line.dataset.i]) || [];
+  }
+  /* after a click the line stays shown until another line is pointed at */
+  function onLineHover(ev) {
+    const line = ev.target.closest(".line[data-i]");
+    if (line && line.classList.contains("hl")) return;
+    // the page scrolling to the image after a click or a tap passes over other lines
+    if (pinned && (!lineRows(line).length || performance.now() < pinUntil)) return;
+    clearRows();
+    const rows = lineRows(line);
+    if (!rows.length) return;
+    line.classList.add("hl");
+    showRows(rows);
+  }
+  /* a click or a tap on a line: keep it shown and bring the image to it, gently
+     (the line across most of the viewer, a few lines above and below) */
+  function onLineClick(ev) {
+    if (ev.target.closest(".ent, a, button")) return;
+    const line = ev.target.closest(".line[data-i]");
+    const rows = lineRows(line);
+    if (!rows.length) return;
+    clearRows();
+    line.classList.add("hl");
+    showRows(rows);
+    pinned = true;
+    pinUntil = performance.now() + 1500;
+    if (!imageOpen()) return;
+    const v = state.view, bs = rows.map((j) => rowBox(v.page.rows[j]));
+    const x0 = Math.min(...bs.map((b) => b[0])), y0 = Math.min(...bs.map((b) => b[1]));
+    const x1 = Math.max(...bs.map((b) => b[2])), y1 = Math.max(...bs.map((b) => b[3]));
+    const w = Math.max(x1 - x0, 2500), h = y1 - y0, cx = (x0 + x1) / 2, cy = (y0 + y1) / 2;
+    const vw = w * 1.25, vh = Math.max(h * 5, vw * 0.25);
+    state.osd.viewport.fitBoundsWithConstraints(new OpenSeadragon.Rect((cx - vw / 2) / 1e4, (cy - vh / 2) / 1e4, vw / 1e4, vh / 1e4));
+    const img = document.getElementById("osd");
+    if (img && stacked()) img.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }
+  /* the image below the text (narrow screens): a click on the image does not
+     scroll the text away from it, and a tap on a line brings the image up */
+  function stacked() {
+    const t = app.querySelector(".textpane"), i = app.querySelector(".imgpane");
+    return !!(t && i && i.getBoundingClientRect().top >= t.getBoundingClientRect().bottom - 1);
+  }
+  function inPoly(x, y, p) {
+    let inside = false;
+    for (let a = 0, b = p.length - 2; a < p.length; b = a, a += 2) {
+      if ((p[a + 1] > y) !== (p[b + 1] > y) && x < (p[b] - p[a]) * (y - p[a + 1]) / (p[b + 1] - p[a + 1]) + p[a]) inside = !inside;
+    }
+    return inside;
+  }
+  function rowAt(pt) {
+    const v = state.view || {};
+    if (!v.page || !v.page.rows) return -1;
+    const x = pt.x * 1e4, y = pt.y * 1e4;
+    let hit = -1, area = Infinity;
+    v.page.rows.forEach((poly, j) => {
+      const b = rowBox(poly);
+      if (x < b[0] || x > b[2] || y < b[1] || y > b[3] || !inPoly(x, y, poly)) return;
+      const a = (b[2] - b[0]) * (b[3] - b[1]);
+      if (a < area) { hit = j; area = a; }
+    });
+    return hit;
+  }
+  function linesOfRow(j) {
+    const ln = currentLn();
+    if (!ln || j < 0) return [];
+    return [...app.querySelectorAll("#reading .line[data-i]")].filter((el) => (ln[+el.dataset.i] || []).includes(j));
+  }
+  function hlRow(j) {
+    clearRows();
+    const els = linesOfRow(j);
+    if (!els.length) return [];
+    els.forEach((el) => el.classList.add("hl"));
+    showRows([j]);
+    return els;
+  }
+  function trackImage(osd) {
+    let last = -2;
+    const tracker = new OpenSeadragon.MouseTracker({
+      element: osd.canvas,
+      moveHandler: (e) => {
+        if (state.osd !== osd) return;
+        const j = rowAt(osd.viewport.pointFromPixel(e.position));
+        if (j === last) return;
+        last = j;
+        if (pinned && (performance.now() < pinUntil || !linesOfRow(j).length)) return;
+        hlRow(j);
+      },
+      leaveHandler: () => { last = -2; if (!pinned) clearRows(); },
+    });
+    osd.addHandler("canvas-click", (e) => {
+      if (!e.quick || state.osd !== osd) return;
+      const j = rowAt(osd.viewport.pointFromPixel(e.position));
+      last = j;
+      const els = hlRow(j);
+      pinned = els.length > 0;
+      if (els.length && !stacked()) els[0].scrollIntoView({ block: "center", behavior: "smooth" });
+    });
+    osd.addHandler("destroy", () => tracker.destroy());
+  }
+
+  /* word diff: tokens of the reading against tokens of another reading (LCS) */
+  function diffHtml(ref, hyp) {
+    const tok = (s) => s.split(/(\s+)/).filter((t) => t !== "");
+    const a = tok(ref).filter((t) => !/^\s+$/.test(t));
+    const bAll = tok(hyp);
+    const b = bAll.filter((t) => !/^\s+$/.test(t));
+    const n = a.length, m = b.length;
+    if (n * m > 4e6) return esc(hyp);
+    const dp = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+    for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--)
+      dp[i][j] = a[i] === b[j] ? dp[i + 1][j + 1] + 1 : Math.max(dp[i + 1][j], dp[i][j + 1]);
+    const seps = []; { let k = -1; for (const t of bAll) { if (/^\s+$/.test(t)) { seps[k] = (seps[k] || "") + t; } else { k++; } } }
+    let i = 0, j = 0, out = "", pendingDel = [];
+    const flushDel = () => { if (pendingDel.length) { out += `<del>${esc(pendingDel.join(" "))}</del> `; pendingDel = []; } };
+    while (i < n || j < m) {
+      if (i < n && j < m && a[i] === b[j]) { flushDel(); out += esc(b[j]) + (seps[j] ?? ""); i++; j++; }
+      else if (j < m && (i >= n || dp[i][j + 1] >= dp[i + 1][j])) { flushDel(); out += `<ins>${esc(b[j])}</ins>` + (seps[j] ?? ""); j++; }
+      else { pendingDel.push(a[i]); i++; }
+    }
+    flushDel();
+    return out.replace(/ \n/g, "\n");
+  }
+
+  /* ---------- image (a plain JPEG beside the page) ---------- */
+  function destroyOsd() { if (state.osd) { state.osd.destroy(); state.osd = null; } delete app.dataset.tk; }
+  function openImage(page) {
+    const el = document.getElementById("osd");
+    if (!window.OpenSeadragon) { el.innerHTML = `<img src="images/${esc(page.key)}.jpg" alt="" style="width:100%">`; return; }
+    state.osd = OpenSeadragon({
+      id: "osd", prefixUrl: "https://cdnjs.cloudflare.com/ajax/libs/openseadragon/4.1.0/images/",
+      tileSources: { type: "image", url: `images/${encodeURIComponent(page.key)}.jpg` },
+      showNavigator: true, navigatorPosition: "BOTTOM_RIGHT", showRotationControl: true,
+      gestureSettingsMouse: { clickToZoom: false }, maxZoomPixelRatio: 3,
+    });
+    state.osd.addHandler("open-failed", () => { const e = document.getElementById("osd"); if (e) e.insertAdjacentHTML("afterbegin", `<p class="noimg">${T("The image could not be loaded.", "Das Bild konnte nicht geladen werden.")}</p>`); });
+    trackImage(state.osd);
+  }
+
+  /* ---------- readers ---------- */
+  function showReaders() {
+    setNav("readers");
+    const t = state.index.test;
+    const cell = (x) => `<td class="n">${x == null ? "–" : pct(x)}</td>`;
+    app.innerHTML = `<h1>${T("Who reads here", "Wer hier liest")}</h1>
+      <div class="scroll"><table class="scores"><thead><tr><th>${T("Reader", "Leser")}</th><th>${T("Photographs read", "Gelesene Aufnahmen")}</th><th>${T("About", "Beschreibung")}</th></tr></thead><tbody>
+      ${state.readers.map((r) => `<tr><td><b>${esc(loc(r, "label"))}</b><br><span class="small muted">${esc(loc(r, "kind"))}</span></td><td class="n">${num(r.pages_read)}</td><td>${esc(loc(r, "about"))}${r.caveat ? `<br><span class="small muted">${esc(loc(r, "caveat"))}</span>` : ""}</td></tr>`).join("")}</tbody></table></div>
+      <h2>${T("The test of 3 December 2026", "Der Test vom 3. Dezember 2026")}</h2>
+      <div class="prose">${T(t.intro_en, t.intro)}</div>
+      <div class="scroll"><table class="scores"><thead><tr><th>${T("Model", "Modell")}</th>${t.cols.map((c) => `<th>${esc(T(c.en, c.de))}</th>`).join("")}</tr></thead><tbody>
+      ${t.rows.map((r) => `<tr><td><b>${esc(r.name)}</b>${r.note ? `<br><span class="small muted">${esc(loc(r, "note"))}</span>` : ""}</td>${r.v.map(cell).join("")}</tr>`).join("")}</tbody></table></div>
+      <div class="prose">${T(t.outro_en, t.outro)}</div>`;
+  }
+  function showAbout() {
+    setNav("about");
+    app.innerHTML = `<div class="prose">${LANG === "de" ? state.index.about : state.index.about_en}</div>`;
+  }
+
+  boot().catch((err) => { app.innerHTML = `<p>${T("Could not load the data", "Die Daten konnten nicht geladen werden")}: ${esc(err.message)}</p>`; });
+})();

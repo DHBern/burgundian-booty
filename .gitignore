@@ -1,0 +1,5 @@
+site/data/
+site/images/
+site/thumbs/
+__pycache__/
+.venv/

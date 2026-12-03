@@ -1,0 +1,125 @@
+{
+ "cols": [
+  {
+   "de": "Fehler gegen die Abschrift, 4 Aufnahmen",
+   "en": "Errors against the transcription, 4 photographs"
+  },
+  {
+   "de": "Abweichung von der Abschrift, 42 Aufnahmen (Median)",
+   "en": "Difference from the transcription, 42 photographs (median)"
+  }
+ ],
+ "intro": "<p>Zwölf Modelle lasen dieselben 14 Aufnahmen aus allen Beständen. Vier davon sind Originale, deren Text auch die Abschrift von Hand wiedergibt; nur dort lässt sich ein Fehler zählen. Gross- und Kleinschreibung, u/v/w, i/j/y, Umlaute, ß/ss und Satzzeichen zählen nicht.</p>",
+ "intro_en": "<p>Twelve models read the same 14 photographs from all holdings. Four of them are originals whose text the hand transcription also gives; only there can errors be counted. Case, u/v/w, i/j/y, umlauts, ß/ss and punctuation do not count.</p>",
+ "rows": [
+  {
+   "name": "Claude Opus 5.5, ganz und halbiert",
+   "v": [
+    0.042,
+    0.07
+   ],
+   "note": "chosen, read everything",
+   "note_de": "ausgewählt, hat alles gelesen"
+  },
+  {
+   "name": "Claude Opus 5.5, nur ganz",
+   "v": [
+    0.049,
+    null
+   ]
+  },
+  {
+   "name": "Claude Fable 5.2",
+   "v": [
+    0.082,
+    null
+   ]
+  },
+  {
+   "name": "Gemini 4 Carbon",
+   "v": [
+    0.085,
+    null
+   ]
+  },
+  {
+   "name": "Gemini 4 Argon",
+   "v": [
+    0.089,
+    null
+   ]
+  },
+  {
+   "name": "Qwen3.5-4B Kurrent-Seiten (Bern)",
+   "v": [
+    0.278,
+    0.336
+   ],
+   "note": "open model",
+   "note_de": "offenes Modell"
+  },
+  {
+   "name": "olmOCR2-7B Kurrent-Seiten (Bern)",
+   "v": [
+    0.379,
+    null
+   ],
+   "note": "open model",
+   "note_de": "offenes Modell"
+  },
+  {
+   "name": "kraken Medieval German v2 (Bern)",
+   "v": [
+    0.431,
+    0.369
+   ],
+   "note": "does not resolve abbreviations",
+   "note_de": "löst Abkürzungen nicht auf"
+  },
+  {
+   "name": "Qwen3.8-27B",
+   "v": [
+    0.473,
+    null
+   ],
+   "note": "open model, not trained on manuscripts",
+   "note_de": "offenes Modell, nicht auf Handschriften trainiert"
+  },
+  {
+   "name": "TrOCR medieval (Bern)",
+   "v": [
+    0.574,
+    null
+   ],
+   "note": "does not resolve abbreviations",
+   "note_de": "löst Abkürzungen nicht auf"
+  },
+  {
+   "name": "kraken Cursive Inzigkofen",
+   "v": [
+    0.621,
+    null
+   ]
+  },
+  {
+   "name": "Gemini 3.8 Flash",
+   "v": [
+    null,
+    null
+   ],
+   "note": "Google's filter blocked two of the four photographs; 14.3 and 32.3 % on the other two",
+   "note_de": "zwei der vier Aufnahmen sperrte Googles Filter; auf den beiden anderen 14,3 und 32,3 %"
+  },
+  {
+   "name": "Qwen3-VL-30B",
+   "v": [
+    null,
+    null
+   ],
+   "note": "fell into repetition on four of the 14 photographs",
+   "note_de": "lief auf vier der 14 Aufnahmen in Wiederholungen"
+  }
+ ],
+ "outro": "<p>Ein Teil der gezählten Fehler ist keiner: Die Abschrift schreibt «Solothurn», wo das Original «Solotorn» hat. Die Werte der besten Modelle liegen darum eher zu hoch. Die Stichprobe ist klein, eine Rechnungshand wiegt darin viel, und der Text der Abschrift ist selbst mit Claude Opus gelesen, was diesem Modell einen kleinen Vorteil geben kann.</p><p>An dichten Seiten half vor allem die Vergrösserung: Im Brief der Fugger vom 13. Dezember 1504 las Claude Opus auf der ganzen Seite «Heinrichen» und «achthundert», in den Hälften richtig «Fridrichen» und «ailiffhundert».</p>",
+ "outro_en": "<p>Some of the counted errors are none: the transcription writes «Solothurn» where the original has «Solotorn». The figures of the best models are therefore rather too high. The sample is small, one accountant's hand weighs heavily in it, and the text of the transcription was itself read with Claude Opus, which may favour that model slightly.</p><p>On dense pages enlargement helped most: in the Fugger letter of 13 December 1504 Claude Opus read «Heinrichen» and «achthundert» from the whole page, and correctly «Fridrichen» and «ailiffhundert» from the halves.</p>"
+}
