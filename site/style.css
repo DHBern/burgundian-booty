@@ -567,3 +567,4 @@ path.lf-place.ly { stroke: var(--loot2); fill: var(--loot2); }
 .hgb { margin-top: 28px; } .hgb h2 .grade { vertical-align: middle; font-weight: normal; }
 .hgbc { list-style: none; padding: 0; margin: 0; } .hgbc li { border-top: 1px solid var(--line); padding: 8px 0; } .hgbc p { margin: 0; }
 .hgbt { font-family: var(--text-font); line-height: 1.45; overflow-wrap: anywhere; }
+.xref p { margin: 2px 0 !important; } .xref .grade { margin-right: 4px; } #drefs .hgbc { margin-top: 6px; }

@@ -120,7 +120,7 @@ def main():
         out = {}
         for i, e in reg.items():
             x = {"k": e["kind"], "n": e["name"], "m": e["mentions"], "f": e["forms"][:40], "p": [[*where[k], s] for k, s, _ in e["occ"]]}
-            for a, b in (("names", "o"), ("roles", "r"), ("geo", "g"), ("wikidata", "w"), ("candidates", "c"), ("one", "one")):
+            for a, b in (("names", "o"), ("roles", "r"), ("geo", "g"), ("wikidata", "w"), ("candidates", "c"), ("links", "l"), ("one", "one")):
                 if e.get(a):
                     x[b] = e[a]
             if e["kind"] == "person" and not e.get("one"):
@@ -131,6 +131,8 @@ def main():
         dump(OUT / "registers.json", out)
         hgb = load("registers/hgb.json")["persons"] if (ROOT / "registers/hgb.json").exists() else {}
         dump(OUT / "hgb.json", {i: {**hgb[e["hgb"]["key"]], "cards": [{k: v for k, v in c.items() if k != "img"} for c in hgb[e["hgb"]["key"]]["cards"]]} for i, e in reg.items() if e.get("hgb")})
+    if (ROOT / "data/crossrefs.json").exists():
+        dump(OUT / "crossrefs.json", load("data/crossrefs.json"))
     dump(OUT / "readers.json", readers)
     eco = (ROOT / "economy/economy.json").exists()
     if eco:

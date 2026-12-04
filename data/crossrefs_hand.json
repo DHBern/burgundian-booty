@@ -1,0 +1,592 @@
+[
+ {
+  "docs": [
+   "g1-4_01",
+   "g1-4_03",
+   "g1-4_04",
+   "g1-4_05",
+   "g1-4_06",
+   "g1-4_07",
+   "g1-4_08"
+  ],
+  "to": "EA_2-0836",
+  "item": "p",
+  "grade": "direkt",
+  "de": "Der Tagsatzungsbeschluss, auf den die Verhöre antworten: Alle Orte, die vor Grandson waren, sollen Bargeld und Beutegut nach Luzern bringen.",
+  "en": "The resolution the hearings respond to: everyone who was at Grandson is to bring cash and booty to Lucerne."
+ },
+ {
+  "docs": [
+   "g1-4_01",
+   "g1-4_03",
+   "g1-4_04",
+   "g1-4_05",
+   "g1-4_06",
+   "g1-4_07",
+   "g1-4_08",
+   "g1-4_02"
+  ],
+  "to": "EA_2-0837",
+  "item": "i",
+  "grade": "direkt",
+  "de": "Neuer Termin für die Beute von Grandson, mit Heinrich Zeigler und Heinrich Iselin als Boten Basels. Verlangt werden Bargeld, Silber, Kleinodien und ein Goldschmied aus Basel für die Schätzung.",
+  "en": "New date for the booty of Grandson, with Heinrich Zeigler and Heinrich Iselin as envoys of Basel. Cash, silver and jewels are demanded, and a goldsmith from Basel to value them."
+ },
+ {
+  "docs": [
+   "g1-7_grandson-butt"
+  ],
+  "to": "EA_2-0837",
+  "item": "i",
+  "grade": "direkt",
+  "de": "Jeder Ort soll die Zahl der Leute angeben, die Anspruch auf die Beute haben. Die Basler Liste zählt sie nach Zünften und Ämtern.",
+  "en": "Each place is to state how many men have a claim to the booty. The Basel list counts them by guild and district.",
+  "from": "Auch soll Jedermann"
+ },
+ {
+  "docs": [
+   "g1-7_grandson-butt"
+  ],
+  "to": "EA_2-0837",
+  "item": "l",
+  "grade": "direkt",
+  "de": "Offen war, ob Karrer und Knechte an der Beute teilhaben. Die Basler Liste führt die Karrer eigens auf.",
+  "en": "It was open whether carters and servants share in the booty. The Basel list counts the carters separately."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-banner",
+   "g1-4_11"
+  ],
+  "to": "EA_2-0837",
+  "item": "k",
+  "grade": "umfeld",
+  "de": "Arztlöhne und andere Kosten der Verwundeten sollen schriftlich eingegeben werden. Hier stehen die Rechnungen der Basler Scherer.",
+  "en": "Surgeons' fees and other costs of the wounded are to be handed in in writing. These are the bills of the Basel barbers."
+ },
+ {
+  "docs": [
+   "g1-4_02"
+  ],
+  "to": "EA_2-0836",
+  "item": "f",
+  "grade": "umfeld",
+  "de": "Auch die Tagsatzung geht gegen verheimlichtes und weiterverkauftes Beutegut vor.",
+  "en": "The Diet, too, acts against booty that was hidden or sold on."
+ },
+ {
+  "docs": [
+   "g1-4_01",
+   "g1-4_03",
+   "g1-4_04",
+   "g1-4_05",
+   "g1-4_06",
+   "g1-4_07",
+   "g1-4_08"
+  ],
+  "to": "EA_2-0838",
+  "item": "y",
+  "grade": "umfeld",
+  "de": "Das amtliche Verzeichnis der grossen Beutestücke von Grandson: Silber, Tafeln, Diamant, Degen, Siegel.",
+  "en": "The official list of the great pieces taken at Grandson: silver, panels, diamond, sword, seals.",
+  "from": "Dis sint die stuck"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-murten"
+  ],
+  "to": "EA_2-0838",
+  "item": "y",
+  "grade": "umfeld",
+  "de": "Basel verbucht 802 Gulden «von der Butt von Lutzern». In Luzern lag und verhandelte man die gemeinsame Beute.",
+  "en": "Basel books 802 gulden «from the booty of Lucerne». The common booty was kept and dealt with in Lucerne.",
+  "from": "Die Tafeln"
+ },
+ {
+  "docs": [
+   "g1-7_grandson-fuhrleute",
+   "g1-7_grandson-grieb",
+   "g1-7_grandson-karrer",
+   "g1-7_grandson-knechte",
+   "g1-7_grandson-muenchenstein",
+   "g1-7_abschrift-grandson"
+  ],
+  "to": "EA_2-0830",
+  "item": "g",
+  "grade": "umfeld",
+  "de": "Bern meldet am 9. Februar 1476 den Anmarsch des Herzogs auf Yverdon und Grandson; danach zieht Basel aus.",
+  "en": "On 9 February 1476 Bern reports the duke's advance on Yverdon and Grandson; Basel then marches out."
+ },
+ {
+  "docs": [
+   "g1-4_01",
+   "g1-4_03",
+   "g1-4_04",
+   "g1-4_05",
+   "g1-4_06",
+   "g1-4_07",
+   "g1-4_08",
+   "g1-7_abschrift-grandson"
+  ],
+  "to": "LU_I_3/138",
+  "grade": "umfeld",
+  "de": "Luzern regelt beim Zug nach Grandson die Versorgung der Waisen und Verwundeten und erzählt den Sieg.",
+  "en": "At the time of the campaign to Grandson Lucerne provides for orphans and the wounded, and recounts the victory.",
+  "from": "Uff den obgenanten"
+ },
+ {
+  "docs": [
+   "g1-5",
+   "g1-7_abschrift-murten"
+  ],
+  "to": "EA_2-0842",
+  "item": "r",
+  "grade": "direkt",
+  "de": "Aus allem, was zu Murten, Moudon, Lausanne und Romont erobert wurde, soll eine gemeinsame Beute werden.",
+  "en": "Everything taken at Murten, Moudon, Lausanne and Romont is to become one common booty."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-murten"
+  ],
+  "to": "EA_2-0851",
+  "item": "h",
+  "grade": "möglich",
+  "de": "Das zu Murten gelöste Beutegeld wird im Oktober 1476 unter die Orte der Vereinigung geteilt. Basel verbucht Einnahmen aus dem Beutegut von Murten; ob es dieser Anteil ist, sagt die Rechnung nicht.",
+  "en": "In October 1476 the booty money from Murten is divided among the places of the league. Basel books receipts from the booty of Murten; the account does not say whether they are this share."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-murten"
+  ],
+  "to": "EA_2-0842",
+  "item": "d",
+  "grade": "umfeld",
+  "de": "Basel und die anderen Städte, die beim Zug waren, verlangen einen Teil der erbeuteten Geschütze.",
+  "en": "Basel and the other towns on the campaign ask for a share of the captured guns."
+ },
+ {
+  "docs": [
+   "g1-5",
+   "g1-7_abschrift-murten"
+  ],
+  "to": "LU_I_3/144",
+  "grade": "umfeld",
+  "de": "Dasselbe Problem in Luzern: Wer Gut von Murten hat oder davon weiss, muss es unter Eid abliefern.",
+  "en": "The same problem in Lucerne: whoever has goods from Murten, or knows of them, must hand them over on oath.",
+  "from": "Uff mitwuchenn"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-murten"
+  ],
+  "to": "SG_421",
+  "grade": "umfeld",
+  "de": "Der Aufruf zum selben Zug: Luzern mahnt St. Gallen am 13. Juni 1476, zum Entsatz von Murten auszuziehen.",
+  "en": "The call to the same campaign: on 13 June 1476 Lucerne urges St Gall to march to the relief of Murten."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-murten",
+   "g1-6"
+  ],
+  "to": "BE_II_11/244b",
+  "grade": "umfeld",
+  "de": "Auch im Berner Oberland wird über die Reisekosten gestritten: Steffisburg und Sigriswil, Züge nach Murten, Estavayer und Yverdon.",
+  "en": "The costs of the campaigns are disputed in the Bernese Oberland as well: Steffisburg and Sigriswil, marches to Murten, Estavayer and Yverdon.",
+  "from": "Nachdem die Untertanen"
+ },
+ {
+  "docs": [
+   "g1-4_10",
+   "g1-4_12",
+   "g1-4_14",
+   "g1-4_17",
+   "g1-4_18"
+  ],
+  "to": "EA_2-0867",
+  "item": "b",
+  "grade": "direkt",
+  "de": "Der Beschluss, aus dem diese Aussagen entstanden sind, gefasst am 20. Januar 1477 in Basel: Jeder nimmt die Seinen, die in Lothringen waren, in Eid und stellt einen Beutemeister.",
+  "en": "The resolution that produced these statements, taken in Basel on 20 January 1477: each member puts its men who were in Lorraine on oath and appoints a booty master."
+ },
+ {
+  "docs": [
+   "g1-4_18"
+  ],
+  "to": "EA_2-0867",
+  "item": "c",
+  "grade": "direkt",
+  "de": "Alle Gefangenen sind anzugeben, ihr Lösegeld kommt in die Beute. In den Aussagen ist von einem Gefangenen die Rede, der um 60 Gulden geschätzt wurde.",
+  "en": "All prisoners must be declared and their ransom goes into the booty. The statements speak of a prisoner put to ransom for 60 gulden."
+ },
+ {
+  "docs": [
+   "g1-4_10",
+   "g1-4_12",
+   "g1-4_14",
+   "g1-4_17",
+   "g1-4_18"
+  ],
+  "to": "EA_2-0870",
+  "item": "b",
+  "grade": "direkt",
+  "de": "Im Februar 1477 wird der Beschluss zur Beute von Lothringen in Basel bestätigt.",
+  "en": "In February 1477 the resolution on the booty from Lorraine is confirmed in Basel."
+ },
+ {
+  "docs": [
+   "g1-4_10",
+   "g1-4_12",
+   "g1-4_14",
+   "g1-4_17",
+   "g1-4_18"
+  ],
+  "to": "EA_2-0880",
+  "item": "b",
+  "grade": "direkt",
+  "de": "Das Ende der gemeinsamen Beute: Im März 1477 darf jeder Teil mit dem eroberten Gut tun, was ihn gut dünkt.",
+  "en": "The end of the common booty: in March 1477 each member may do with the captured goods as it sees fit."
+ },
+ {
+  "docs": [
+   "g1-4_10",
+   "g1-4_12",
+   "g1-4_14",
+   "g1-4_17",
+   "g1-4_18"
+  ],
+  "to": "LU_I_3/165",
+  "grade": "umfeld",
+  "de": "Wem gehört die Beute eines gemieteten Söldners? Luzern entscheidet 1478 für den Söldner. In Basel sagen viele Männer aus, die für andere auszogen.",
+  "en": "Who owns the booty of a hired substitute? In 1478 Lucerne decides for the man who was hired. In Basel many men testify who marched for others.",
+  "from": "welher dann, er sye"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-nancy",
+   "g1-7_abschrift-diebolt",
+   "g1-7_abschrift-alt",
+   "g1-7_abschrift-zschan"
+  ],
+  "to": "EA_2-0858",
+  "item": "h",
+  "grade": "direkt",
+  "de": "Der Verpflegungsplan für den Zug, Ensisheim, 5. Dezember 1476: Basel stellt vier Wagen, die Brot nach St. Diebold und Bergarten bringen. Dieselben Orte stehen in den Rechnungen.",
+  "en": "The supply plan for the campaign, Ensisheim, 5 December 1476: Basel provides four wagons carrying bread to St. Diebold and Bergarten. The same places appear in the accounts.",
+  "from": "Die Stadt Basel soll 4 Wagen"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-nancy",
+   "g1-7_abschrift-diebolt",
+   "g1-7_abschrift-alt",
+   "g1-7_abschrift-zschan"
+  ],
+  "to": "EA_2-0862",
+  "item": "a",
+  "grade": "umfeld",
+  "de": "Am 24. Dezember 1476 sind gegen 6000 Knechte zum Herzog von Lothringen gezogen.",
+  "en": "By 24 December 1476 some 6000 men had gone to the duke of Lorraine."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-nancy",
+   "g1-7_abschrift-diebolt",
+   "g1-7_abschrift-alt",
+   "g1-7_abschrift-zschan",
+   "g1-7_abschrift-pferde"
+  ],
+  "to": "EA_2-B0057",
+  "grade": "umfeld",
+  "de": "Der Vertrag der acht Orte mit Herzog Renat von Lothringen vom 7. Oktober 1476, an das Bündnis mit Basel und den Städten geknüpft.",
+  "en": "The treaty of the eight places with Duke René of Lorraine of 7 October 1476, tied to the league with Basel and the towns."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-nancy"
+  ],
+  "to": "GL_1.1/68G",
+  "grade": "umfeld",
+  "de": "Derselbe Vertrag im Regest der Glarner Rechtsquellen.",
+  "en": "The same treaty, summarised in the law sources of Glarus.",
+  "from": "Die acht Orte versprechen"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-neuss",
+   "g1-7_abschrift-stosskorb"
+  ],
+  "to": "EA_2-0780",
+  "item": "m",
+  "grade": "umfeld",
+  "de": "Der Kaiser mahnt zum Entsatz von Neuss. Die Eidgenossen lehnen ab, Basel fährt mit Schiffen hin.",
+  "en": "The emperor calls for the relief of Neuss. The Confederates decline, Basel sends its men by boat."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-pontarlier"
+  ],
+  "to": "EA_2-0787",
+  "item": "b",
+  "grade": "direkt",
+  "de": "Die Antwort an Basel wegen Pontarlier, 17. April 1475.",
+  "en": "The answer to Basel about Pontarlier, 17 April 1475."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-pontarlier"
+  ],
+  "to": "EA_2-0785",
+  "item": "a",
+  "grade": "umfeld",
+  "de": "Wie es dazu kam: Knechte unter dem alten Blast von Solothurn haben Pontarlier eingenommen und brauchen Hilfe.",
+  "en": "How it began: men under old Blast of Solothurn have taken Pontarlier and need help."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-waadt",
+   "g1-7_waadt-zehrung",
+   "g1-6"
+  ],
+  "to": "EA_2-0801",
+  "item": "h",
+  "grade": "direkt",
+  "de": "Basel soll wie die anderen vier Städte 35 Gulden für Wein und Brot nach Jougne zahlen. Die Stadtrechnung führt den Zug «gen Granson, Jungy und Orbyn» und die Söldner daselbst.",
+  "en": "Basel is to pay 35 gulden for wine and bread at Jougne like the other four towns. The city's account lists the march «gen Granson, Jungy und Orbyn» and the soldiers there."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-waadt",
+   "g1-7_waadt-zehrung"
+  ],
+  "to": "EA_2-0800",
+  "item": "a",
+  "grade": "direkt",
+  "de": "Nach der Eroberung regeln die fünf Städte, darunter Basel, in Grandson die Verwaltung des Schlosses.",
+  "en": "After the conquest the five towns, Basel among them, settle the administration of the castle in Grandson.",
+  "from": "Jede der fünf Städte"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-knechte",
+   "g1-7_abschrift-blamont"
+  ],
+  "to": "EA_2-0803",
+  "item": "l",
+  "grade": "möglich",
+  "de": "Anfang August 1475 ist von Knechten die Rede, die bis Solothurn gezogen waren. Ob es die von Basel besoldeten sind, sagt der Abschied nicht.",
+  "en": "In early August 1475 there is talk of men who had marched as far as Solothurn. The text does not say whether they are those in the pay of Basel."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-herbst"
+  ],
+  "to": "EA_2-0814",
+  "item": "b",
+  "grade": "umfeld",
+  "de": "Herbst 1475: Hans von Bärenfels fragt für Basel an, ob die Eidgenossen die Stadt bei einer Belagerung entsetzen würden.",
+  "en": "Autumn 1475: Hans von Bärenfels asks on behalf of Basel whether the Confederates would relieve the city if besieged."
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-herbst"
+  ],
+  "to": "EA_2-0818",
+  "item": "a",
+  "grade": "umfeld",
+  "de": "November 1475: Basel und die anderen Verbündeten bitten um Hilfe wegen der Belagerung von Nancy.",
+  "en": "November 1475: Basel and the other allies ask for help because of the siege of Nancy."
+ },
+ {
+  "docs": [
+   "g1-6"
+  ],
+  "to": "EA_2-B0049",
+  "grade": "umfeld",
+  "de": "Das Bündnis, in dessen Folge Basel diese Kriegskosten hatte: Bischöfe und Städte am Oberrhein mit den Eidgenossen, 31. März 1474.",
+  "en": "The alliance behind these war costs: bishops and towns on the Upper Rhine with the Confederates, 31 March 1474."
+ },
+ {
+  "docs": [
+   "g1-6"
+  ],
+  "to": "BE_I_4.1/177g",
+  "grade": "umfeld",
+  "de": "Dasselbe Bündnis in den Berner Rechtsquellen.",
+  "en": "The same alliance in the law sources of Bern."
+ },
+ {
+  "docs": [
+   "finanz-t1_01",
+   "finanz-t1_02"
+  ],
+  "to": "EA_3_1-0009",
+  "item": "c",
+  "grade": "umfeld",
+  "de": "Auch die Eidgenossen suchen 1478 Käufer für die Kleinodien. Lienhard Grieb und Balthasar Hütsch sind für Basel dabei; Basel behielt seine eigenen Stücke geheim bis zum Verkauf an die Fugger.",
+  "en": "In 1478 the Confederates, too, look for buyers for the jewels. Lienhard Grieb and Balthasar Hütsch attend for Basel; the city kept its own pieces secret until the sale to the Fugger."
+ },
+ {
+  "docs": [
+   "finanz-t1_01",
+   "finanz-t1_02"
+  ],
+  "to": "EA_3_1-0436",
+  "item": "n",
+  "grade": "umfeld",
+  "de": "Was der grosse Diamant den Eidgenossen brachte: 5000 Gulden, 1492. Zum Vergleich: Die Fugger zahlten Basel 40'200 Gulden.",
+  "en": "What the great diamond brought the Confederates: 5000 gulden in 1492. For comparison: the Fugger paid Basel 40,200 gulden."
+ },
+ {
+  "docs": [
+   "finanz-t1_01"
+  ],
+  "to": "EA_3_1-0492",
+  "item": "i",
+  "grade": "umfeld",
+  "de": "1494 erklärt Luzern, von der burgundischen Beute sei nichts mehr vorhanden, alles sei verkauft.",
+  "en": "In 1494 Lucerne declares that nothing is left of the Burgundian booty, all has been sold."
+ },
+ {
+  "docs": [
+   "g1-4_01"
+  ],
+  "to": "EA_2-0879",
+  "item": "b",
+  "grade": "möglich",
+  "de": "Ein Hans Irmi ist hier unter den Verhörten. Wohl derselbe Basler will 1477 den grossen Diamanten für die Eidgenossen verkaufen.",
+  "en": "A Hans Irmi is among those questioned here. Probably the same man of Basel offers in 1477 to sell the great diamond for the Confederates."
+ },
+ {
+  "docs": [
+   "g1-4_01",
+   "g1-4_02",
+   "g1-4_03",
+   "g1-4_04",
+   "g1-4_05",
+   "g1-4_06",
+   "g1-4_07",
+   "g1-4_08"
+  ],
+  "to": "QW_III_3/213",
+  "grade": "direkt",
+  "de": "Petermann Etterlin war bei der Teilung der Beute von Grandson dabei. Er zweifelt, dass alle abgaben, was sie hatten: Manche seien danach reich geworden. Genau danach fragt Basel.",
+  "en": "Petermann Etterlin was present when the booty of Grandson was divided. He doubts that everyone handed over what they had: some became rich afterwards. This is what Basel is asking about.",
+  "from": "Wie glich aber das selb"
+ },
+ {
+  "docs": [
+   "g1-7_grandson-fuhrleute",
+   "g1-7_grandson-grieb",
+   "g1-7_grandson-karrer",
+   "g1-7_abschrift-grandson"
+  ],
+  "to": "QW_III_3/211",
+  "grade": "direkt",
+  "de": "Etterlins Bericht über Grandson. Auch die Reiter und der Zug Basels stossen in Neuenburg zum Heer.",
+  "en": "Etterlin's account of Grandson. The horsemen and troops of Basel join the army at Neuchâtel as well.",
+  "from": "des gelichen kamend ouch hertzog"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-murten"
+  ],
+  "to": "QW_III_3/216",
+  "grade": "direkt",
+  "de": "Etterlins Bericht über Murten, wo auch Basel und die niederen Städte ausziehen.",
+  "en": "Etterlin's account of Murten, where Basel and the lower towns march as well.",
+  "from": "des gelichen hertzog Sygmunds"
+ },
+ {
+  "docs": [
+   "g1-5"
+  ],
+  "to": "QW_III_3/217",
+  "grade": "direkt",
+  "de": "Nach Murten zieht das Heer nach Lausanne. Dort fanden die Knechte viel Tuch und anderes Gut. Der Rodel verzeichnet Beute von Lausanne und Murten.",
+  "en": "After Murten the army moves on to Lausanne, where the men found much cloth and other goods. The roll lists booty from Lausanne and Murten.",
+  "from": "es was ein mensch von mannen"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-waadt",
+   "g1-7_waadt-zehrung",
+   "g1-6"
+  ],
+  "to": "QW_III_3/207",
+  "grade": "direkt",
+  "de": "Die Eroberung von Jougne im Frühjahr 1475: Bern, Luzern, Freiburg, Solothurn und Basel legen Knechte hinein.",
+  "en": "The capture of Jougne in spring 1475: Bern, Lucerne, Fribourg, Solothurn and Basel garrison it.",
+  "from": "Und do diß alles"
+ },
+ {
+  "docs": [
+   "g1-6"
+  ],
+  "to": "QW_III_3/209",
+  "grade": "direkt",
+  "de": "Basel ruft seine Knechte aus Jougne zurück. Etterlin war dort Hauptmann der Luzerner; die Stadtrechnung führt die Kosten dieser Söldner.",
+  "en": "Basel recalls its men from Jougne. Etterlin was the captain of the Lucerne men there; the city's account lists the cost of these soldiers.",
+  "from": "Es berüfftent"
+ },
+ {
+  "docs": [
+   "g1-6",
+   "g1-7_abschrift-neuss",
+   "g1-7_abschrift-stosskorb"
+  ],
+  "to": "QW_III_3/204",
+  "grade": "umfeld",
+  "de": "Kaiser Friedrich und Herzog Karl vor Neuss, und warum die Eidgenossen stattdessen vor Héricourt zogen.",
+  "en": "Emperor Frederick and Duke Charles at Neuss, and why the Confederates marched on Héricourt instead.",
+  "from": "Es begab sich"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-nancy",
+   "g1-7_abschrift-diebolt",
+   "g1-7_abschrift-alt",
+   "g1-7_abschrift-zschan",
+   "g1-7_abschrift-pferde"
+  ],
+  "to": "QW_III_3/219",
+  "grade": "direkt",
+  "de": "Das Heer für Lothringen sammelt sich an Weihnachten 1476 in Basel. Zwei überladene Schiffe gehen dort unter.",
+  "en": "The army for Lorraine gathers in Basel at Christmas 1476. Two overloaded boats go down there.",
+  "from": "und solt man sich"
+ },
+ {
+  "docs": [
+   "g1-7_abschrift-nancy",
+   "g1-7_abschrift-diebolt",
+   "g1-7_abschrift-alt",
+   "g1-7_abschrift-zschan"
+  ],
+  "to": "QW_III_3/220",
+  "grade": "direkt",
+  "de": "Der Weg nach Nancy: über Bergarten nach St. Nicolas-de-Port, mit den Leuten aus Strassburg und Basel. Dieselben Stationen stehen in den Rechnungen.",
+  "en": "The way to Nancy: through Bergarten to Saint-Nicolas-de-Port, with the men of Strasbourg and Basel. The same stops appear in the accounts.",
+  "from": "Der anschlag was"
+ },
+ {
+  "docs": [
+   "g1-4_10",
+   "g1-4_18"
+  ],
+  "to": "QW_III_3/222",
+  "grade": "umfeld",
+  "de": "Etterlins Bericht über die Schlacht bei Nancy, aus der die Beute dieser Aussagen stammt. In Basel wird danach der Sold bezahlt.",
+  "en": "Etterlin's account of the battle of Nancy, the source of the booty in these statements. Pay is handed out in Basel afterwards.",
+  "from": "Also uff der nacht"
+ },
+ {
+  "docs": [
+   "g1-6"
+  ],
+  "to": "QW_III_1/doc-29",
+  "grade": "umfeld",
+  "de": "Der Brief der Bischöfe und Städte für dasselbe Bündnis, aus dem Weissen Buch von Sarnen.",
+  "en": "The charter of the bishops and towns for the same alliance, from the White Book of Sarnen."
+ }
+]

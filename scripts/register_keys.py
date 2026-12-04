@@ -12,7 +12,7 @@ for canon, vs in {"hans": "hanns johann johannes johans johanns hansen henslin h
                   "jost": "jos jost josz joss yos", "jörg": "georg jerg gerg gorg jorg görg jörg", "margareta": "margreth margret margarethe margareta gred", "stephan": "steffan stephan stefan steffen", "paul": "paule paulus pauli paul",
                   "diebold": "diebolt tiebolt thiebolt theobald tiebold diebold diepolt", "valentin": "veltin velti valentin velten", "ludwig": "ludi ludy ludwig", "hartmann": "hartman hartmann", "oswald": "oswalt osswald oswald",
                   "erhard": "erhart erhardt erhard", "hermann": "herman hermann", "wilhelm": "wilhelm wilhalm", "christian": "cristen christen cristan christan christian", "gilg": "gilgen gilg aegidius", "lorenz": "lorentz laurenz lorenz",
-                  "simon": "symon simon", "sebastian": "bastian bastion sebastian", "balthasar": "balthasser baltisar balthassar balthasar baltasar", "dietrich": "dietherich dietrich dieterich", "hildebrand": "hiltprand hiltbrand hildebrand"}.items():
+                  "simon": "symon simon", "sebastian": "bastian bastion sebastian", "balthasar": "balthasser baltisar balthassar balthasar baltasar", "dietrich": "dietherich dietrich dieterich"}.items():
     for v in vs.split():
         FORE[v] = canon
 

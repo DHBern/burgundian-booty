@@ -72,6 +72,7 @@
     if (parts[0] === "names") return showRegister(new URLSearchParams(qs || "").get("k") === "org" ? "org" : "person", new URLSearchParams(qs || ""));
     if (parts[0] === "entry" && parts[1]) return showEntry(parts[1]);
     if (parts[0] === "readers") return showReaders();
+    if (parts[0] === "links") return showLinks();
     if (parts[0] === "about") return showAbout();
     return showList();
   }
@@ -102,6 +103,7 @@
         <input id="q" type="search" placeholder="${T("Filter documents…", "Dokumente filtern…")}" value="${esc(state.filter)}" aria-label="${T("Filter documents", "Dokumente filtern")}">
         <span id="count" class="muted small"></span>
         <a class="small" href="#/search">${T("Search the text →", "Im Text suchen →")}</a>
+        <a class="small" href="#/links">${T("Links to the editions →", "Querbezüge zu Abschieden und Rechtsquellen →")}</a>
       </div><div id="list"></div>`;
     const q = document.getElementById("q");
     const draw = () => {
@@ -249,6 +251,7 @@
           <h1>${esc(titleOf(d))}</h1>
           ${loc(d, "note") ? `<p class="small">${esc(loc(d, "note"))}${d.link ? ` <a href="${esc(d.link)}" target="_blank" rel="noopener">${esc(d.link_label || d.link)} ↗</a>` : ""}</p>` : ""}
           ${draftBlock(d.draft)}
+          <div id="drefs"></div>
           <div id="dnames" class="dnames"></div>
           <div class="pages"><span class="lbl">${T("Photo", "Aufnahme")}</span>${pages.map((p, i) => `<a class="pg ${i + 1 === pageNo ? "on" : ""}" href="${docHref(id, i + 1)}" ${i + 1 === pageNo ? 'aria-current="page"' : ""}${p.label ? ` title="${esc(p.label)}"` : ""}>${i + 1}</a>`).join("")}
             <button type="button" class="linkish imgtoggle" id="imgtoggle" aria-pressed="${showImg}">${showImg ? T("Hide image", "Bild ausblenden") : T("Show image", "Bild zeigen")}</button></div>
@@ -276,12 +279,45 @@
     const rd = document.getElementById("reading");
     rd.addEventListener("mouseover", entTip);
     rd.addEventListener("click", entTip);
+    fillRefs(id);
     if (state.reg) fillNames(id); else loadReg().then(() => fillNames(id)).catch(() => {});
     rd.addEventListener("mouseover", onLineHover);
     rd.addEventListener("mouseleave", () => { if (!pinned) clearRows(); });
     rd.addEventListener("click", onLineClick);
     clearRows();
   }
+  /* ---------- links to the editions ---------- */
+  const loadRefs = () => (state.refsP ||= json("data/crossrefs.json").catch(() => []));
+  const SRC = { EA: ["Federal Diets (Abschiede)", "Eidgenössische Abschiede"], SSRQ: ["Swiss law sources", "Rechtsquellen"], QW: ["Quellenwerk", "Quellenwerk"], KF: ["Königsfelden", "Königsfelden"], SG: ["Letters of St Gall", "St. Galler Missiven"] };
+  const srcName = (s) => T(...SRC[s]);
+  const REFG = { direkt: ["same matter", "dieselbe Sache"], umfeld: ["context", "Umfeld"], "möglich": ["possible", "möglich"] };
+  const refDate = (s) => (/^\d{4}-\d\d-\d\d$/.test(s) ? s.split("-").reverse().map((x) => +x).join(". ").replace(/\. (\d{4})$/, ".$1") : s);
+  const refItem = (r, docs) => `<li class="xref"><p class="small"><span class="grade g-${r.grade === "direkt" ? "sicher" : r.grade}">${T(...REFG[r.grade])}</span> <a href="${esc(r.url)}" target="_blank" rel="noopener"><b>${esc(r.label)}</b> ↗</a> <span class="muted">${[r.where, refDate(r.when)].filter(Boolean).map(esc).join(" · ")}</span></p>
+    <p>${esc(isDeL() ? r.de : r.en)}</p>${r.title ? `<p class="small muted" lang="de">${esc(r.title)}</p>` : ""}${r.q ? `<p class="hgbt small" lang="de">«${esc(r.q)}»</p>` : ""}
+    ${docs ? `<p class="small">${T("Here", "Hier")}: ${r.docs.map((i) => state.index.docs[state.pos.get(i)]).map((d) => `<a href="${docHref(d.id)}">${esc(titleOf(d))}</a>`).join(" · ")}</p>` : ""}</li>`;
+  const isDeL = () => LANG === "de";
+  async function fillRefs(id) {
+    const all = await loadRefs(), el = document.getElementById("drefs"), o = { direkt: 0, umfeld: 1, "möglich": 2 };
+    const rs = all.filter((r) => r.docs.includes(id)).sort((a, b) => o[a.grade] - o[b.grade]);
+    if (!el || !rs.length) return;
+    el.innerHTML = `<details class="regest" ${store.get("refs", false) ? "open" : ""}><summary>${T("In the editions", "In den Editionen")} (${rs.length})</summary><ul class="hgbc">${rs.map((r) => refItem(r)).join("")}</ul>
+      <p class="small"><a href="#/links">${T("All links to the editions", "Alle Querbezüge")}</a></p></details>`;
+    el.firstChild.addEventListener("toggle", (e) => store.set("refs", e.target.open));
+  }
+  async function showLinks() {
+    setNav("");
+    app.innerHTML = `<p class="loading">…</p>`;
+    const [all, reg] = await Promise.all([loadRefs(), loadReg()]);
+    if (location.hash !== "#/links") return;
+    const es = Object.values(reg).filter((e) => e.l), ps = es.filter((e) => e.k === "person").sort((a, b) => (a.s || a.n).localeCompare(b.s || b.n, "de")), n = (s) => es.filter((e) => e.k === "place" && e.l.links.some((l) => l[0] === s)).length;
+    app.innerHTML = `<section class="intro"><h1>${T("Links to the editions", "Querbezüge")}</h1>
+      <p>${T(`Where the editions speak of what is in these files: ${num(all.length)} passages, ${num(ps.length)} persons and ${num(es.length - ps.length)} places.`, `Wo die Editionen von dem sprechen, was in diesen Akten steht: ${num(all.length)} Stellen, ${num(ps.length)} Personen und ${num(es.length - ps.length)} Orte.`)}</p>
+      <p class="small muted">${T("Passages and persons were found by machine and chosen after comparing both sides by Claude Opus 5.5; no historian has checked them. Places are matched by position and name. The records of Königsfelden do not mention these wars and are linked only for places and one person.", "Stellen und Personen hat Claude Opus 5.5 gesucht und nach dem Vergleich beider Seiten ausgewählt; von Fachleuten geprüft sind sie nicht. Orte sind nach Lage und Namen zugeordnet. Die Königsfelder Akten erwähnen diese Kriege nicht und sind nur über Orte und eine Person verknüpft.")}</p></section>
+      ${["EA", "QW", "SSRQ", "SG"].map((s) => [s, all.filter((r) => r.src === s)]).filter((x) => x[1].length).map(([s, rs]) => `<h2>${srcName(s)} <span class="muted small">${rs.length}</span></h2><ul class="hgbc">${rs.map((r) => refItem(r, true)).join("")}</ul>`).join("")}
+      <h2>${T("Persons", "Personen")} <span class="muted small">${ps.length}</span></h2><ul class="hgbc">${ps.map((e) => `<li><a href="${entryHref(e.id)}"><b>${esc(e.n)}</b></a> <span class="grade g-${esc(e.l.grade)}">${hbGrade(e.l.grade)}</span> ${entryLinks(e)}</li>`).join("")}</ul>
+      <h2>${T("Places", "Orte")}</h2><p>${["EA", "SSRQ", "QW", "KF"].map((s) => `${srcName(s)}: ${num(n(s))}`).join(" · ")}. ${T("The links are in the entries of the", "Die Verweise stehen in den Einträgen der")} <a href="#/places">${T("places", "Orte")}</a>.</p>`;
+  }
+  const entryLinks = (e) => `<span class="small">${e.l.why ? `<span class="muted" lang="de">${esc(e.l.why)}</span> · ` : ""}${e.l.links.map(([s, l, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${srcName(s)}${e.k === "place" ? "" : ": " + esc(l)} ↗</a>`).join(" · ")}</span>`;
   function draftBlock(d) {
     if (!d) return "";
     return `<details class="regest draft" ${store.get("regest", true) ? "open" : ""}>
@@ -400,6 +436,7 @@
       ${(e.r || []).length ? `<p><b>${T("Named as", "Genannt als")}:</b> <span lang="de">${e.r.map(([x, n]) => `${esc(x)}${n > 1 ? ` (${n})` : ""}`).join(", ")}</span></p>` : ""}
       <p><b>${T("Spellings", "Schreibungen")}:</b> <span lang="und">${e.f.map(([f, n]) => `${esc(f)}${n > 1 ? ` <span class="muted small">${n}</span>` : ""}`).join(", ")}</span></p>
       ${links.length ? `<p class="links2">${links.join("<br>")}</p>` : ""}
+      ${e.l ? `<p><b>${T("In the editions", "In den Editionen")}:</b> ${e.l.grade ? `<span class="grade g-${esc(e.l.grade)}">${hbGrade(e.l.grade)}</span> ` : ""}${entryLinks(e)}</p>` : ""}
       ${e.k === "person" && e.one ? `<p class="small muted">${T("Only a forename or byname: the entry holds the mentions of one document.", "Nur ein Vor- oder Beiname: Der Eintrag fasst die Nennungen eines einzigen Dokuments.")}</p>` : ""}
       ${e.g ? `<div class="emap" id="map"></div>` : ""}
       <h2>${T("Mentions", "Nennungen")}</h2><div class="list">${state.index.docs.filter((d) => byDoc.has(d.id)).map((d) => docRow(d, byDoc.get(d.id).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 40).map(([n, s]) =>

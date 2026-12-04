@@ -317,7 +317,18 @@
 "Hauptmann der Reisigen",
 2
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basel setzt sich 1476 für sein Gut in Hitzkirch ein",
+"links": [
+[
+"EA",
+"Abschied",
+"https://thodel.github.io/ea_print_pages/v/EA_2/d/0860.html"
 ]
+]
+}
 },
 "person-hans-klein": {
 "kind": "person",
@@ -1529,7 +1540,18 @@
 "grade": "wahrscheinlich",
 "note": "in den Akten Ritter, Hauptmann und alt Bürgermeister"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basler Bürgermeister, 1476 Bote der Stadt",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-5115513bb3"
 ]
+]
+}
 },
 "person-hans-muller": {
 "kind": "person",
@@ -2506,7 +2528,23 @@
 "Junker",
 2
 ]
+],
+"links": {
+"grade": "möglich",
+"why": "Ritter, 1479 und 1501 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-3339fa477a"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-344ef5b7de"
 ]
+]
+}
 },
 "person-diebold": {
 "kind": "person",
@@ -3000,6 +3038,142 @@
 1
 ]
 ]
+},
+"person-hans-hiltprand": {
+"kind": "person",
+"name": "Hans Hiltprand",
+"mentions": 13,
+"forms": [
+[
+"Hanns Hiltprand",
+3
+],
+[
+"Hansen Hilprand",
+2
+],
+[
+"Hans Hiltprand",
+2
+],
+[
+"Hannß Hiltprand",
+1
+],
+[
+"hannß Hiltprand",
+1
+],
+[
+"Hannsen Hilt prand",
+1
+],
+[
+"Hans Hilprand",
+1
+],
+[
+"Hanns Hilprand",
+1
+],
+[
+"Hans Hilbrand",
+1
+]
+],
+"occ": [
+[
+"finanz-t1_20230616_105242",
+556,
+571
+],
+[
+"finanz-t1_20230616_105452",
+487,
+502
+],
+[
+"finanz-t1_20230616_105746",
+478,
+493
+],
+[
+"finanz-t1_20230616_110020",
+51,
+69
+],
+[
+"finanz-t1_20230616_110123",
+50,
+65
+],
+[
+"finanz-t1_20230616_110542",
+2442,
+2457
+],
+[
+"finanz-t1_20230616_110853",
+50,
+65
+],
+[
+"finanz-t1_20230616_110921",
+41,
+54
+],
+[
+"finanz-t1_20230616_110947",
+54,
+68
+],
+[
+"finanz-t1_20230616_111020",
+23,
+37
+],
+[
+"finanz-t1_20230616_111032",
+31,
+46
+],
+[
+"finanz-t1_20230616_111120",
+188,
+202
+],
+[
+"finanz-t1_20230616_111120",
+632,
+645
+]
+],
+"roles": [
+[
+"Ratsherr",
+7
+],
+[
+"Rat",
+2
+]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Ratsherr und Zunftmeister, Basler Bote 1501–1505",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/H.html#env-bb8b76359b"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-44914174b9"
+]
+]
+}
 },
 "person-hans-scherer": {
 "kind": "person",
@@ -3553,7 +3727,23 @@
 "grade": "wahrscheinlich",
 "note": "in den Akten Oberster Zunftmeister; der gleichnamige Sohn (* um 1460) ist nicht ausgeschlossen"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basler Bote am Beutetag vom Mai 1478",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/G.html#env-800051a50f"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/G.html#per-e74fa914c5"
 ]
+]
+}
 },
 "person-andreas-bischoff": {
 "kind": "person",
@@ -4013,7 +4203,28 @@
 "dates": "um 1410–um 1481",
 "grade": "möglich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basler Bote 1474–1482, auch am Beutetag vom April 1476",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/Z.html#env-c1fe1cea25"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-6f529feadb"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-1e00bd12df"
 ]
+]
+}
 },
 "person-konrad-von-laufen": {
 "kind": "person",
@@ -4226,7 +4437,18 @@
 "Junker",
 2
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "1487 Basler Bote",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/S.html#per-a1f7316876"
 ]
+]
+}
 },
 "person-diebold-2": {
 "kind": "person",
@@ -5153,7 +5375,23 @@
 "grade": "wahrscheinlich",
 "note": "in den Akten Ritter und Bürgermeister"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Ritter, 1475 Basler Bote",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/B.html#per-6ca86652a4"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person065595"
 ]
+]
+}
 },
 "person-hans-gerster": {
 "kind": "person",
@@ -5246,7 +5484,18 @@
 "Stadtschreiber von Basel",
 1
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Stadtschreiber von Basel",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/G.html#env-253637d2dd"
 ]
+]
+}
 },
 "person-hans-wagner": {
 "kind": "person",
@@ -5424,7 +5673,18 @@
 "Hauptmann des Fussvolks",
 2
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basler, 1478 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-3a376a8011"
 ]
+]
+}
 },
 "person-klaus-von-bunn": {
 "kind": "person",
@@ -5669,7 +5929,18 @@
 "Reisiger",
 2
 ]
+],
+"links": {
+"grade": "möglich",
+"why": "Thüring Reich von Reichenstein, 1501 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-cfde811720"
 ]
+]
+}
 },
 "person-franz-von-leymen": {
 "kind": "person",
@@ -5829,6 +6100,17 @@
 1
 ]
 ],
+"links": {
+"grade": "möglich",
+"why": "ein Basler Bote dieses Namens 1503",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/K.html#env-2a93d246b3"
+]
+]
+},
 "hgb": {
 "key": "hans|fon kilkhen",
 "grade": "wahrscheinlich"
@@ -7890,7 +8172,23 @@
 "Schmied",
 1
 ]
+],
+"links": {
+"grade": "möglich",
+"why": "Basler Kaufmann, verhandelt 1477 über den Diamanten; unsere Nennungen meinen vielleicht zwei Männer",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/I.html#per-6673bd6cb4"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/I.html#per-6f7ea5e7f6"
 ]
+]
+}
 },
 "person-hans-clemen": {
 "kind": "person",
@@ -9964,7 +10262,23 @@
 "dates": "1450–1518",
 "grade": "wahrscheinlich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "1497 Basler Bote",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/K.html#env-968578f7b5"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/K.html#per-e20392d9cf"
 ]
+]
+}
 },
 "person-peter-bischoff": {
 "kind": "person",
@@ -11484,7 +11798,18 @@
 "dates": "1439–1490",
 "grade": "möglich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basler Bote am Beutetag vom April 1476",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/I.html#env-5631b56123"
 ]
+]
+}
 },
 "person-heinrich-klingenberg": {
 "kind": "person",
@@ -11929,7 +12254,23 @@
 "Fuhrmann",
 2
 ]
+],
+"links": {
+"grade": "möglich",
+"why": "ein Basler dieses Namens 1477 und 1479",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/K.html#per-f7230afc10"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/K.html#per-0c88d15072"
 ]
+]
+}
 },
 "person-klaus-meyer": {
 "kind": "person",
@@ -12622,7 +12963,18 @@
 "dates": "1424–1477",
 "grade": "möglich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Hauptmann der Vereinigung 1476",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-5cdf6bcbb6"
 ]
+]
+}
 },
 "person-anton-huttmacher": {
 "kind": "person",
@@ -15166,7 +15518,28 @@
 "Ritter",
 1
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Ritter, 1474–1498 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/E.html#per-436cf31111"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/E.html#per-b1dbaae0c4"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person015624"
 ]
+]
+}
 },
 "person-hermann-sydensticker": {
 "kind": "person",
@@ -15764,6 +16137,73 @@
 "names": [
 "Lienhard Krütlin"
 ]
+},
+"person-markus-zelger": {
+"kind": "person",
+"name": "Markus Zelger",
+"mentions": 4,
+"forms": [
+[
+"Mercklin Zelger",
+1
+],
+[
+"Merckly Zelger von Luzern",
+1
+],
+[
+"Zelger",
+1
+],
+[
+"Merkly Zelger",
+1
+]
+],
+"occ": [
+[
+"g1-5-7_IMG_0253",
+347,
+362
+],
+[
+"g1-5-7_IMG_0255",
+399,
+424
+],
+[
+"g1-5-7_IMG_0255",
+485,
+491
+],
+[
+"g1-5-7_IMG_0376",
+69,
+82
+]
+],
+"roles": [
+[
+"Hauptmann",
+1
+]
+],
+"links": {
+"grade": "möglich",
+"why": "Hauptmann der Luzerner Knechte 1475; in den Abschieden vertritt er Unterwalden, 1484–1501",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-c3ba7d1f71"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person067504"
+]
+]
+}
 },
 "person-martin-sternenberger": {
 "kind": "person",
@@ -16483,7 +16923,23 @@
 "dates": "um 1430–1481/84",
 "grade": "möglich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "kauft hier Silber und ein Halsband aus der Beute; 1478 Basler Bote am Beutetag",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/H.html#env-9918023c1d"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-023e142854"
 ]
+]
+}
 },
 "person-bartholomaus-graf": {
 "kind": "person",
@@ -16714,43 +17170,6 @@
 "names": [
 "Felix Bueler"
 ]
-},
-"person-hans-hiltprand": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 3,
-"forms": [
-[
-"Hanns Hiltprand",
-1
-],
-[
-"Hannß Hiltprand",
-1
-],
-[
-"hannß Hiltprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_105242",
-556,
-571
-],
-[
-"finanz-t1_20230616_105452",
-487,
-502
-],
-[
-"finanz-t1_20230616_105746",
-478,
-493
-]
-],
-"one": true
 },
 "person-scheitlin": {
 "kind": "person",
@@ -20351,7 +20770,18 @@
 "alt Zunftmeister",
 1
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Basler, 1468 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/I.html#per-5099b00137"
 ]
+]
+}
 },
 "person-heinrich-kyrse": {
 "kind": "person",
@@ -24311,6 +24741,39 @@
 ]
 ]
 },
+"person-egon-von-furstenberg": {
+"kind": "person",
+"name": "Egon von Fürstenberg",
+"mentions": 2,
+"forms": [
+[
+"Egen ze Fürstenberg",
+1
+],
+[
+"Egen ze Furstenberg",
+1
+]
+],
+"occ": [
+[
+"g1-5-7_IMG_0372",
+805,
+824
+],
+[
+"g1-5-7_IMG_0374",
+745,
+764
+]
+],
+"roles": [
+[
+"Graf",
+2
+]
+]
+},
 "person-erhard-meng": {
 "kind": "person",
 "name": "Erhard Meng",
@@ -24474,40 +24937,6 @@
 "finanz-t1_20230616_105452",
 528,
 546
-]
-],
-"one": true
-},
-"person-hans-hiltprand-2": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 2,
-"forms": [
-[
-"Hans Hiltprand",
-1
-],
-[
-"Hans Hilbrand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_111120",
-188,
-202
-],
-[
-"finanz-t1_20230616_111120",
-632,
-645
-]
-],
-"roles": [
-[
-"Rat",
-1
 ]
 ],
 "one": true
@@ -39196,33 +39625,6 @@
 "Mathis zum Agstein"
 ]
 },
-"person-merkli-zelger": {
-"kind": "person",
-"name": "Merkli Zelger",
-"mentions": 2,
-"forms": [
-[
-"Merckly Zelger von Luzern",
-1
-],
-[
-"Zelger",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0255",
-399,
-424
-],
-[
-"g1-5-7_IMG_0255",
-485,
-491
-]
-]
-},
 "person-michel-vischer": {
 "kind": "person",
 "name": "Michel Vischer",
@@ -40857,7 +41259,18 @@
 "Graf",
 2
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Graf",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/U.html#per-e5cf1f0284"
 ]
+]
+}
 },
 "person-ulrich-von-utzwiler": {
 "kind": "person",
@@ -43673,30 +44086,6 @@
 ]
 ]
 },
-"person-egen-von-furstenberg": {
-"kind": "person",
-"name": "Egen von Fürstenberg",
-"mentions": 1,
-"forms": [
-[
-"Egen ze Fürstenberg",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0372",
-805,
-824
-]
-],
-"roles": [
-[
-"Graf",
-1
-]
-]
-},
 "person-egidius-wuffly": {
 "kind": "person",
 "name": "Egidius Wüffly",
@@ -43735,30 +44124,6 @@
 "roles": [
 [
 "Söldner",
-1
-]
-]
-},
-"person-egon-von-furstenberg": {
-"kind": "person",
-"name": "Egon von Fürstenberg",
-"mentions": 1,
-"forms": [
-[
-"Egen ze Furstenberg",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0374",
-745,
-764
-]
-],
-"roles": [
-[
-"Graf",
 1
 ]
 ]
@@ -44195,206 +44560,6 @@
 "finanz-t1_20230616_105700",
 176,
 184
-]
-],
-"one": true
-},
-"person-hans-hiltprand-3": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hans Hiltprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_111020",
-23,
-37
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-4": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hannsen Hilt prand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_110020",
-51,
-69
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-5": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hansen Hilprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_110123",
-50,
-65
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-6": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hanns Hiltprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_110542",
-2442,
-2457
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-7": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hansen Hilprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_110853",
-50,
-65
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-8": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hans Hilprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_110921",
-41,
-54
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-9": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hanns Hilprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_110947",
-54,
-68
-]
-],
-"roles": [
-[
-"Ratsherr",
-1
-]
-],
-"one": true
-},
-"person-hans-hiltprand-10": {
-"kind": "person",
-"name": "Hans Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Hanns Hiltprand",
-1
-]
-],
-"occ": [
-[
-"finanz-t1_20230616_111032",
-31,
-46
-]
-],
-"roles": [
-[
-"Rat",
-1
 ]
 ],
 "one": true
@@ -53539,25 +53704,6 @@
 "g1-5-7_IMG_0393",
 305,
 318
-]
-],
-"one": true
-},
-"person-caspar-hiltprand": {
-"kind": "person",
-"name": "Caspar Hiltprand",
-"mentions": 1,
-"forms": [
-[
-"Caspar Hiltprant",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0390",
-219,
-235
 ]
 ],
 "one": true
@@ -65246,7 +65392,18 @@
 2567,
 2594
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "von Luzern, 1477 Luzerner Bote",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/G.html#env-c5442fa405"
 ]
+]
+}
 },
 "person-hartmann-mettenwiler": {
 "kind": "person",
@@ -70272,6 +70429,24 @@
 ]
 ]
 },
+"person-caspar-hiltprand": {
+"kind": "person",
+"name": "Caspar Hiltprand",
+"mentions": 1,
+"forms": [
+[
+"Caspar Hiltprant",
+1
+]
+],
+"occ": [
+[
+"g1-5-7_IMG_0390",
+219,
+235
+]
+]
+},
 "person-caspar-hoffmann": {
 "kind": "person",
 "name": "Caspar Hoffmann",
@@ -70692,7 +70867,38 @@
 "dates": "um 1419–1489",
 "grade": "möglich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Ritter, Schultheiss von Bern",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/S.html#env-47968262b2"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/S.html#per-9651c0a8f2"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person081719"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person043622"
+],
+[
+"KF",
+"Register",
+"https://koenigsfelden.sources-online.org/detail.html?ref=per000894"
 ]
+]
+}
 },
 "person-klaus-von-strassburg": {
 "kind": "person",
@@ -74416,30 +74622,6 @@
 ]
 ]
 },
-"person-markus-zelger": {
-"kind": "person",
-"name": "Markus Zelger",
-"mentions": 1,
-"forms": [
-[
-"Merkly Zelger",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0376",
-69,
-82
-]
-],
-"roles": [
-[
-"Hauptmann",
-1
-]
-]
-},
 "person-martin-virabent": {
 "kind": "person",
 "name": "Martin Virabent",
@@ -75006,24 +75188,6 @@
 ]
 ]
 },
-"person-merklin-zelger": {
-"kind": "person",
-"name": "Merklin Zelger",
-"mentions": 1,
-"forms": [
-[
-"Mercklin Zelger",
-1
-]
-],
-"occ": [
-[
-"g1-5-7_IMG_0253",
-347,
-362
-]
-]
-},
 "person-michel-floter": {
 "kind": "person",
 "name": "Michel Floter",
@@ -75546,7 +75710,28 @@
 "dates": "um 1435–1488",
 "grade": "wahrscheinlich"
 }
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Graf, 1465–1489 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/T.html#per-cc2eb74b16"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/T.html#per-89d406a687"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person059683"
 ]
+]
+}
 },
 "person-oswald-dyl": {
 "kind": "person",
@@ -76090,7 +76275,18 @@
 "Herr",
 1
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "im Thurgau gesessen, 1475/76 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-0905793772"
 ]
+]
+}
 },
 "person-peter-von-eich": {
 "kind": "person",
@@ -76654,7 +76850,23 @@
 "dates": "1458–1514",
 "grade": "möglich"
 }
+],
+"links": {
+"grade": "möglich",
+"why": "später Bürgermeister, Basler Bote 1501–1508",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/O.html#per-1bb44823f1"
+],
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/O.html#env-3852b24c9e"
 ]
+]
+}
 },
 "person-peter-oppeltzhofer": {
 "kind": "person",
@@ -77470,7 +77682,18 @@
 "Graf",
 1
 ]
+],
+"links": {
+"grade": "wahrscheinlich",
+"why": "Graf, 1467–1477 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/S.html#per-9ee2c30f4b"
 ]
+]
+}
 },
 "person-rudolf-fry": {
 "kind": "person",
@@ -80667,6 +80890,17 @@
 914
 ]
 ],
+"links": {
+"grade": "möglich",
+"why": "Basler Venner Walther Harnischer, Bote 1503–1519",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/H.html#env-6093eaf08a"
+]
+]
+},
 "hgb": {
 "key": "walther|harniskh",
 "grade": "wahrscheinlich"

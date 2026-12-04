@@ -9,14 +9,15 @@ Persons  one entry per name: forename and surname folded (Hanns/Johannes/Hans, M
          registers/person_names.json (by hand) joins spellings the folding cannot, and holds the links to the HLS.
 Orgs     one entry per name after registers/org_names.json.
 Nothing is checked beyond these three files.
-The links to the land register of Basel come from registers/hgb.json (scripts/land_register.py).
+The links to the land register of Basel come from registers/hgb.json (scripts/land_register.py), those to the registers of EA, SSRQ,
+QW and KF from registers/links.json (scripts/crossrefs.py).
 """
 import collections, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "scripts")); RD = "claude-opus-5-5"
 load = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8")) if (ROOT / p).exists() else {}
 D = load("data/documents.json")["documents"]; WHERE = {k: (d["id"], i + 1) for d in D for i, k in enumerate(d["pages"])}
-PL, PE, OR = load("registers/place_names.json"), load("registers/person_names.json"), load("registers/org_names.json"); HGB = load("registers/hgb.json").get("persons", {})
+PL, PE, OR = load("registers/place_names.json"), load("registers/person_names.json"), load("registers/org_names.json"); HGB = load("registers/hgb.json").get("persons", {}); LINKS = load("registers/links.json") or {"person": {}, "place": {}}
 from register_keys import FORE, TITLE, fold, person_key, strip  # noqa: E402
 
 
@@ -71,10 +72,14 @@ for kind, fn in (("place", "places"), ("person", "persons"), ("org", "orgs")):
             e["geo"] = [byname[name]["lat"], byname[name]["lon"]]
             if byname[name].get("wd"):
                 e["wikidata"] = byname[name]["wd"]
+        if kind == "place" and name in LINKS["place"]:
+            e["links"] = LINKS["place"][name]
         if kind == "person" and not g["one"]:
             for h in PE.get("hls", []):
                 if person_key(h["name"]) == key:
                     e.setdefault("candidates", []).append({k: h[k] for k in ("hls", "label", "dates", "grade", "note") if h.get(k)})
+            if key in LINKS["person"]:
+                e["links"] = {k: LINKS["person"][key][k] for k in ("grade", "why", "links")}
             if key in HGB:
                 e["hgb"] = {"key": key, "grade": HGB[key]["grade"]}
         out[f"{kind}-{s}" + (f"-{ids[s]}" if ids[s] > 1 else "")] = e

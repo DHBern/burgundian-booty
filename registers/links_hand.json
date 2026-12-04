@@ -1,0 +1,306 @@
+{
+ "persons": [
+  {
+   "name": "Peter Rot",
+   "grade": "wahrscheinlich",
+   "why": "Basler Bürgermeister, 1476 Bote der Stadt",
+   "ea": [
+    "r/persons/R.html#per-5115513bb3"
+   ]
+  },
+  {
+   "name": "Heinrich Zeigler",
+   "grade": "wahrscheinlich",
+   "why": "Basler Bote 1474–1482, auch am Beutetag vom April 1476",
+   "ea": [
+    "r/gesandte/Z.html#env-c1fe1cea25",
+    "r/persons/Z.html#per-6f529feadb",
+    "r/persons/Z.html#per-1e00bd12df"
+   ]
+  },
+  {
+   "name": "Heinrich Iselin",
+   "grade": "wahrscheinlich",
+   "why": "Basler Bote am Beutetag vom April 1476",
+   "ea": [
+    "r/gesandte/I.html#env-5631b56123"
+   ]
+  },
+  {
+   "name": "Heinrich Isenlin",
+   "grade": "wahrscheinlich",
+   "why": "Basler, 1468 in den Abschieden",
+   "ea": [
+    "r/persons/I.html#per-5099b00137"
+   ]
+  },
+  {
+   "name": "Lienhard Grieb",
+   "grade": "wahrscheinlich",
+   "why": "Basler Bote am Beutetag vom Mai 1478",
+   "ea": [
+    "r/gesandte/G.html#env-800051a50f",
+    "r/persons/G.html#per-e74fa914c5"
+   ]
+  },
+  {
+   "name": "Balthasar Hutschi",
+   "grade": "wahrscheinlich",
+   "why": "kauft hier Silber und ein Halsband aus der Beute; 1478 Basler Bote am Beutetag",
+   "ea": [
+    "r/gesandte/H.html#env-9918023c1d",
+    "r/persons/H.html#per-023e142854"
+   ]
+  },
+  {
+   "name": "Hans von Bärenfels",
+   "grade": "wahrscheinlich",
+   "why": "Ritter, 1475 Basler Bote",
+   "ea": [
+    "r/persons/B.html#per-6ca86652a4"
+   ],
+   "ssrq": [
+    "person065595|von Bärenfels Hans"
+   ]
+  },
+  {
+   "name": "Thomas Sürlin",
+   "grade": "wahrscheinlich",
+   "why": "1487 Basler Bote",
+   "ea": [
+    "r/persons/S.html#per-a1f7316876"
+   ]
+  },
+  {
+   "name": "Bernhard Sürlin",
+   "grade": "wahrscheinlich",
+   "why": "Basel setzt sich 1476 für sein Gut in Hitzkirch ein",
+   "ea": [
+    "v/EA_2/d/0860.html"
+   ]
+  },
+  {
+   "name": "Hans zum Gold",
+   "grade": "wahrscheinlich",
+   "why": "Basler, 1478 in den Abschieden",
+   "ea": [
+    "r/persons/Z.html#per-3a376a8011"
+   ]
+  },
+  {
+   "name": "Hans Irmi",
+   "grade": "möglich",
+   "why": "Basler Kaufmann, verhandelt 1477 über den Diamanten; unsere Nennungen meinen vielleicht zwei Männer",
+   "ea": [
+    "r/persons/I.html#per-6673bd6cb4",
+    "r/persons/I.html#per-6f7ea5e7f6"
+   ]
+  },
+  {
+   "name": "Klaus Kluffel",
+   "grade": "möglich",
+   "why": "ein Basler dieses Namens 1477 und 1479",
+   "ea": [
+    "r/persons/K.html#per-f7230afc10",
+    "r/persons/K.html#per-0c88d15072"
+   ]
+  },
+  {
+   "name": "Arnold von Rotberg",
+   "grade": "möglich",
+   "why": "Ritter, 1479 und 1501 in den Abschieden",
+   "ea": [
+    "r/persons/R.html#per-3339fa477a",
+    "r/persons/R.html#per-344ef5b7de"
+   ]
+  },
+  {
+   "name": "Ludwig Kilchman",
+   "grade": "wahrscheinlich",
+   "why": "1497 Basler Bote",
+   "ea": [
+    "r/gesandte/K.html#env-968578f7b5",
+    "r/persons/K.html#per-e20392d9cf"
+   ]
+  },
+  {
+   "name": "Hans Hiltprand",
+   "grade": "wahrscheinlich",
+   "why": "Ratsherr und Zunftmeister, Basler Bote 1501–1505",
+   "ea": [
+    "r/gesandte/H.html#env-bb8b76359b",
+    "r/persons/H.html#per-44914174b9"
+   ]
+  },
+  {
+   "name": "Hans Gerster",
+   "grade": "wahrscheinlich",
+   "why": "Stadtschreiber von Basel",
+   "ea": [
+    "r/gesandte/G.html#env-253637d2dd"
+   ]
+  },
+  {
+   "name": "Peter Offenburg",
+   "grade": "möglich",
+   "why": "später Bürgermeister, Basler Bote 1501–1508",
+   "ea": [
+    "r/persons/O.html#per-1bb44823f1",
+    "r/gesandte/O.html#env-3852b24c9e"
+   ]
+  },
+  {
+   "name": "Walther Harnisch",
+   "grade": "möglich",
+   "why": "Basler Venner Walther Harnischer, Bote 1503–1519",
+   "ea": [
+    "r/gesandte/H.html#env-6093eaf08a"
+   ]
+  },
+  {
+   "name": "Hans von Kilchen",
+   "grade": "möglich",
+   "why": "ein Basler Bote dieses Namens 1503",
+   "ea": [
+    "r/gesandte/K.html#env-2a93d246b3"
+   ]
+  },
+  {
+   "name": "Wilhelm Herter",
+   "grade": "wahrscheinlich",
+   "why": "Hauptmann der Vereinigung 1476",
+   "ea": [
+    "r/persons/H.html#per-5cdf6bcbb6"
+   ]
+  },
+  {
+   "name": "Hermann von Eptingen",
+   "grade": "wahrscheinlich",
+   "why": "Ritter, 1474–1498 in den Abschieden",
+   "ea": [
+    "r/persons/E.html#per-436cf31111",
+    "r/persons/E.html#per-b1dbaae0c4"
+   ],
+   "ssrq": [
+    "person015624|Eptingen von, Hermann"
+   ]
+  },
+  {
+   "name": "Oswald von Thierstein",
+   "grade": "wahrscheinlich",
+   "why": "Graf, 1465–1489 in den Abschieden",
+   "ea": [
+    "r/persons/T.html#per-cc2eb74b16",
+    "r/persons/T.html#per-89d406a687"
+   ],
+   "ssrq": [
+    "person059683|Tierstein, Graf Oswald von"
+   ]
+  },
+  {
+   "name": "Rudolf von Sulz",
+   "grade": "wahrscheinlich",
+   "why": "Graf, 1467–1477 in den Abschieden",
+   "ea": [
+    "r/persons/S.html#per-9ee2c30f4b"
+   ]
+  },
+  {
+   "name": "Peter von Hewen",
+   "grade": "wahrscheinlich",
+   "why": "im Thurgau gesessen, 1475/76 in den Abschieden",
+   "ea": [
+    "r/persons/H.html#per-0905793772"
+   ]
+  },
+  {
+   "name": "Niklaus von Scharnachtal",
+   "grade": "wahrscheinlich",
+   "why": "Ritter, Schultheiss von Bern",
+   "ea": [
+    "r/gesandte/S.html#env-47968262b2",
+    "r/persons/S.html#per-9651c0a8f2"
+   ],
+   "kf": [
+    "per000894"
+   ],
+   "ssrq": [
+    "person081719|Scharnachtal, Niklaus",
+    "person043622|Niklaus von Scharnachtal"
+   ]
+  },
+  {
+   "name": "Ulrich von Württemberg",
+   "grade": "wahrscheinlich",
+   "why": "Graf",
+   "ea": [
+    "r/persons/U.html#per-e5cf1f0284"
+   ]
+  },
+  {
+   "name": "Markus Zelger",
+   "grade": "möglich",
+   "why": "Hauptmann der Luzerner Knechte 1475; in den Abschieden vertritt er Unterwalden, 1484–1501",
+   "ea": [
+    "r/persons/Z.html#per-c3ba7d1f71"
+   ],
+   "ssrq": [
+    "person067504|Zelger Hans [verschrieben für „Hart- mann“?], Marquart"
+   ]
+  },
+  {
+   "name": "Hans zur Gilgen",
+   "grade": "wahrscheinlich",
+   "why": "von Luzern, 1477 Luzerner Bote",
+   "ea": [
+    "r/gesandte/G.html#env-c5442fa405"
+   ]
+  },
+  {
+   "name": "Thüring Rich",
+   "grade": "möglich",
+   "why": "Thüring Reich von Reichenstein, 1501 in den Abschieden",
+   "ea": [
+    "r/persons/R.html#per-cfde811720"
+   ]
+  }
+ ],
+ "places_not": [
+  [
+   "Aarburg",
+   "SSRQ"
+  ],
+  [
+   "Buckten",
+   "SSRQ"
+  ],
+  [
+   "Hüningen",
+   "SSRQ"
+  ],
+  [
+   "Landshut",
+   "EA"
+  ],
+  [
+   "Genf",
+   "SSRQ"
+  ],
+  [
+   "Klus (Balsthal)",
+   "*"
+  ],
+  [
+   "Falkenstein (Balsthal)",
+   "*"
+  ],
+  [
+   "Fricktal",
+   "*"
+  ],
+  [
+   "Untersee",
+   "QW"
+  ]
+ ]
+}

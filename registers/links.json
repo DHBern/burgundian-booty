@@ -1,0 +1,3590 @@
+{
+"person": {
+"peter|rot": {
+"name": "Peter Rot",
+"grade": "wahrscheinlich",
+"why": "Basler Bürgermeister, 1476 Bote der Stadt",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-5115513bb3"
+]
+]
+},
+"heinrich|zikler": {
+"name": "Heinrich Zeigler",
+"grade": "wahrscheinlich",
+"why": "Basler Bote 1474–1482, auch am Beutetag vom April 1476",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/Z.html#env-c1fe1cea25"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-6f529feadb"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-1e00bd12df"
+]
+]
+},
+"heinrich|iselin": {
+"name": "Heinrich Iselin",
+"grade": "wahrscheinlich",
+"why": "Basler Bote am Beutetag vom April 1476",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/I.html#env-5631b56123"
+]
+]
+},
+"heinrich|isenlin": {
+"name": "Heinrich Isenlin",
+"grade": "wahrscheinlich",
+"why": "Basler, 1468 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/I.html#per-5099b00137"
+]
+]
+},
+"lienhard|krip": {
+"name": "Lienhard Grieb",
+"grade": "wahrscheinlich",
+"why": "Basler Bote am Beutetag vom Mai 1478",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/G.html#env-800051a50f"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/G.html#per-e74fa914c5"
+]
+]
+},
+"balthasar|hutskhi": {
+"name": "Balthasar Hutschi",
+"grade": "wahrscheinlich",
+"why": "kauft hier Silber und ein Halsband aus der Beute; 1478 Basler Bote am Beutetag",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/H.html#env-9918023c1d"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-023e142854"
+]
+]
+},
+"hans|fon parenfels": {
+"name": "Hans von Bärenfels",
+"grade": "wahrscheinlich",
+"why": "Ritter, 1475 Basler Bote",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/B.html#per-6ca86652a4"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person065595"
+]
+]
+},
+"thomas|surlin": {
+"name": "Thomas Sürlin",
+"grade": "wahrscheinlich",
+"why": "1487 Basler Bote",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/S.html#per-a1f7316876"
+]
+]
+},
+"bernhard|surlin": {
+"name": "Bernhard Sürlin",
+"grade": "wahrscheinlich",
+"why": "Basel setzt sich 1476 für sein Gut in Hitzkirch ein",
+"links": [
+[
+"EA",
+"Abschied",
+"https://thodel.github.io/ea_print_pages/v/EA_2/d/0860.html"
+]
+]
+},
+"hans|zum kolt": {
+"name": "Hans zum Gold",
+"grade": "wahrscheinlich",
+"why": "Basler, 1478 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-3a376a8011"
+]
+]
+},
+"hans|irmi": {
+"name": "Hans Irmi",
+"grade": "möglich",
+"why": "Basler Kaufmann, verhandelt 1477 über den Diamanten; unsere Nennungen meinen vielleicht zwei Männer",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/I.html#per-6673bd6cb4"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/I.html#per-6f7ea5e7f6"
+]
+]
+},
+"klaus|klufel": {
+"name": "Klaus Kluffel",
+"grade": "möglich",
+"why": "ein Basler dieses Namens 1477 und 1479",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/K.html#per-f7230afc10"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/K.html#per-0c88d15072"
+]
+]
+},
+"arnold|fon rotperk": {
+"name": "Arnold von Rotberg",
+"grade": "möglich",
+"why": "Ritter, 1479 und 1501 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-3339fa477a"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-344ef5b7de"
+]
+]
+},
+"ludwig|kilkhman": {
+"name": "Ludwig Kilchman",
+"grade": "wahrscheinlich",
+"why": "1497 Basler Bote",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/K.html#env-968578f7b5"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/K.html#per-e20392d9cf"
+]
+]
+},
+"hans|hiltprant": {
+"name": "Hans Hiltprand",
+"grade": "wahrscheinlich",
+"why": "Ratsherr und Zunftmeister, Basler Bote 1501–1505",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/H.html#env-bb8b76359b"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-44914174b9"
+]
+]
+},
+"hans|kerster": {
+"name": "Hans Gerster",
+"grade": "wahrscheinlich",
+"why": "Stadtschreiber von Basel",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/G.html#env-253637d2dd"
+]
+]
+},
+"peter|ofenpurk": {
+"name": "Peter Offenburg",
+"grade": "möglich",
+"why": "später Bürgermeister, Basler Bote 1501–1508",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/O.html#per-1bb44823f1"
+],
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/O.html#env-3852b24c9e"
+]
+]
+},
+"walther|harniskh": {
+"name": "Walther Harnisch",
+"grade": "möglich",
+"why": "Basler Venner Walther Harnischer, Bote 1503–1519",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/H.html#env-6093eaf08a"
+]
+]
+},
+"hans|fon kilkhen": {
+"name": "Hans von Kilchen",
+"grade": "möglich",
+"why": "ein Basler Bote dieses Namens 1503",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/K.html#env-2a93d246b3"
+]
+]
+},
+"wilhelm|herter": {
+"name": "Wilhelm Herter",
+"grade": "wahrscheinlich",
+"why": "Hauptmann der Vereinigung 1476",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-5cdf6bcbb6"
+]
+]
+},
+"hermann|fon eptinken": {
+"name": "Hermann von Eptingen",
+"grade": "wahrscheinlich",
+"why": "Ritter, 1474–1498 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/E.html#per-436cf31111"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/E.html#per-b1dbaae0c4"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person015624"
+]
+]
+},
+"oswald|fon tirstin": {
+"name": "Oswald von Thierstein",
+"grade": "wahrscheinlich",
+"why": "Graf, 1465–1489 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/T.html#per-cc2eb74b16"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/T.html#per-89d406a687"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person059683"
+]
+]
+},
+"rudolf|fon sulz": {
+"name": "Rudolf von Sulz",
+"grade": "wahrscheinlich",
+"why": "Graf, 1467–1477 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/S.html#per-9ee2c30f4b"
+]
+]
+},
+"peter|fon heuen": {
+"name": "Peter von Hewen",
+"grade": "wahrscheinlich",
+"why": "im Thurgau gesessen, 1475/76 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/H.html#per-0905793772"
+]
+]
+},
+"klaus|fon skharnakhtal": {
+"name": "Niklaus von Scharnachtal",
+"grade": "wahrscheinlich",
+"why": "Ritter, Schultheiss von Bern",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/S.html#env-47968262b2"
+],
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/S.html#per-9651c0a8f2"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person081719"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person043622"
+],
+[
+"KF",
+"Register",
+"https://koenigsfelden.sources-online.org/detail.html?ref=per000894"
+]
+]
+},
+"ulrich|fon urtemperk": {
+"name": "Ulrich von Württemberg",
+"grade": "wahrscheinlich",
+"why": "Graf",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/U.html#per-e5cf1f0284"
+]
+]
+},
+"markus|zelker": {
+"name": "Markus Zelger",
+"grade": "möglich",
+"why": "Hauptmann der Luzerner Knechte 1475; in den Abschieden vertritt er Unterwalden, 1484–1501",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/Z.html#per-c3ba7d1f71"
+],
+[
+"SSRQ",
+"Register",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#person067504"
+]
+]
+},
+"hans|zur kilken": {
+"name": "Hans zur Gilgen",
+"grade": "wahrscheinlich",
+"why": "von Luzern, 1477 Luzerner Bote",
+"links": [
+[
+"EA",
+"Gesandte",
+"https://thodel.github.io/ea_print_pages/r/gesandte/G.html#env-c5442fa405"
+]
+]
+},
+"thuring|rikh": {
+"name": "Thüring Rich",
+"grade": "möglich",
+"why": "Thüring Reich von Reichenstein, 1501 in den Abschieden",
+"links": [
+[
+"EA",
+"Register",
+"https://thodel.github.io/ea_print_pages/r/persons/R.html#per-cfde811720"
+]
+]
+}
+},
+"place": {
+"Solothurn": {
+"links": [
+[
+"EA",
+"Solothurn",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-0875283bec"
+],
+[
+"SSRQ",
+"Solothurn",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place026274"
+],
+[
+"KF",
+"Solothurn",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000738"
+],
+[
+"QW",
+"Solothurn",
+"https://thodel.github.io/qw_print_pages/g/index.html#n96cb972a"
+]
+]
+},
+"Biel": {
+"links": [
+[
+"EA",
+"Biel",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-9d4e3a6f94"
+],
+[
+"KF",
+"Biel/Bienne",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000740"
+]
+]
+},
+"Grandson": {
+"links": [
+[
+"EA",
+"Grandson",
+"https://thodel.github.io/ea_print_pages/r/places/G.html#pla-1132376b54"
+],
+[
+"SSRQ",
+"Grandson",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place010435"
+],
+[
+"QW",
+"Grandson",
+"https://thodel.github.io/qw_print_pages/g/index.html#na7c37570"
+]
+]
+},
+"Liestal": {
+"links": [
+[
+"EA",
+"Liestal",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-ad39aaddfc"
+],
+[
+"SSRQ",
+"Liestal",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place016187"
+],
+[
+"QW",
+"Liestal",
+"https://thodel.github.io/qw_print_pages/g/index.html#ncff532a4"
+]
+]
+},
+"Basel": {
+"links": [
+[
+"EA",
+"Basel, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-0e58940207"
+],
+[
+"SSRQ",
+"Basel",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place002109"
+],
+[
+"KF",
+"Basel",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000161"
+],
+[
+"QW",
+"Basel",
+"https://thodel.github.io/qw_print_pages/g/index.html#nc96070e1"
+]
+]
+},
+"Nidau": {
+"links": [
+[
+"EA",
+"Nidau",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-1f66ef0813"
+],
+[
+"SSRQ",
+"Nidau",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place019231"
+],
+[
+"KF",
+"Nidau",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc001312"
+],
+[
+"QW",
+"Nidau",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2a8a9487"
+]
+]
+},
+"Neuchâtel": {
+"links": [
+[
+"EA",
+"Neuenburg",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-42bb44ff8e"
+],
+[
+"SSRQ",
+"Neuchâtel",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5007786"
+]
+]
+},
+"Colmar": {
+"links": [
+[
+"EA",
+"Colmar",
+"https://thodel.github.io/ea_print_pages/r/places/C.html#pla-bc6f95d557"
+],
+[
+"SSRQ",
+"Colmar",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014772"
+],
+[
+"KF",
+"Colmar",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc010685"
+],
+[
+"QW",
+"Colmar",
+"https://thodel.github.io/qw_print_pages/g/index.html#n15d77a9d"
+]
+]
+},
+"Bern": {
+"links": [
+[
+"EA",
+"Bern",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-451bb6c51c"
+],
+[
+"SSRQ",
+"Bern",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place002504"
+],
+[
+"KF",
+"Bern",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000157"
+],
+[
+"QW",
+"Bern",
+"https://thodel.github.io/qw_print_pages/g/index.html#ndb7e3361"
+]
+]
+},
+"Waldenburg": {
+"links": [
+[
+"EA",
+"Waldenburg",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-4fe65a5a7f"
+],
+[
+"SSRQ",
+"Waldenburg (Kt. Basel-Land)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place029615"
+],
+[
+"QW",
+"Waldenburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n88683904"
+]
+]
+},
+"Erlach": {
+"links": [
+[
+"EA",
+"Erlach",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-eea62d1216"
+],
+[
+"SSRQ",
+"Erlach",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place007779"
+],
+[
+"KF",
+"Erlach",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc001172"
+],
+[
+"QW",
+"Erlach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n48f61e2e"
+]
+]
+},
+"Balsthal": {
+"links": [
+[
+"EA",
+"Balsthal",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-dfe2638e31"
+],
+[
+"SSRQ",
+"Balstal (Kt. Solothurn)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place001920"
+],
+[
+"QW",
+"Balsthal",
+"https://thodel.github.io/qw_print_pages/g/index.html#nbf0154a7"
+]
+]
+},
+"Strassburg": {
+"links": [
+[
+"EA",
+"Straßburg",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-ab546c5b43"
+],
+[
+"SSRQ",
+"Strassburg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place027440"
+],
+[
+"KF",
+"Strassburg",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000022"
+],
+[
+"QW",
+"Straßburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n25b5bcce"
+]
+]
+},
+"Murten": {
+"links": [
+[
+"EA",
+"Murten",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-3dff43b7d1"
+],
+[
+"SSRQ",
+"Murten",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018801"
+],
+[
+"QW",
+"Murten",
+"https://thodel.github.io/qw_print_pages/g/index.html#n23645c83"
+]
+]
+},
+"Zürich": {
+"links": [
+[
+"EA",
+"Zürich",
+"https://thodel.github.io/ea_print_pages/r/places/Z.html#pla-1041e55061"
+],
+[
+"SSRQ",
+"Zürich",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5000065"
+],
+[
+"KF",
+"Zürich",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000065"
+],
+[
+"QW",
+"Zürich",
+"https://thodel.github.io/qw_print_pages/g/index.html#n3864c5fa"
+]
+]
+},
+"Kerzers": {
+"links": [
+[
+"EA",
+"Kerzers",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-df05b25033"
+]
+]
+},
+"Blamont": {
+"links": [
+[
+"SSRQ",
+"Blâmont",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place002992"
+]
+]
+},
+"Montbéliard": {
+"links": [
+[
+"SSRQ",
+"Montbeliard",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018032"
+]
+]
+},
+"Rheinfelden": {
+"links": [
+[
+"EA",
+"Rheinfelden",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-bc1ef0ebae"
+],
+[
+"SSRQ",
+"Rheinfelden",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place022604"
+],
+[
+"KF",
+"Rheinfelden",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000649"
+],
+[
+"QW",
+"Rheinfelden",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2af51d8e"
+]
+]
+},
+"Farnsburg": {
+"links": [
+[
+"SSRQ",
+"Farnsburg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place008171"
+],
+[
+"QW",
+"Farnsburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#nbc22ceb5"
+]
+]
+},
+"Frankfurt am Main": {
+"links": [
+[
+"EA",
+"Frankfurt",
+"https://thodel.github.io/ea_print_pages/r/places/F.html#pla-afc692ae97"
+],
+[
+"SSRQ",
+"Frankfurt",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place008712"
+]
+]
+},
+"Sursee": {
+"links": [
+[
+"EA",
+"Sursee",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-7800719a6b"
+],
+[
+"SSRQ",
+"Sursee, Surse",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place027830"
+],
+[
+"KF",
+"Sursee",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc001063"
+],
+[
+"QW",
+"Sursee",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2d9b655c"
+]
+]
+},
+"Wiedlisbach": {
+"links": [
+[
+"EA",
+"Wietlisbach",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-32a0998463"
+],
+[
+"SSRQ",
+"Wiedlisbach",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place030552"
+],
+[
+"QW",
+"Wiedlisbach",
+"https://thodel.github.io/qw_print_pages/g/index.html#nc19d6c2f"
+]
+]
+},
+"Muttenz": {
+"links": [
+[
+"EA",
+"Muttenz",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-7a68db449d"
+],
+[
+"QW",
+"Muttenz",
+"https://thodel.github.io/qw_print_pages/g/index.html#n0963233e"
+]
+]
+},
+"Orbe": {
+"links": [
+[
+"EA",
+"Orbe",
+"https://thodel.github.io/ea_print_pages/r/places/O.html#pla-a6819fa2d6"
+],
+[
+"SSRQ",
+"Orbe",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place020305"
+],
+[
+"QW",
+"Orbe",
+"https://thodel.github.io/qw_print_pages/g/index.html#nb91d7fe6"
+]
+]
+},
+"Augsburg": {
+"links": [
+[
+"EA",
+"Augsburg",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-fe542b064d"
+],
+[
+"SSRQ",
+"Augsburg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place001483"
+],
+[
+"QW",
+"Augsburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n1339b7d7"
+]
+]
+},
+"Luzern": {
+"links": [
+[
+"EA",
+"Luzern",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-f0bff0ec59"
+],
+[
+"SSRQ",
+"Luzern",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place016907"
+],
+[
+"KF",
+"Luzern",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000088"
+],
+[
+"QW",
+"Luzern",
+"https://thodel.github.io/qw_print_pages/g/index.html#n7eb53a93"
+]
+]
+},
+"Münchenstein": {
+"links": [
+[
+"EA",
+"Münchenstein",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-716594cddb"
+]
+]
+},
+"Gelterkinden": {
+"links": [
+[
+"EA",
+"Gelterkinden",
+"https://thodel.github.io/ea_print_pages/r/places/G.html#pla-096dbef6e4"
+]
+]
+},
+"Sissach": {
+"links": [
+[
+"EA",
+"Sissach",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-0999dab5d8"
+],
+[
+"SSRQ",
+"Sissach, Kt. Basel-Land",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place026173"
+],
+[
+"QW",
+"Sissach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n8757a799"
+]
+]
+},
+"Wittnau": {
+"links": [
+[
+"EA",
+"Wittnau (Weitnau)",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-3da6171006"
+]
+]
+},
+"Nancy": {
+"links": [
+[
+"EA",
+"Nancy",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-aaea1c25bf"
+],
+[
+"SSRQ",
+"Nancy",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018913"
+]
+]
+},
+"Ulm": {
+"links": [
+[
+"EA",
+"Ulm",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-6d52ed3ffb"
+],
+[
+"SSRQ",
+"Ulm",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place031442"
+],
+[
+"KF",
+"Ulm",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc007417"
+],
+[
+"QW",
+"Ulm",
+"https://thodel.github.io/qw_print_pages/g/index.html#n9a71d6bc"
+]
+]
+},
+"Boudry": {
+"links": [
+[
+"EA",
+"Boudry",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-5cd7c18c39"
+],
+[
+"SSRQ",
+"Boudry",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5007904"
+]
+]
+},
+"Kembs": {
+"links": [
+[
+"SSRQ",
+"Kembs",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014272"
+]
+]
+},
+"Porrentruy": {
+"links": [
+[
+"SSRQ",
+"Porrentruy",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place021487"
+]
+]
+},
+"Maisprach": {
+"links": [
+[
+"QW",
+"Maisprach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n3baa6959"
+]
+]
+},
+"Metz": {
+"links": [
+[
+"EA",
+"Metz",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-342016c0d4"
+]
+]
+},
+"Schaffhausen": {
+"links": [
+[
+"EA",
+"Schaffhausen, Stand und Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-9c8b46d775"
+],
+[
+"SSRQ",
+"Schaffhausen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place024667"
+],
+[
+"KF",
+"Schaffhausen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000701"
+],
+[
+"QW",
+"Schaffhausen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n17092426"
+]
+]
+},
+"Baden": {
+"links": [
+[
+"EA",
+"Baden, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-4a742df0a1"
+],
+[
+"SSRQ",
+"Baden",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place001751"
+],
+[
+"KF",
+"Baden",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000020"
+],
+[
+"QW",
+"Baden",
+"https://thodel.github.io/qw_print_pages/g/index.html#nd27ea812"
+]
+]
+},
+"Frick": {
+"links": [
+[
+"EA",
+"Frick",
+"https://thodel.github.io/ea_print_pages/r/places/F.html#pla-f999a98aaa"
+],
+[
+"SSRQ",
+"Frick",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place008896"
+],
+[
+"QW",
+"Frick",
+"https://thodel.github.io/qw_print_pages/g/index.html#nd178804b"
+]
+]
+},
+"Konstanz": {
+"links": [
+[
+"EA",
+"Constanz, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/C.html#pla-de780cab86"
+],
+[
+"SSRQ",
+"Konstanz",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014814"
+],
+[
+"KF",
+"Konstanz",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000008"
+],
+[
+"QW",
+"Konstanz",
+"https://thodel.github.io/qw_print_pages/g/index.html#na7e4a23f"
+]
+]
+},
+"Laufen": {
+"links": [
+[
+"EA",
+"Laufen",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-923755d449"
+],
+[
+"SSRQ",
+"Lauffen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place015711"
+]
+]
+},
+"Zug": {
+"links": [
+[
+"EA",
+"Zug",
+"https://thodel.github.io/ea_print_pages/r/places/Z.html#pla-9410033912"
+],
+[
+"SSRQ",
+"Zug",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place032917"
+],
+[
+"KF",
+"Zug",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000215"
+]
+]
+},
+"Cernay (Sennheim)": {
+"links": [
+[
+"EA",
+"Sennheim",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-4f50d93e58"
+],
+[
+"SSRQ",
+"Sennheim",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place025847"
+]
+]
+},
+"Hitzkirch": {
+"links": [
+[
+"EA",
+"Hitzkirch, Deutsch-Ordens-Comthurci",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-a10c627e1b"
+],
+[
+"SSRQ",
+"Hitzkirch(-Richensee) LU",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place012165"
+],
+[
+"QW",
+"Hitzkirch",
+"https://thodel.github.io/qw_print_pages/g/index.html#nfaee607b"
+]
+]
+},
+"Ins": {
+"links": [
+[
+"EA",
+"Ins",
+"https://thodel.github.io/ea_print_pages/r/places/I.html#pla-cc1c230760"
+],
+[
+"SSRQ",
+"Ins",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place013563"
+],
+[
+"QW",
+"Ins",
+"https://thodel.github.io/qw_print_pages/g/index.html#n6d246294"
+]
+]
+},
+"Nürnberg": {
+"links": [
+[
+"EA",
+"Nürnberg",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-7fd0ef619c"
+],
+[
+"SSRQ",
+"Nürnberg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place019658"
+]
+]
+},
+"Ottmarsheim": {
+"links": [
+[
+"QW",
+"Ottmarsheim",
+"https://thodel.github.io/qw_print_pages/g/index.html#n543f0571"
+]
+]
+},
+"Winterthur": {
+"links": [
+[
+"EA",
+"Winterthur",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-5b6aa75443"
+],
+[
+"SSRQ",
+"Winterthur",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5000849"
+],
+[
+"KF",
+"Winterthur",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000849"
+],
+[
+"QW",
+"Winterthur",
+"https://thodel.github.io/qw_print_pages/g/index.html#n51658920"
+]
+]
+},
+"Brugg": {
+"links": [
+[
+"EA",
+"Brugg",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-3fd0384682"
+],
+[
+"SSRQ",
+"Brugg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place003889"
+],
+[
+"KF",
+"Brugg",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000195"
+],
+[
+"QW",
+"Brugg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n94a07754"
+]
+]
+},
+"La Neuveville": {
+"links": [
+[
+"SSRQ",
+"La Neuveville",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place015271"
+]
+]
+},
+"Saint-Blaise": {
+"links": [
+[
+"SSRQ",
+"Sainct Blaise",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5008081"
+]
+]
+},
+"Wenslingen": {
+"links": [
+[
+"SSRQ",
+"Wenslingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place037645"
+],
+[
+"KF",
+"Wenslingen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc011593"
+],
+[
+"QW",
+"Wenslingen",
+"https://thodel.github.io/qw_print_pages/g/index.html#nb6ae18eb"
+]
+]
+},
+"Landau": {
+"links": [
+[
+"EA",
+"Landau, Festung",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-1f364550ad"
+]
+]
+},
+"Magden": {
+"links": [
+[
+"EA",
+"Magden",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-420691d696"
+],
+[
+"SSRQ",
+"Magden",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place016957"
+],
+[
+"QW",
+"Magden",
+"https://thodel.github.io/qw_print_pages/g/index.html#na097cd20"
+]
+]
+},
+"Reutlingen": {
+"links": [
+[
+"EA",
+"Reutlingen",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-f92467511b"
+],
+[
+"SSRQ",
+"Reutlingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place022575"
+],
+[
+"QW",
+"Reutlingen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n727da9ec"
+]
+]
+},
+"Biberach": {
+"links": [
+[
+"EA",
+"Biberach",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-7290a5fbfb"
+],
+[
+"QW",
+"Biberach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n03563220"
+]
+]
+},
+"Bubendorf": {
+"links": [
+[
+"SSRQ",
+"Bubendorf",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place004085"
+]
+]
+},
+"Buus": {
+"links": [
+[
+"EA",
+"Buus",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-f4b22f3d6b"
+],
+[
+"QW",
+"Buus",
+"https://thodel.github.io/qw_print_pages/g/index.html#n982041bf"
+]
+]
+},
+"Héricourt": {
+"links": [
+[
+"EA",
+"Hericourt",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-13b34f3935"
+],
+[
+"SSRQ",
+"Héricourt",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place011979"
+]
+]
+},
+"Hölstein": {
+"links": [
+[
+"EA",
+"Höllstein",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-9e4cb7d1ca"
+]
+]
+},
+"Mümliswil": {
+"links": [
+[
+"EA",
+"Mümliswyl",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-9a9985f864"
+],
+[
+"SSRQ",
+"Mümliswil, Mümbliswil u. ä. (Bezirk Balsthal-Thal, Kt. Solothurn)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018573"
+]
+]
+},
+"Neuss": {
+"links": [
+[
+"EA",
+"Neuß",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-c0485d4b8f"
+]
+]
+},
+"Schwyz": {
+"links": [
+[
+"EA",
+"Schwyz",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-05ca277a1b"
+],
+[
+"SSRQ",
+"Schwyz",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place025497"
+],
+[
+"KF",
+"Schwyz",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000730"
+]
+]
+},
+"Therwil": {
+"links": [
+[
+"EA",
+"Terwyl",
+"https://thodel.github.io/ea_print_pages/r/places/T.html#pla-af754d6050"
+],
+[
+"SSRQ",
+"Therwil, Tärwcyleu (Kt. Basel-Land)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place028360"
+]
+]
+},
+"Vaumarcus": {
+"links": [
+[
+"EA",
+"Vauxmarcus",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-bcda38e0f8"
+],
+[
+"SSRQ",
+"Vaumarcus",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place030165"
+],
+[
+"QW",
+"Vaumarcus",
+"https://thodel.github.io/qw_print_pages/g/index.html#n9f4c22dd"
+]
+]
+},
+"Wintersingen": {
+"links": [
+[
+"EA",
+"Wintersingen",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-dcf06dbea4"
+]
+]
+},
+"Zeglingen": {
+"links": [
+[
+"EA",
+"Zeglingen",
+"https://thodel.github.io/ea_print_pages/r/places/Z.html#pla-0dc47efa3e"
+],
+[
+"SSRQ",
+"Zeglingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place037821"
+],
+[
+"QW",
+"Zeglingen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n0608af0a"
+]
+]
+},
+"Aarberg": {
+"links": [
+[
+"EA",
+"Aarberg",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-ab3a06d3e3"
+],
+[
+"QW",
+"Aarberg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n8a59ab2f"
+]
+]
+},
+"Appenzell": {
+"links": [
+[
+"EA",
+"Appenzell",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-b635bfb375"
+],
+[
+"SSRQ",
+"Appenzell",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place001033"
+]
+]
+},
+"Breisach": {
+"links": [
+[
+"EA",
+"Breisach",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-0ec7003253"
+],
+[
+"KF",
+"Breisach am Rhein",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc012938"
+],
+[
+"QW",
+"Breisach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n288c186a"
+]
+]
+},
+"Köln": {
+"links": [
+[
+"EA",
+"Cöln",
+"https://thodel.github.io/ea_print_pages/r/places/C.html#pla-3ca7e46330"
+],
+[
+"SSRQ",
+"Köln",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014777"
+]
+]
+},
+"Lausanne": {
+"links": [
+[
+"EA",
+"Lausanne, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-ecfffb080f"
+],
+[
+"SSRQ",
+"Lausanne",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place015787"
+],
+[
+"KF",
+"Lausanne",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc007885"
+],
+[
+"QW",
+"Lausanne",
+"https://thodel.github.io/qw_print_pages/g/index.html#n07f01f1c"
+]
+]
+},
+"Lenzburg": {
+"links": [
+[
+"EA",
+"Lenzburg",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-c0fd03ad26"
+],
+[
+"SSRQ",
+"Lenzburg (Lenceburg Lenciburg Lântz-)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place035495"
+],
+[
+"KF",
+"Lenzburg",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000482"
+],
+[
+"QW",
+"Lenzburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n77036c63"
+]
+]
+},
+"Olten": {
+"links": [
+[
+"EA",
+"Olten",
+"https://thodel.github.io/ea_print_pages/r/places/O.html#pla-35a943488e"
+],
+[
+"SSRQ",
+"Olten",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place020243"
+],
+[
+"KF",
+"Olten",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc012640"
+],
+[
+"QW",
+"Olten",
+"https://thodel.github.io/qw_print_pages/g/index.html#n7903defb"
+]
+]
+},
+"Stuttgart": {
+"links": [
+[
+"EA",
+"Stuttgart",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-937b92251d"
+],
+[
+"SSRQ",
+"Stuttgart",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place027554"
+]
+]
+},
+"Wien": {
+"links": [
+[
+"EA",
+"Wien",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-0abf7e1d63"
+],
+[
+"SSRQ",
+"Wien",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place030562"
+],
+[
+"KF",
+"Wien",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000984"
+]
+]
+},
+"Altkirch": {
+"links": [
+[
+"EA",
+"Altkirch",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-59c7ddf266"
+],
+[
+"SSRQ",
+"Altkirch",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place000702"
+],
+[
+"QW",
+"Altkirch",
+"https://thodel.github.io/qw_print_pages/g/index.html#n95570234"
+]
+]
+},
+"Andernach": {
+"links": [
+[
+"EA",
+"Andernach",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-e89c70f319"
+]
+]
+},
+"Bad Säckingen": {
+"links": [
+[
+"KF",
+"Bad Säckingen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000939"
+]
+]
+},
+"Burgdorf": {
+"links": [
+[
+"EA",
+"Burgdorf",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-c3fcc8fbe4"
+],
+[
+"SSRQ",
+"Burgdorf",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place004435"
+],
+[
+"KF",
+"Burgdorf",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc001146"
+],
+[
+"QW",
+"Burgdorf",
+"https://thodel.github.io/qw_print_pages/g/index.html#nfe0c39b0"
+]
+]
+},
+"Ensisheim": {
+"links": [
+[
+"EA",
+"Ensisheim",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-ae28fc33c6"
+],
+[
+"SSRQ",
+"Ensisheim",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place007625"
+],
+[
+"KF",
+"Ensisheim",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000252"
+],
+[
+"QW",
+"Ensisheim",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2645b807"
+]
+]
+},
+"Feldkirch": {
+"links": [
+[
+"EA",
+"Feldkirch",
+"https://thodel.github.io/ea_print_pages/r/places/F.html#pla-6e1d0922fa"
+],
+[
+"SSRQ",
+"Feldkirch",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place008264"
+],
+[
+"KF",
+"Feldkirch",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000061"
+],
+[
+"QW",
+"Feldkirch",
+"https://thodel.github.io/qw_print_pages/g/index.html#ncef435db"
+]
+]
+},
+"Germersheim": {
+"links": [
+[
+"EA",
+"Germersheim",
+"https://thodel.github.io/ea_print_pages/r/places/G.html#pla-776cd9b695"
+]
+]
+},
+"Hemmiken": {
+"links": [
+[
+"SSRQ",
+"Hemiken",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place034756"
+]
+]
+},
+"Kilchberg (BL)": {
+"links": [
+[
+"SSRQ",
+"Kildtberg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place035239"
+]
+]
+},
+"Klingnau": {
+"links": [
+[
+"EA",
+"Klingnau",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-4ab0ad4f53"
+],
+[
+"SSRQ",
+"Klingnau",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014660"
+],
+[
+"KF",
+"Klingnau",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000463"
+],
+[
+"QW",
+"Klingnau",
+"https://thodel.github.io/qw_print_pages/g/index.html#n4a2ffdc1"
+]
+]
+},
+"Messkirch": {
+"links": [
+[
+"EA",
+"Meßkirch",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-3f5e8c7c2f"
+],
+[
+"SSRQ",
+"Messkirch",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place017729"
+]
+]
+},
+"Neuenburg am Rhein": {
+"links": [
+[
+"SSRQ",
+"Neuenburg am Rhein",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place019140"
+],
+[
+"KF",
+"Neuenburg am Rhein",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc012724"
+],
+[
+"QW",
+"Neuenburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n59c14bb4"
+]
+]
+},
+"Ochsenhausen": {
+"links": [
+[
+"EA",
+"Ochsenhausen",
+"https://thodel.github.io/ea_print_pages/r/places/O.html#pla-b045e5f33b"
+]
+]
+},
+"Pfullendorf": {
+"links": [
+[
+"EA",
+"Pfullendorf",
+"https://thodel.github.io/ea_print_pages/r/places/P.html#pla-c4a1c8e2f3"
+],
+[
+"SSRQ",
+"Pfullendorff",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5008514"
+],
+[
+"QW",
+"Pfullendorf",
+"https://thodel.github.io/qw_print_pages/g/index.html#nfdaa506e"
+]
+]
+},
+"Riehen": {
+"links": [
+[
+"EA",
+"Riehen",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-f12f486885"
+]
+]
+},
+"Rottweil": {
+"links": [
+[
+"EA",
+"Rothweil",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-affc260a61"
+],
+[
+"SSRQ",
+"Rottweil",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place023430"
+],
+[
+"KF",
+"Rottweil",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000678"
+],
+[
+"QW",
+"Rottweil",
+"https://thodel.github.io/qw_print_pages/g/index.html#na3b64122"
+]
+]
+},
+"Ruswil": {
+"links": [
+[
+"EA",
+"Ruswil",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-36d609fdd2"
+],
+[
+"SSRQ",
+"Ruswil",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place023772"
+],
+[
+"QW",
+"Ruswil",
+"https://thodel.github.io/qw_print_pages/g/index.html#n36638e18"
+]
+]
+},
+"Sierentz": {
+"links": [
+[
+"QW",
+"Sierentz",
+"https://thodel.github.io/qw_print_pages/g/index.html#n6dc80e4e"
+]
+]
+},
+"Speyer": {
+"links": [
+[
+"EA",
+"Speyer",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-87a363b2b0"
+]
+]
+},
+"Stüsslingen": {
+"links": [
+[
+"EA",
+"Stüßlingen",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-486374c927"
+],
+[
+"SSRQ",
+"Stüßlingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place025494"
+],
+[
+"KF",
+"Stüsslingen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc008452"
+]
+]
+},
+"Tettnang": {
+"links": [
+[
+"EA",
+"Tettnang",
+"https://thodel.github.io/ea_print_pages/r/places/T.html#pla-dcd5103f71"
+],
+[
+"SSRQ",
+"Tettnang",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place028272"
+]
+]
+},
+"Thann": {
+"links": [
+[
+"SSRQ",
+"Thann, Thon",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place028333"
+],
+[
+"KF",
+"Thann",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc011586"
+],
+[
+"QW",
+"Thann",
+"https://thodel.github.io/qw_print_pages/g/index.html#n18759b59"
+]
+]
+},
+"Wil SG": {
+"links": [
+[
+"EA",
+"Wyl, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-9d90e03d01"
+],
+[
+"SSRQ",
+"Wil (Wyl)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place030714"
+],
+[
+"KF",
+"Wil",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000840"
+],
+[
+"QW",
+"Wil",
+"https://thodel.github.io/qw_print_pages/g/index.html#nd6c10cb8"
+]
+]
+},
+"Willisau": {
+"links": [
+[
+"EA",
+"Willisau",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-48eb4c71a7"
+],
+[
+"SSRQ",
+"Willisau",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018982"
+],
+[
+"QW",
+"Willisau",
+"https://thodel.github.io/qw_print_pages/g/index.html#nbfac9174"
+]
+]
+},
+"Allschwil": {
+"links": [
+[
+"EA",
+"Allschwyl",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-abf79c4019"
+]
+]
+},
+"Delle": {
+"links": [
+[
+"SSRQ",
+"Delle",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place006349"
+]
+]
+},
+"Eich": {
+"links": [
+[
+"QW",
+"Eich",
+"https://thodel.github.io/qw_print_pages/g/index.html#n0573e081"
+]
+]
+},
+"Grenchen": {
+"links": [
+[
+"SSRQ",
+"Grenchen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place010545"
+],
+[
+"KF",
+"Grenchen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc008084"
+]
+]
+},
+"Hauenstein": {
+"links": [
+[
+"EA",
+"Hauenstein, Berg und Burg",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-30e0383f49"
+],
+[
+"SSRQ",
+"Hauenstein (Howen-)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place034704"
+],
+[
+"KF",
+"Hauenstein",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc010246"
+]
+]
+},
+"Herzogenbuchsee": {
+"links": [
+[
+"EA",
+"Herzogenbuchsee",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-47a7371e3c"
+],
+[
+"SSRQ",
+"Herzogenbuchsee",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place012107"
+],
+[
+"QW",
+"Herzogenbuchsee",
+"https://thodel.github.io/qw_print_pages/g/index.html#ne05649e9"
+]
+]
+},
+"Jougne": {
+"links": [
+[
+"EA",
+"Jougne",
+"https://thodel.github.io/ea_print_pages/r/places/I.html#pla-b51f60cc5b"
+],
+[
+"SSRQ",
+"Jougne, Junye",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place013678"
+]
+]
+},
+"Langenbruck": {
+"links": [
+[
+"EA",
+"Langenbruck",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-4cfa6d9f1b"
+]
+]
+},
+"Masevaux": {
+"links": [
+[
+"SSRQ",
+"Masevaux",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place017338"
+]
+]
+},
+"Mechelen": {
+"links": [
+[
+"EA",
+"Mecheln",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-a3dcc1ce8f"
+]
+]
+},
+"Mindelheim": {
+"links": [
+[
+"EA",
+"Mindelheim",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-856f43be42"
+],
+[
+"QW",
+"Mindelheim",
+"https://thodel.github.io/qw_print_pages/g/index.html#n48c09eab"
+]
+]
+},
+"Mulhouse": {
+"links": [
+[
+"EA",
+"Mülhausen",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-272c048fbb"
+],
+[
+"SSRQ",
+"Mülhausen, Mülhußen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018445"
+],
+[
+"QW",
+"Mülhausen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n698860ea"
+]
+]
+},
+"Offenburg": {
+"links": [
+[
+"EA",
+"Offenburg",
+"https://thodel.github.io/ea_print_pages/r/places/O.html#pla-56d27f8e00"
+],
+[
+"QW",
+"Offenburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n3f0c2830"
+]
+]
+},
+"Oltingen": {
+"links": [
+[
+"QW",
+"Oltingen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n6aad669b"
+]
+]
+},
+"Schopfheim": {
+"links": [
+[
+"EA",
+"Schopfheim",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-0843b692c2"
+]
+]
+},
+"Schwäbisch Hall": {
+"links": [
+[
+"EA",
+"Schwäbisch-Hall",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-dafb46111e"
+]
+]
+},
+"Sempach": {
+"links": [
+[
+"EA",
+"Sempach",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-3b3a57276f"
+],
+[
+"SSRQ",
+"Sempach",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place025820"
+],
+[
+"KF",
+"Sempach",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc001540"
+],
+[
+"QW",
+"Sempach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n22de855e"
+]
+]
+},
+"St. Blasien": {
+"links": [
+[
+"EA",
+"St. Blasien",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-e7dbf7c666"
+],
+[
+"SSRQ",
+"St. Blasien",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#org001004"
+],
+[
+"QW",
+"St. Blasien",
+"https://thodel.github.io/qw_print_pages/g/index.html#n3ffefb49"
+]
+]
+},
+"Wil": {
+"links": [
+[
+"EA",
+"Wyl, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-9d90e03d01"
+],
+[
+"SSRQ",
+"Wil (Wyl)",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place030714"
+],
+[
+"KF",
+"Wil",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000840"
+],
+[
+"QW",
+"Wil",
+"https://thodel.github.io/qw_print_pages/g/index.html#nd6c10cb8"
+]
+]
+},
+"Würzburg": {
+"links": [
+[
+"EA",
+"Würzburg",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-1265417cb9"
+]
+]
+},
+"Épinal": {
+"links": [
+[
+"EA",
+"Epinal",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-66c1e987d3"
+]
+]
+},
+"Aarau": {
+"links": [
+[
+"EA",
+"Aarau",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-3575aeb5f5"
+],
+[
+"SSRQ",
+"Aarau",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place000038"
+],
+[
+"KF",
+"Aarau",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000121"
+],
+[
+"QW",
+"Aarau",
+"https://thodel.github.io/qw_print_pages/g/index.html#n04156a7e"
+]
+]
+},
+"Aarburg": {
+"links": [
+[
+"EA",
+"Aarburg",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-f82312b671"
+],
+[
+"KF",
+"Aarburg",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc005553"
+],
+[
+"QW",
+"Aarburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n3d179267"
+]
+]
+},
+"Aarwangen": {
+"links": [
+[
+"EA",
+"Aarwangen",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-b620d4e21c"
+],
+[
+"SSRQ",
+"Aarwangen, Dorf, Markort",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place000084"
+],
+[
+"QW",
+"Aarwangen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n552c57a8"
+]
+]
+},
+"Augst": {
+"links": [
+[
+"SSRQ",
+"Augst",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place001487"
+]
+]
+},
+"Benken": {
+"links": [
+[
+"SSRQ",
+"Benncken",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5010382"
+]
+]
+},
+"Böckten": {
+"links": [
+[
+"SSRQ",
+"Boctent",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5010903"
+]
+]
+},
+"Büren an der Aare": {
+"links": [
+[
+"SSRQ",
+"Büren an der Aare",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place004383"
+],
+[
+"QW",
+"Büren an der Aare",
+"https://thodel.github.io/qw_print_pages/g/index.html#n1880e0b5"
+]
+]
+},
+"Dornach": {
+"links": [
+[
+"EA",
+"Dornach",
+"https://thodel.github.io/ea_print_pages/r/places/D.html#pla-5639949879"
+],
+[
+"SSRQ",
+"Dornach",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place006751"
+],
+[
+"QW",
+"Dornach",
+"https://thodel.github.io/qw_print_pages/g/index.html#ne516ed79"
+]
+]
+},
+"Eglisau": {
+"links": [
+[
+"EA",
+"Eglisau",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-861c8ac1a4"
+],
+[
+"SSRQ",
+"Eglisow",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5009832"
+],
+[
+"QW",
+"Eglisau",
+"https://thodel.github.io/qw_print_pages/g/index.html#n5db37c73"
+]
+]
+},
+"Entlebuch": {
+"links": [
+[
+"EA",
+"Entlebuch",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-73e970b6ae"
+],
+[
+"SSRQ",
+"Entlebuch, Entlibüch, Entlebüch",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place007649"
+],
+[
+"QW",
+"Entlebuch",
+"https://thodel.github.io/qw_print_pages/g/index.html#n719a8fcb"
+]
+]
+},
+"Eptingen": {
+"links": [
+[
+"SSRQ",
+"Eptingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place007711"
+]
+]
+},
+"Erfurt": {
+"links": [
+[
+"EA",
+"Erfurt",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-fc7cee8e43"
+],
+[
+"SSRQ",
+"Erfurt",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place007742"
+]
+]
+},
+"Heilbronn": {
+"links": [
+[
+"EA",
+"Heilbronn",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-31dfc0e4cc"
+]
+]
+},
+"Hersberg": {
+"links": [
+[
+"SSRQ",
+"Hersperg, Hersberg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place012088"
+],
+[
+"QW",
+"Hersberg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n314fc1ef"
+]
+]
+},
+"Hirtzfelden": {
+"links": [
+[
+"EA",
+"Hirzfelden",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-dcccb03942"
+]
+]
+},
+"Ifenthal": {
+"links": [
+[
+"EA",
+"Ifenthal",
+"https://thodel.github.io/ea_print_pages/r/places/I.html#pla-630a9aa783"
+],
+[
+"SSRQ",
+"Ifental",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place013270"
+]
+]
+},
+"Innsbruck": {
+"links": [
+[
+"KF",
+"Innsbruck",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000436"
+]
+]
+},
+"Kaiserstuhl": {
+"links": [
+[
+"EA",
+"Kaiserstuhl",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-915ebecf7f"
+],
+[
+"SSRQ",
+"Kaiserstuhl",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place013949"
+],
+[
+"QW",
+"Kaiserstuhl",
+"https://thodel.github.io/qw_print_pages/g/index.html#ne992bddf"
+]
+]
+},
+"Kaysersberg": {
+"links": [
+[
+"EA",
+"Kaisersberg",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-dc27ad1c72"
+],
+[
+"SSRQ",
+"Kaisersberg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place013947"
+],
+[
+"KF",
+"Kaysersberg",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc013364"
+],
+[
+"QW",
+"Kaysersberg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n768b7652"
+]
+]
+},
+"Laufenburg": {
+"links": [
+[
+"EA",
+"Laufenburg",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-ad88a597d6"
+],
+[
+"SSRQ",
+"Laufenburg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place015715"
+],
+[
+"KF",
+"Laufenburg",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000480"
+],
+[
+"QW",
+"Laufenburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n3834bf49"
+]
+]
+},
+"Laupen": {
+"links": [
+[
+"SSRQ",
+"Lauppen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place015766"
+],
+[
+"QW",
+"Laupen",
+"https://thodel.github.io/qw_print_pages/g/index.html#nc854be8b"
+]
+]
+},
+"Lichtensteig": {
+"links": [
+[
+"EA",
+"Lichtensteg",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-e497c1a008"
+],
+[
+"SSRQ",
+"Lichtensteig, Liechtensteig (SG), Mandat XVIII",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place016139"
+],
+[
+"QW",
+"Lichtensteig",
+"https://thodel.github.io/qw_print_pages/g/index.html#ncf6b649e"
+]
+]
+},
+"Molsheim": {
+"links": [
+[
+"SSRQ",
+"Molsheim",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place017941"
+]
+]
+},
+"Niederbipp": {
+"links": [
+[
+"EA",
+"Niederbipp",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-cee8b4e8eb"
+],
+[
+"SSRQ",
+"Niederbipp",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place019389"
+],
+[
+"QW",
+"Niederbipp",
+"https://thodel.github.io/qw_print_pages/g/index.html#n6b175fa8"
+]
+]
+},
+"Nördlingen": {
+"links": [
+[
+"EA",
+"Nördlingen",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-51a06fb261"
+]
+]
+},
+"Obernai": {
+"links": [
+[
+"SSRQ",
+"Oberehnheim, Oberehenheim",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place019864"
+]
+]
+},
+"Olsberg": {
+"links": [
+[
+"SSRQ",
+"Olsberg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place036088"
+],
+[
+"QW",
+"Olsberg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2a978e5b"
+]
+]
+},
+"Ostheim (Elsass)": {
+"links": [
+[
+"SSRQ",
+"Ostheim, Osthein, Wüstung bei Isenheim, Arrondissement Gebweiler",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place020449"
+],
+[
+"QW",
+"Ostheim",
+"https://thodel.github.io/qw_print_pages/g/index.html#nd1c9bdc9"
+]
+]
+},
+"Pontarlier": {
+"links": [
+[
+"EA",
+"Pontarlier",
+"https://thodel.github.io/ea_print_pages/r/places/P.html#pla-dd01e9cc4b"
+],
+[
+"SSRQ",
+"Pontarlier",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5007811"
+]
+]
+},
+"Rapperswil": {
+"links": [
+[
+"EA",
+"Rapperswyl",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-cb4c0ae834"
+],
+[
+"SSRQ",
+"Rapperswil",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place022194"
+],
+[
+"QW",
+"Rapperswil",
+"https://thodel.github.io/qw_print_pages/g/index.html#nb3ffc5b8"
+]
+]
+},
+"Ravensburg": {
+"links": [
+[
+"EA",
+"Ravensburg",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-5f4f3c108b"
+],
+[
+"SSRQ",
+"Ravensburg",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place022276"
+],
+[
+"QW",
+"Ravensburg",
+"https://thodel.github.io/qw_print_pages/g/index.html#n68b30582"
+]
+]
+},
+"Schliengen": {
+"links": [
+[
+"SSRQ",
+"Schliengen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place025039"
+],
+[
+"KF",
+"Schliengen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc011594"
+]
+]
+},
+"Schorndorf": {
+"links": [
+[
+"EA",
+"Schorndorf, Würtemberg",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-89849b0b36"
+]
+]
+},
+"Schwäbisch Gmünd": {
+"links": [
+[
+"EA",
+"Schwäbisch-Gmünd",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-fb24bb4e07"
+]
+]
+},
+"Sumiswald": {
+"links": [
+[
+"EA",
+"Sumiswald",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-d6e0ba5fc8"
+],
+[
+"SSRQ",
+"Sumiswald",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place027663"
+]
+]
+},
+"Tenniken": {
+"links": [
+[
+"QW",
+"Tenniken",
+"https://thodel.github.io/qw_print_pages/g/index.html#n1efdb877"
+]
+]
+},
+"Uznach": {
+"links": [
+[
+"EA",
+"Uznach, Stadt und Vogtei",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-696353d566"
+],
+[
+"SSRQ",
+"Uznach",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place032580"
+],
+[
+"QW",
+"Uznach",
+"https://thodel.github.io/qw_print_pages/g/index.html#nfa1ed5f2"
+]
+]
+},
+"Zeiningen": {
+"links": [
+[
+"EA",
+"Zeiningen",
+"https://thodel.github.io/ea_print_pages/r/places/Z.html#pla-e5701264ef"
+],
+[
+"SSRQ",
+"Zeiningen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place032658"
+]
+]
+},
+"Zwingen": {
+"links": [
+[
+"EA",
+"Zwingen",
+"https://thodel.github.io/ea_print_pages/r/places/Z.html#pla-4184b44f12"
+],
+[
+"SSRQ",
+"Zwingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place032956"
+]
+]
+},
+"Altbüron": {
+"links": [
+[
+"SSRQ",
+"Altbüron",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place000613"
+],
+[
+"QW",
+"Altbüron",
+"https://thodel.github.io/qw_print_pages/g/index.html#nc9df7046"
+]
+]
+},
+"Amberg": {
+"links": [
+[
+"EA",
+"Amberg",
+"https://thodel.github.io/ea_print_pages/r/places/A.html#pla-66aa2f64c3"
+]
+]
+},
+"Bamberg": {
+"links": [
+[
+"EA",
+"Bamberg",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-7697edf50e"
+]
+]
+},
+"Bartenheim": {
+"links": [
+[
+"SSRQ",
+"Bartenheim",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place002095"
+],
+[
+"QW",
+"Bartenheim",
+"https://thodel.github.io/qw_print_pages/g/index.html#n6f96c750"
+]
+]
+},
+"Bennwil": {
+"links": [
+[
+"SSRQ",
+"Bennwil",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place033475"
+],
+[
+"QW",
+"Bennwil",
+"https://thodel.github.io/qw_print_pages/g/index.html#nbb7c0c01"
+]
+]
+},
+"Bevaix": {
+"links": [
+[
+"SSRQ",
+"Bevaix",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5007814"
+]
+]
+},
+"Biederthal": {
+"links": [
+[
+"EA",
+"Biederthal",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-22bde3b535"
+]
+]
+},
+"Bregenz": {
+"links": [
+[
+"EA",
+"Bregenz",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-940f1aefb0"
+],
+[
+"SSRQ",
+"Bregenz",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place003627"
+],
+[
+"QW",
+"Bregenz",
+"https://thodel.github.io/qw_print_pages/g/index.html#n6df19e8f"
+]
+]
+},
+"Bremgarten": {
+"links": [
+[
+"EA",
+"Bremgarten",
+"https://thodel.github.io/ea_print_pages/r/places/B.html#pla-498819f206"
+],
+[
+"SSRQ",
+"Bremgarten",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place003712"
+],
+[
+"KF",
+"Bremgarten",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000979"
+],
+[
+"QW",
+"Bremgarten",
+"https://thodel.github.io/qw_print_pages/g/index.html#n9e9be686"
+]
+]
+},
+"Buttikon": {
+"links": [
+[
+"SSRQ",
+"Büttikon",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place004612"
+],
+[
+"QW",
+"Büttikon",
+"https://thodel.github.io/qw_print_pages/g/index.html#n1ab2f755"
+]
+]
+},
+"Chur": {
+"links": [
+[
+"EA",
+"Chur, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/C.html#pla-5461055c7f"
+],
+[
+"SSRQ",
+"Chur",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place005346"
+],
+[
+"QW",
+"Chur",
+"https://thodel.github.io/qw_print_pages/g/index.html#na56a3b9e"
+]
+]
+},
+"Delémont": {
+"links": [
+[
+"EA",
+"Delsberg",
+"https://thodel.github.io/ea_print_pages/r/places/D.html#pla-c3e4bd8956"
+],
+[
+"SSRQ",
+"Delémont, Delsberg JU",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place006347"
+]
+]
+},
+"Diepflingen": {
+"links": [
+[
+"KF",
+"Diepflingen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc012923"
+]
+]
+},
+"Einsiedeln": {
+"links": [
+[
+"EA",
+"Einsiedeln",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-ecf1b316be"
+],
+[
+"SSRQ",
+"Einsiedeln",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#org000359"
+],
+[
+"KF",
+"Einsiedeln Kloster",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000085"
+],
+[
+"QW",
+"Einsiedeln",
+"https://thodel.github.io/qw_print_pages/g/index.html#nac1c5a8c"
+]
+]
+},
+"Ettingen": {
+"links": [
+[
+"EA",
+"Ettingen",
+"https://thodel.github.io/ea_print_pages/r/places/E.html#pla-0ddd9e8f38"
+],
+[
+"SSRQ",
+"Ettingen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place034153"
+]
+]
+},
+"Friedrichshafen": {
+"links": [
+[
+"SSRQ",
+"Friedrichshafen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place008934"
+]
+]
+},
+"Genf": {
+"links": [
+[
+"EA",
+"Genf, Stadt",
+"https://thodel.github.io/ea_print_pages/r/places/G.html#pla-6ea434d1f8"
+]
+]
+},
+"Habsheim": {
+"links": [
+[
+"EA",
+"Habsheim, Habchissen ꝛc",
+"https://thodel.github.io/ea_print_pages/r/places/H.html#pla-4d5d89d9ba"
+],
+[
+"QW",
+"Habsheim",
+"https://thodel.github.io/qw_print_pages/g/index.html#n16e2e48b"
+]
+]
+},
+"Ingersheim": {
+"links": [
+[
+"KF",
+"Ingersheim",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc013377"
+]
+]
+},
+"Ingolstadt": {
+"links": [
+[
+"EA",
+"Ingolstadt",
+"https://thodel.github.io/ea_print_pages/r/places/I.html#pla-8a2b2fedc7"
+]
+]
+},
+"Kaufbeuren": {
+"links": [
+[
+"EA",
+"Kaufbeuern",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-558d655b5e"
+],
+[
+"SSRQ",
+"Kaufbeuren",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014195"
+]
+]
+},
+"Kenzingen": {
+"links": [
+[
+"EA",
+"Kenzingen",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-4a13f397ce"
+],
+[
+"SSRQ",
+"Kentzingen, Kenzingen, Stadt in Baden",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014290"
+],
+[
+"QW",
+"Kenzingen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n4fe85d69"
+]
+]
+},
+"Kestenholz": {
+"links": [
+[
+"SSRQ",
+"Kestenholz, Chestenholz",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place014333"
+],
+[
+"QW",
+"Kestenholz",
+"https://thodel.github.io/qw_print_pages/g/index.html#n14b0472c"
+]
+]
+},
+"Kloten": {
+"links": [
+[
+"EA",
+"Kloten",
+"https://thodel.github.io/ea_print_pages/r/places/K.html#pla-42f4acce29"
+],
+[
+"SSRQ",
+"Kloten",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place5008727"
+],
+[
+"QW",
+"Kloten",
+"https://thodel.github.io/qw_print_pages/g/index.html#na52d76f9"
+]
+]
+},
+"Lachen": {
+"links": [
+[
+"EA",
+"Lachen",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-5c4bfd2689"
+],
+[
+"SSRQ",
+"Lachen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place035396"
+],
+[
+"QW",
+"Lachen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n7caae9ec"
+]
+]
+},
+"Langenthal": {
+"links": [
+[
+"EA",
+"Langenthal",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-86bf4bca8f"
+],
+[
+"SSRQ",
+"Langenthal",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place015534"
+],
+[
+"QW",
+"Langenthal",
+"https://thodel.github.io/qw_print_pages/g/index.html#n421d5df8"
+]
+]
+},
+"Lörrach": {
+"links": [
+[
+"EA",
+"Lörrach",
+"https://thodel.github.io/ea_print_pages/r/places/L.html#pla-4d2a92452a"
+]
+]
+},
+"Meggen": {
+"links": [
+[
+"EA",
+"Meggen",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-948614fa49"
+],
+[
+"SSRQ",
+"Meggen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place017482"
+],
+[
+"QW",
+"Meggen",
+"https://thodel.github.io/qw_print_pages/g/index.html#n48a3a86a"
+]
+]
+},
+"Muri": {
+"links": [
+[
+"EA",
+"Muri",
+"https://thodel.github.io/ea_print_pages/r/places/M.html#pla-a0d30e4047"
+],
+[
+"SSRQ",
+"Muri",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place018765"
+],
+[
+"KF",
+"Muri",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc000944"
+],
+[
+"QW",
+"Muri",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2a5cb36f"
+]
+]
+},
+"Nunningen": {
+"links": [
+[
+"EA",
+"Nunningen",
+"https://thodel.github.io/ea_print_pages/r/places/N.html#pla-62936e0676"
+]
+]
+},
+"Pforzheim": {
+"links": [
+[
+"EA",
+"Pforzheim, Kriegsschaden",
+"https://thodel.github.io/ea_print_pages/r/places/P.html#pla-3d0d2c5814"
+]
+]
+},
+"Reigoldswil": {
+"links": [
+[
+"EA",
+"Reigoldswyl (Richenschwyl)",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-7c21cbcea8"
+]
+]
+},
+"Rottenburg": {
+"links": [
+[
+"EA",
+"Rothenburg am Neckar",
+"https://thodel.github.io/ea_print_pages/r/places/R.html#pla-dfa64156c9"
+]
+]
+},
+"Steckborn": {
+"links": [
+[
+"EA",
+"Steckborn",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-2175a5b9f9"
+],
+[
+"SSRQ",
+"Steckborn",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place027056"
+]
+]
+},
+"Stein am Rhein": {
+"links": [
+[
+"EA",
+"Stein am Rhein",
+"https://thodel.github.io/ea_print_pages/r/places/S.html#pla-6c85aa044a"
+],
+[
+"SSRQ",
+"Stein am Rhein",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place027107"
+],
+[
+"QW",
+"Stein am Rhein",
+"https://thodel.github.io/qw_print_pages/g/index.html#n5a7e951c"
+]
+]
+},
+"Thun": {
+"links": [
+[
+"EA",
+"Thun",
+"https://thodel.github.io/ea_print_pages/r/places/T.html#pla-177401c3df"
+],
+[
+"SSRQ",
+"Thun",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place028444"
+],
+[
+"KF",
+"Thun",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc001421"
+],
+[
+"QW",
+"Thun",
+"https://thodel.github.io/qw_print_pages/g/index.html#n29a11dfb"
+]
+]
+},
+"Trimbach": {
+"links": [
+[
+"EA",
+"Trimbach",
+"https://thodel.github.io/ea_print_pages/r/places/T.html#pla-4fa6a5c2b4"
+],
+[
+"SSRQ",
+"Trimbach",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place028872"
+],
+[
+"QW",
+"Trimbach",
+"https://thodel.github.io/qw_print_pages/g/index.html#n2644e9c0"
+]
+]
+},
+"Untersee": {
+"links": [
+[
+"EA",
+"Untersee (Bodensee)",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-bba94e800a"
+],
+[
+"SSRQ",
+"Untersee, Undersee, Under see, Unnder See, Unteren Sêe; underseisch",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place031744"
+]
+]
+},
+"Uri": {
+"links": [
+[
+"EA",
+"Uri",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-8433dbf6dd"
+]
+]
+},
+"Weissenhorn": {
+"links": [
+[
+"EA",
+"Weißenhorn",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-b3a064080b"
+]
+]
+},
+"Witterswil": {
+"links": [
+[
+"EA",
+"Witerswyl",
+"https://thodel.github.io/ea_print_pages/r/places/U.html#pla-ae42679de6"
+],
+[
+"SSRQ",
+"Witterswil",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place031350"
+]
+]
+},
+"Wohlen": {
+"links": [
+[
+"SSRQ",
+"Wohlen",
+"https://thodel.github.io/ssrq_print_pages/r/eintrag.html#place031839"
+],
+[
+"KF",
+"Wohlen",
+"https://koenigsfelden.sources-online.org/detail.html?ref=loc009263"
+],
+[
+"QW",
+"Wohlen",
+"https://thodel.github.io/qw_print_pages/g/index.html#nfdff5727"
+]
+]
+}
+}
+}
