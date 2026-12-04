@@ -363,16 +363,16 @@
     }
     if (zoomTo) map.setView(entries[0].g, 9); else map.fitBounds(L.latLngBounds(b.filter((g) => g[0] > 45.8 && g[0] < 49.8 && g[1] > 5 && g[1] < 11.5)), { padding: [20, 20] });
   }
-  /* the Historical Land Register of Basel: the site has no address for a single house, so the number of the dossier is there to copy */
+  /* the Historical Land Register of Basel: every card has an address of its own there */
   const HGB_URL = "https://dhbern.github.io/basler-liegenschaften-interaktiv/";
   const hbGrade = (g) => (g === "möglich" ? T("possible", "möglich") : T("likely", "wahrscheinlich"));
   function hgbBox(x) {
     const yrs = x.years[0] === x.years[1] ? x.years[0] : `${x.years[0]}–${x.years[1]}`;
     return `<section class="hgb"><h2>${T("In the land register of Basel", "Im Historischen Grundbuch Basel")} <span class="grade g-${esc(x.grade)}">${hbGrade(x.grade)}</span></h2>
       <p>${num(x.n)} ${P(x.n, "card", "cards", "Karte", "Karten")} ${yrs} ${T("name a man of this name as", "nennen einen Mann dieses Namens als")} <span lang="de">${esc(x.trade.join(", "))}</span>. ${T("That fits the trade or guild in our files", "Das passt zu Beruf oder Zunft in unseren Akten")} (<span lang="de">${esc(x.guild.join("; "))}</span>).${x.note ? ` ${T("Only possible", "Nur möglich")}: <span lang="de">${esc(x.note)}</span>.` : ""}</p>
-      <ul class="hgbc">${x.cards.map((c) => `<li><p class="small"><b>${c.y}</b> · ${esc(c.address)} · <code>${esc(c.dossier)}</code> <button type="button" class="linkish" data-copy="${esc(c.dossier)}">${T("copy number", "Nummer kopieren")}</button></p><p class="hgbt" lang="de">${esc(c.text)}</p></li>`).join("")}</ul>
+      <ul class="hgbc">${x.cards.map((c) => `<li><p class="small"><b>${c.y}</b> · <a href="${HGB_URL}#dossier=${encodeURIComponent(c.dossier)}&amp;card=${encodeURIComponent(c.id)}" target="_blank" rel="noopener">${esc(c.address || c.dossier)} ↗</a> <span class="muted">${esc(c.dossier)}</span></p><p class="hgbt" lang="de">${esc(c.text)}</p></li>`).join("")}</ul>
       ${x.n > x.cards.length ? `<p class="small muted">${T(`The ${x.cards.length} cards nearest to 1476, one per house first.`, `Gezeigt sind ${x.cards.length} Karten, zuerst eine pro Haus, dann die nächsten an 1476.`)}</p>` : ""}
-      <p class="small muted">${T("Matched by rule from name, time and trade; whether it is the same man has not been checked one by one. A card may name him as owner, neighbour or creditor. The text of the cards was read by machine. Search the number at", "Nach Name, Zeit und Beruf automatisch zugeordnet; ob es derselbe Mann ist, ist nicht einzeln geprüft. Eine Karte kann ihn als Besitzer, Nachbarn oder Gläubiger nennen. Der Kartentext ist maschinell gelesen. Die Nummer lässt sich suchen in")} <a href="${HGB_URL}" target="_blank" rel="noopener">Basler Liegenschaften 1400–1700 ↗</a> (Prada Ziegler 2026).</p></section>`;
+      <p class="small muted">${T("Matched by rule from name, time and trade; whether it is the same man has not been checked one by one. A card may name him as owner, neighbour or creditor. The text of the cards was read by machine. The links open the card at its house in", "Nach Name, Zeit und Beruf automatisch zugeordnet; ob es derselbe Mann ist, ist nicht einzeln geprüft. Eine Karte kann ihn als Besitzer, Nachbarn oder Gläubiger nennen. Der Kartentext ist maschinell gelesen. Die Links öffnen die Karte beim Haus in")} <a href="${HGB_URL}" target="_blank" rel="noopener">Basler Liegenschaften 1400–1700 ↗</a> (Prada Ziegler 2026).</p></section>`;
   }
   function regRow(e) {
     const roles = (e.r || []).slice(0, 3).map(([r]) => r).join(", ");
@@ -441,7 +441,6 @@
       ${e.g ? `<div class="emap" id="map"></div>` : ""}
       <h2>${T("Mentions", "Nennungen")}</h2><div class="list">${state.index.docs.filter((d) => byDoc.has(d.id)).map((d) => docRow(d, byDoc.get(d.id).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 40).map(([n, s]) =>
         `<a class="hit" href="${docHref(d.id, n)}/claude-opus-5-5"><span class="muted small">${T("Photo", "Aufnahme")} ${n}</span> ${esc(line(d.id, n, s))}</a>`).join("") + (byDoc.get(d.id).length > 40 ? `<span class="small muted">+ ${byDoc.get(d.id).length - 40}</span>` : ""))).join("")}</div>${hgb[id] ? hgbBox(hgb[id]) : ""}</article>`;
-    app.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", () => navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = T("copied", "kopiert"); }).catch(() => { getSelection().selectAllChildren(b.previousElementSibling); })));
     if (e.g) drawMap(document.getElementById("map"), [e], true);
   }
   /* the names of a document, most mentioned first */

@@ -3,8 +3,9 @@
     python scripts/land_register.py CACHE      # CACHE: folder for the four files of the site, fetched when missing
 
 Source: Basler Liegenschaften 1400-1700 Interaktiv (github.com/DHBern/basler-liegenschaften-interaktiv), which holds the
-persons and the text of 75,000 index cards. Its person numbers may change with every build, the number of the dossier does not;
-so only the dossier, the year and the text of the card are kept.
+persons and the text of 75,000 index cards. Its person numbers may change with every build, the numbers of dossier and card do
+not; so the dossier, the card (without the date of the export at its end), the year and the text are kept. The site opens them at
+#dossier=...&card=...
 
 A man is linked when (1) forename and surname agree after folding (register_keys.person_key), (2) a card of 1460-1495 names him
 and (3) the trade on his cards belongs to the guild, or is the trade, under which our lists have him. The name alone is not
@@ -13,7 +14,7 @@ Grade «wahrscheinlich»; «möglich» when the nearest card lies before 1464 or
 registers/person_names.json, "hgb": "drop" (name: reason), "possible" (name: reason), "not" (name: dossiers of somebody else).
 Run it again after economy/economy.json has changed, then register.py and build_site.py.
 """
-import collections, json, random, sys, urllib.request
+import collections, json, random, re, sys, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "scripts"))
 from register_keys import person_key  # noqa: E402
@@ -94,7 +95,7 @@ for k, m in sorted(men.items(), key=lambda kv: kv[1]["name"]):
     other = len(c) - len(fit)
     out[k] = {"name": m["name"], "grade": "möglich" if note else "wahrscheinlich", **({"note": note} if note else {}), "trade": [o for o, _ in occ.most_common()], "guild": sorted(g & {z for x in fit for z in x[2]}),
               "years": [min(DOC[d]["y"] for d in ds), max(DOC[d]["y"] for d in ds)], "n": len(ds), **({"other": other} if other else {}),
-              "cards": [{"dossier": DOC[d]["dossier"], "address": ADR.get(DOC[d]["dossier"], ""), "y": DOC[d]["y"], "text": " ".join(DOC[d]["txt"].split()), "img": DOC[d]["img"][0]} for d in sorted(pick, key=lambda d: (DOC[d]["y"], d))]}
+              "cards": [{"id": re.sub(r"_\d{8}$", "", d), "dossier": DOC[d]["dossier"], "address": ADR.get(DOC[d]["dossier"], ""), "y": DOC[d]["y"], "text": " ".join(DOC[d]["txt"].split()), "img": DOC[d]["img"][0]} for d in sorted(pick, key=lambda d: (DOC[d]["y"], d))]}
 (ROOT / "registers/hgb.json").write_text(json.dumps({"source": SITE, "persons": out}, ensure_ascii=False, indent=1), encoding="utf-8")
 hit = sum(any(g & x for x in c) for g, c in both); random.seed(1); gs = [g for g, _ in both]; ch = 0
 for _ in range(500):
