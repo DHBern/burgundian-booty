@@ -119,5 +119,31 @@
 "dates": "um 1430–1481/84",
 "grade": "möglich"
 }
+],
+"hgb": {
+"drop": {
+"Hans Müller": "16 Namensvettern, bei uns Fuhrleute aus Baden und Luzern",
+"Hans Vischer": "23 Namensvettern",
+"Hans Scherer": "10 Namensvettern, Name kann der Beruf sein",
+"Hans Murer": "9 Namensvettern, nur ein Wirt 1487",
+"Ulrich Fischer": "Bäckerknecht im Spital, dort Kornmesser",
+"Henny Scholer": "Koch, dort Stampfer 1461"
+},
+"possible": {
+"Hans Zimmermann": "häufiger Name",
+"Hans Bischoff": "häufiger Name",
+"Heini Schreiber": "dort meist Schriberlin",
+"Jörg Müller": "häufiger Name",
+"Hans Wagner": "häufiger Name",
+"Hans Blorer": "dort auch Blaser gelesen",
+"Hans Röyll": "dort meist Ressli",
+"Hans Stahel": "häufiger Name, nur Karten von 1461",
+"Heinrich Keller": "häufiger Name"
+},
+"not": {
+"Hans von Muspach": [
+"HGB_1_122_050"
 ]
+}
+}
 }

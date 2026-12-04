@@ -47,6 +47,7 @@ Vorbehalte: Die Abschrift gleicht die Schreibung teils an («Solothurn» statt �
 | `regests/drafts.jsonl` | Überschrift und Regest pro Dokument (`scripts/regest.py`) |
 | `entities/claude-opus-5-5.jsonl` | Personen, Orte, Körperschaften, Daten in jeder Lesung (`scripts/ner.py`, Job `ops/ner_job.sh`), Format wie bei den Missiven |
 | `registers/` | Register (`scripts/register.py`); von Hand: `person_names.json` (HLS), `org_names.json`; Koordinaten: `scripts/geocode_places.py` |
+| `registers/hgb.json` | Verknüpfung mit dem Historischen Grundbuch Basel (`scripts/land_register.py`, Regel im Kopf des Skripts); von Hand: Abschnitt `hgb` in `person_names.json` |
 | `economy/claude-opus-5-5.jsonl` | Geldposten, Beutestücke, Mannschaft (`scripts/economy.py`, Job `ops/economy_job.sh`) |
 | `economy/economy.json`, `economy/sums.json` | aufbereitet für die Werkbank, Prüfung gegen die Summen der Schreiber (`scripts/build_economy.py`, Beträge: `scripts/amounts.py`); von Hand: `economy/corrections.json` |
 | `prompts/stabs_page_v1.md` | Anweisung an die Modelle |

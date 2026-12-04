@@ -9,13 +9,14 @@ Persons  one entry per name: forename and surname folded (Hanns/Johannes/Hans, M
          registers/person_names.json (by hand) joins spellings the folding cannot, and holds the links to the HLS.
 Orgs     one entry per name after registers/org_names.json.
 Nothing is checked beyond these three files.
+The links to the land register of Basel come from registers/hgb.json (scripts/land_register.py).
 """
 import collections, json, re, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]; sys.path.insert(0, str(ROOT / "scripts")); RD = "claude-opus-5-5"
 load = lambda p: json.loads((ROOT / p).read_text(encoding="utf-8")) if (ROOT / p).exists() else {}
 D = load("data/documents.json")["documents"]; WHERE = {k: (d["id"], i + 1) for d in D for i, k in enumerate(d["pages"])}
-PL, PE, OR = load("registers/place_names.json"), load("registers/person_names.json"), load("registers/org_names.json")
+PL, PE, OR = load("registers/place_names.json"), load("registers/person_names.json"), load("registers/org_names.json"); HGB = load("registers/hgb.json").get("persons", {})
 from register_keys import FORE, TITLE, fold, person_key, strip  # noqa: E402
 
 
@@ -74,6 +75,8 @@ for kind, fn in (("place", "places"), ("person", "persons"), ("org", "orgs")):
             for h in PE.get("hls", []):
                 if person_key(h["name"]) == key:
                     e.setdefault("candidates", []).append({k: h[k] for k in ("hls", "label", "dates", "grade", "note") if h.get(k)})
+            if key in HGB:
+                e["hgb"] = {"key": key, "grade": HGB[key]["grade"]}
         out[f"{kind}-{s}" + (f"-{ids[s]}" if ids[s] > 1 else "")] = e
     (ROOT / f"registers/{fn}.json").write_text(json.dumps({"reader": RD, "entries": out}, ensure_ascii=False, indent=0), encoding="utf-8")
-    print(fn, len(out), "entries,", sum(e["mentions"] for e in out.values()), "mentions", {"place": f"{sum('geo' in e for e in out.values())} with coordinates", "person": f"{sum('candidates' in e for e in out.values())} with HLS, {sum(bool(e.get('one')) for e in out.values())} single names", "org": ""}[kind])
+    print(fn, len(out), "entries,", sum(e["mentions"] for e in out.values()), "mentions", {"place": f"{sum('geo' in e for e in out.values())} with coordinates", "person": f"{sum('candidates' in e for e in out.values())} with HLS, {sum('hgb' in e for e in out.values())} in the land register, {sum(bool(e.get('one')) for e in out.values())} single names", "org": ""}[kind])

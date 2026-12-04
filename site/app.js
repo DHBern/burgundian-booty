@@ -327,10 +327,21 @@
     }
     if (zoomTo) map.setView(entries[0].g, 9); else map.fitBounds(L.latLngBounds(b.filter((g) => g[0] > 45.8 && g[0] < 49.8 && g[1] > 5 && g[1] < 11.5)), { padding: [20, 20] });
   }
+  /* the Historical Land Register of Basel: the site has no address for a single house, so the number of the dossier is there to copy */
+  const HGB_URL = "https://dhbern.github.io/basler-liegenschaften-interaktiv/";
+  const hbGrade = (g) => (g === "möglich" ? T("possible", "möglich") : T("likely", "wahrscheinlich"));
+  function hgbBox(x) {
+    const yrs = x.years[0] === x.years[1] ? x.years[0] : `${x.years[0]}–${x.years[1]}`;
+    return `<section class="hgb"><h2>${T("In the land register of Basel", "Im Historischen Grundbuch Basel")} <span class="grade g-${esc(x.grade)}">${hbGrade(x.grade)}</span></h2>
+      <p>${num(x.n)} ${P(x.n, "card", "cards", "Karte", "Karten")} ${yrs} ${T("name a man of this name as", "nennen einen Mann dieses Namens als")} <span lang="de">${esc(x.trade.join(", "))}</span>. ${T("That fits the trade or guild in our files", "Das passt zu Beruf oder Zunft in unseren Akten")} (<span lang="de">${esc(x.guild.join("; "))}</span>).${x.note ? ` ${T("Only possible", "Nur möglich")}: <span lang="de">${esc(x.note)}</span>.` : ""}</p>
+      <ul class="hgbc">${x.cards.map((c) => `<li><p class="small"><b>${c.y}</b> · ${esc(c.address)} · <code>${esc(c.dossier)}</code> <button type="button" class="linkish" data-copy="${esc(c.dossier)}">${T("copy number", "Nummer kopieren")}</button></p><p class="hgbt" lang="de">${esc(c.text)}</p></li>`).join("")}</ul>
+      ${x.n > x.cards.length ? `<p class="small muted">${T(`The ${x.cards.length} cards nearest to 1476, one per house first.`, `Gezeigt sind ${x.cards.length} Karten, zuerst eine pro Haus, dann die nächsten an 1476.`)}</p>` : ""}
+      <p class="small muted">${T("Matched by rule from name, time and trade; whether it is the same man has not been checked one by one. A card may name him as owner, neighbour or creditor. The text of the cards was read by machine. Search the number at", "Nach Name, Zeit und Beruf automatisch zugeordnet; ob es derselbe Mann ist, ist nicht einzeln geprüft. Eine Karte kann ihn als Besitzer, Nachbarn oder Gläubiger nennen. Der Kartentext ist maschinell gelesen. Die Nummer lässt sich suchen in")} <a href="${HGB_URL}" target="_blank" rel="noopener">Basler Liegenschaften 1400–1700 ↗</a> (Prada Ziegler 2026).</p></section>`;
+  }
   function regRow(e) {
     const roles = (e.r || []).slice(0, 3).map(([r]) => r).join(", ");
     const forms = e.f.slice(0, 5).map(([f]) => f).join(", ");
-    return `<div class="row rrow2"><span class="body"><a class="who" href="${entryHref(e.id)}">${esc(e.n)}</a>${e.c ? ` <span class="badge">HLS ${esc(e.c[0].grade)}</span>` : ""}
+    return `<div class="row rrow2"><span class="body"><a class="who" href="${entryHref(e.id)}">${esc(e.n)}</a>${e.c ? ` <span class="badge">HLS ${esc(e.c[0].grade)}</span>` : ""}${e.hb ? ` <span class="badge auto">${T("Land register", "Grundbuch")} ${hbGrade(e.hb)}</span>` : ""}
       ${roles ? `<span class="small muted" lang="de">${esc(roles)}</span>` : ""}<span class="reg small" lang="und">${esc(forms)}</span></span>
       <span class="num small">${num(e.m)} ${P(e.m, "mention", "mentions", "Nennung", "Nennungen")}<br>${num(nDocs(e))} ${P(nDocs(e), "document", "documents", "Dokument", "Dokumente")}</span></div>`;
   }
@@ -350,7 +361,7 @@
       <p>${intro}</p><p class="small muted">${T("Tagged by Claude Sonnet 5.5 in the Claude Opus reading and joined by rule; nobody has checked the entries. The transcription and the original it copies both count.", "Von Claude Sonnet 5.5 in der Lesung von Claude Opus ausgezeichnet und nach Regeln zusammengeführt; niemand hat die Einträge geprüft. Abschrift und Original zählen beide.")}</p></section>
       ${kind === "place" ? `<div id="maplayers" class="sbar"></div><div class="bigmap" id="map"></div><p class="small muted" id="mapnote"></p>` : ""}
       <div class="filters"><input id="rq" type="search" value="${esc(params.get("q") || "")}" placeholder="${T("Filter by name, spelling, occupation…", "Nach Name, Schreibung, Beruf filtern…")}" aria-label="${T("Filter", "Filtern")}">
-        <select id="rs" aria-label="${T("Order", "Reihenfolge")}"><option value="m">${T("most mentions first", "häufigste zuerst")}</option><option value="a">${T("alphabetical", "alphabetisch")}</option></select><span id="rc" class="small muted"></span></div>
+        <select id="rs" aria-label="${T("Order", "Reihenfolge")}"><option value="m">${T("most mentions first", "häufigste zuerst")}</option><option value="a">${T("alphabetical", "alphabetisch")}</option></select>${kind === "person" ? `<label class="small"><input type="checkbox" id="rh" ${params.get("hgb") ? "checked" : ""}> ${T("only with the land register", "nur mit Grundbuch")}</label> ` : ""}<span id="rc" class="small muted"></span></div>
       <div class="list" id="rl"></div><p><button type="button" class="linkish" id="rm" hidden>${T("Show more", "Mehr anzeigen")}</button></p>`;
     const $ = (i) => document.getElementById(i);
     let shown = 150;
@@ -358,12 +369,12 @@
     const draw = () => {
       const terms = parseQuery($("rq").value, true);
       const hay = (e) => e.h || (e.h = normText([e.n, ...e.f.map((x) => x[0]), ...(e.r || []).map((x) => x[0])].join(" \n "), true).s);
-      const rows = all.filter((e) => terms.every((t) => hay(e).includes(t))).sort($("rs").value === "a" ? (a, b) => sortName(a).localeCompare(sortName(b), "de") : (a, b) => b.m - a.m || sortName(a).localeCompare(sortName(b), "de"));
+      const rows = all.filter((e) => (!$("rh")?.checked || e.hb) && terms.every((t) => hay(e).includes(t))).sort($("rs").value === "a" ? (a, b) => sortName(a).localeCompare(sortName(b), "de") : (a, b) => b.m - a.m || sortName(a).localeCompare(sortName(b), "de"));
       $("rc").textContent = `${num(rows.length)} ${kindName(kind, rows.length)}`;
       $("rl").innerHTML = rows.slice(0, shown).map(regRow).join("") || `<p class="empty">${T("Nothing found.", "Nichts gefunden.")}</p>`;
       $("rm").hidden = rows.length <= shown;
     };
-    $("rq").addEventListener("input", () => { shown = 150; draw(); }); $("rs").addEventListener("change", draw);
+    $("rq").addEventListener("input", () => { shown = 150; draw(); }); $("rs").addEventListener("change", draw); $("rh")?.addEventListener("change", () => { shown = 150; draw(); });
     $("rm").addEventListener("click", () => { shown += 300; draw(); });
     app.querySelectorAll("[data-k]").forEach((b) => b.addEventListener("click", () => { location.hash = b.dataset.k === "org" ? "#/names?k=org" : "#/names"; }));
     draw();
@@ -374,7 +385,7 @@
     const r = await loadReg(), e = r[id];
     if (!e) { app.innerHTML = `<p>${T("No entry", "Kein Eintrag")} ${esc(id)}. <a href="#/names">${T("Names", "Namen")}</a></p>`; return; }
     setNav(e.k === "place" ? "places" : "names");
-    const tx = await searchTexts("claude-opus-5-5").catch(() => ({}));
+    const [tx, hgb] = await Promise.all([searchTexts("claude-opus-5-5").catch(() => ({})), e.hb ? json("data/hgb.json").catch(() => ({})) : {}]);
     if (location.hash !== entryHref(id)) return;
     const byDoc = new Map();
     for (const [d, n, s] of e.p) { if (!byDoc.has(d)) byDoc.set(d, []); byDoc.get(d).push([n, s]); }
@@ -392,7 +403,8 @@
       ${e.k === "person" && e.one ? `<p class="small muted">${T("Only a forename or byname: the entry holds the mentions of one document.", "Nur ein Vor- oder Beiname: Der Eintrag fasst die Nennungen eines einzigen Dokuments.")}</p>` : ""}
       ${e.g ? `<div class="emap" id="map"></div>` : ""}
       <h2>${T("Mentions", "Nennungen")}</h2><div class="list">${state.index.docs.filter((d) => byDoc.has(d.id)).map((d) => docRow(d, byDoc.get(d.id).sort((a, b) => a[0] - b[0] || a[1] - b[1]).slice(0, 40).map(([n, s]) =>
-        `<a class="hit" href="${docHref(d.id, n)}/claude-opus-5-5"><span class="muted small">${T("Photo", "Aufnahme")} ${n}</span> ${esc(line(d.id, n, s))}</a>`).join("") + (byDoc.get(d.id).length > 40 ? `<span class="small muted">+ ${byDoc.get(d.id).length - 40}</span>` : ""))).join("")}</div></article>`;
+        `<a class="hit" href="${docHref(d.id, n)}/claude-opus-5-5"><span class="muted small">${T("Photo", "Aufnahme")} ${n}</span> ${esc(line(d.id, n, s))}</a>`).join("") + (byDoc.get(d.id).length > 40 ? `<span class="small muted">+ ${byDoc.get(d.id).length - 40}</span>` : ""))).join("")}</div>${hgb[id] ? hgbBox(hgb[id]) : ""}</article>`;
+    app.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", () => navigator.clipboard.writeText(b.dataset.copy).then(() => { b.textContent = T("copied", "kopiert"); }).catch(() => { getSelection().selectAllChildren(b.previousElementSibling); })));
     if (e.g) drawMap(document.getElementById("map"), [e], true);
   }
   /* the names of a document, most mentioned first */

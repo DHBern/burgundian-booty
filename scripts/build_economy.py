@@ -115,6 +115,8 @@ def rec(kind, r, d, i, k, c):
     p = BYKEY.get(person_key(s("wer"))) if s("wer") else None
     if p:
         o["p"] = p
+    if p and kind == "leute" and PERS[p].get("hgb") and s("ga") not in ("Eidgenossen", "Amt") and c not in ("fugger", "jahr"):
+        o["hb"] = PERS[p]["hgb"]["grade"]          # a man of that name and trade is in the land register of Basel
     if kind != "leute" and s("b"):
         o["b"] = s("b"); v = parse(s("b"))
         if v:

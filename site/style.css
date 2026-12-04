@@ -564,3 +564,6 @@ path.lf-place.ly { stroke: var(--loot2); fill: var(--loot2); }
 :root[data-theme="dark"] .leaflet-tile-pane { filter: grayscale(.8) invert(1) brightness(.8) contrast(.9); }
 .search > section { min-width: 0; }
 @media (max-width: 640px) { .tiles { grid-template-columns: 1fr 1fr; } .tile b { font-size: 1.1rem; } .grp select { max-width: 60vw; } }
+.hgb { margin-top: 28px; } .hgb h2 .grade { vertical-align: middle; font-weight: normal; }
+.hgbc { list-style: none; padding: 0; margin: 0; } .hgbc li { border-top: 1px solid var(--line); padding: 8px 0; } .hgbc p { margin: 0; }
+.hgbt { font-family: var(--text-font); line-height: 1.45; overflow-wrap: anywhere; }

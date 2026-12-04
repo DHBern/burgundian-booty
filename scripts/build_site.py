@@ -126,7 +126,11 @@ def main():
             if e["kind"] == "person" and not e.get("one"):
                 w = e["name"].split(); x["s"] = " ".join(w[1:] + w[:1]) if len(w) > 1 else e["name"]
             out[i] = x
+            if e.get("hgb"):
+                x["hb"] = e["hgb"]["grade"]
         dump(OUT / "registers.json", out)
+        hgb = load("registers/hgb.json")["persons"] if (ROOT / "registers/hgb.json").exists() else {}
+        dump(OUT / "hgb.json", {i: {**hgb[e["hgb"]["key"]], "cards": [{k: v for k, v in c.items() if k != "img"} for c in hgb[e["hgb"]["key"]]["cards"]]} for i, e in reg.items() if e.get("hgb")})
     dump(OUT / "readers.json", readers)
     eco = (ROOT / "economy/economy.json").exists()
     if eco:

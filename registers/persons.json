@@ -2189,7 +2189,11 @@
 "Knecht des Bernhard Sürlin",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|piskhof",
+"grade": "möglich"
+}
 },
 "person-ulrich-meltinger": {
 "kind": "person",
@@ -5327,7 +5331,11 @@
 "Söldner",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|uakner",
+"grade": "möglich"
+}
 },
 "person-hans-zum-gold": {
 "kind": "person",
@@ -5820,7 +5828,11 @@
 "Knecht der Niederländer",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|fon kilkhen",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-gartner": {
 "kind": "person",
@@ -5903,7 +5915,11 @@
 "Vager",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|kartner",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-marsteller": {
 "kind": "person",
@@ -7064,7 +7080,11 @@
 "names": [
 "Hans Müntzer",
 "Hans Münzer"
-]
+],
+"hgb": {
+"key": "hans|munzer",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-buser": {
 "kind": "person",
@@ -7151,7 +7171,11 @@
 "im Salzhaus",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|puser",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-strub": {
 "kind": "person",
@@ -7428,7 +7452,11 @@
 "Meister",
 2
 ]
-]
+],
+"hgb": {
+"key": "konrad|tuki",
+"grade": "wahrscheinlich"
+}
 },
 "person-andreas-ruttenzwig": {
 "kind": "person",
@@ -7985,7 +8013,11 @@
 ],
 "names": [
 "Hans Banwart"
-]
+],
+"hgb": {
+"key": "hans|panuart",
+"grade": "möglich"
+}
 },
 "person-hans-ber": {
 "kind": "person",
@@ -8389,7 +8421,11 @@
 ],
 "names": [
 "Lienhard Im Hag"
-]
+],
+"hgb": {
+"key": "lienhard|im hak",
+"grade": "möglich"
+}
 },
 "person-lienhard-stoll": {
 "kind": "person",
@@ -9697,7 +9733,11 @@
 "Söldner",
 1
 ]
-]
+],
+"hgb": {
+"key": "klaus|husman",
+"grade": "wahrscheinlich"
+}
 },
 "person-klaus-meiger": {
 "kind": "person",
@@ -9809,7 +9849,11 @@
 "Rebmann",
 1
 ]
-]
+],
+"hgb": {
+"key": "konrad|fon lil",
+"grade": "wahrscheinlich"
+}
 },
 "person-lorenz-stubenweg": {
 "kind": "person",
@@ -9982,7 +10026,11 @@
 "grade": "wahrscheinlich",
 "note": "laut HLS Teilnehmer an der Schlacht bei Grandson"
 }
-]
+],
+"hgb": {
+"key": "peter|piskhof",
+"grade": "wahrscheinlich"
+}
 },
 "person-stefan-sevogel": {
 "kind": "person",
@@ -10177,7 +10225,11 @@
 "Fuhrmann",
 2
 ]
-]
+],
+"hgb": {
+"key": "ulrich|hapertur",
+"grade": "wahrscheinlich"
+}
 },
 "person-burkhard-von-ramstein": {
 "kind": "person",
@@ -10918,7 +10970,11 @@
 "Zimmermann",
 2
 ]
-]
+],
+"hgb": {
+"key": "hans|fon muspakh",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-von-sennheim": {
 "kind": "person",
@@ -11474,7 +11530,11 @@
 461,
 481
 ]
-]
+],
+"hgb": {
+"key": "heinrich|klinkenperk",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-koch": {
 "kind": "person",
@@ -11568,7 +11628,11 @@
 "Hafner",
 2
 ]
-]
+],
+"hgb": {
+"key": "jakob|has",
+"grade": "wahrscheinlich"
+}
 },
 "person-jakob-beham": {
 "kind": "person",
@@ -12061,7 +12125,11 @@
 ],
 "names": [
 "Lorenz Bruggmüller"
-]
+],
+"hgb": {
+"key": "lorenz|prukmuler",
+"grade": "wahrscheinlich"
+}
 },
 "person-meinrad-schutz": {
 "kind": "person",
@@ -12279,7 +12347,11 @@
 ],
 "names": [
 "Peter Kusnagel"
-]
+],
+"hgb": {
+"key": "peter|kusnakel",
+"grade": "wahrscheinlich"
+}
 },
 "person-ulrich-mangolt": {
 "kind": "person",
@@ -12684,7 +12756,11 @@
 238,
 254
 ]
-]
+],
+"hgb": {
+"key": "berchtold|muler",
+"grade": "wahrscheinlich"
+}
 },
 "person-eberhard-wyninger": {
 "kind": "person",
@@ -12785,7 +12861,11 @@
 "Knecht des Huglin Bertschi",
 1
 ]
-]
+],
+"hgb": {
+"key": "erhard|fon fakh",
+"grade": "wahrscheinlich"
+}
 },
 "person-balthasar": {
 "kind": "person",
@@ -14237,7 +14317,11 @@
 "Koch",
 2
 ]
-]
+],
+"hgb": {
+"key": "hans|rink",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-rotlin": {
 "kind": "person",
@@ -14565,7 +14649,11 @@
 ],
 "names": [
 "Hans Sprünglin"
-]
+],
+"hgb": {
+"key": "hans|sprunklin",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-stosskorb": {
 "kind": "person",
@@ -14620,7 +14708,11 @@
 "Venner",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|stoskorp",
+"grade": "möglich"
+}
 },
 "person-hans-winbrenner": {
 "kind": "person",
@@ -14762,7 +14854,11 @@
 444,
 470
 ]
-]
+],
+"hgb": {
+"key": "hans|zimerman",
+"grade": "möglich"
+}
 },
 "person-heinrich-valckner": {
 "kind": "person",
@@ -14836,7 +14932,11 @@
 358,
 373
 ]
-]
+],
+"hgb": {
+"key": "heinrich|keler",
+"grade": "möglich"
+}
 },
 "person-heinrich-rieher": {
 "kind": "person",
@@ -14883,7 +14983,11 @@
 "Herr",
 1
 ]
-]
+],
+"hgb": {
+"key": "heinrich|riher",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-roteler": {
 "kind": "person",
@@ -15099,7 +15203,11 @@
 832,
 851
 ]
-]
+],
+"hgb": {
+"key": "hermann|sitenstiker",
+"grade": "möglich"
+}
 },
 "person-huglin-wechter": {
 "kind": "person",
@@ -15203,7 +15311,11 @@
 "Maler",
 2
 ]
-]
+],
+"hgb": {
+"key": "jakob|stol",
+"grade": "wahrscheinlich"
+}
 },
 "person-jorg-scherer": {
 "kind": "person",
@@ -15378,7 +15490,11 @@
 ],
 "names": [
 "Klaus Amman"
-]
+],
+"hgb": {
+"key": "klaus|aman",
+"grade": "möglich"
+}
 },
 "person-klaus-hellinger": {
 "kind": "person",
@@ -15894,7 +16010,11 @@
 "Zeuge",
 1
 ]
-]
+],
+"hgb": {
+"key": "rudolf|fokt",
+"grade": "wahrscheinlich"
+}
 },
 "person-ulrich-eltinger": {
 "kind": "person",
@@ -16170,7 +16290,11 @@
 ],
 "names": [
 "Andreas von Ulm"
-]
+],
+"hgb": {
+"key": "andreas|fon ulm",
+"grade": "wahrscheinlich"
+}
 },
 "person-andres-gurtler": {
 "kind": "person",
@@ -16550,7 +16674,11 @@
 "Säckler",
 1
 ]
-]
+],
+"hgb": {
+"key": "felix|hurni",
+"grade": "möglich"
+}
 },
 "person-felix-buler": {
 "kind": "person",
@@ -18379,7 +18507,11 @@
 "Zeuge",
 2
 ]
-]
+],
+"hgb": {
+"key": "hans|fon hal",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-von-mechel": {
 "kind": "person",
@@ -18417,7 +18549,11 @@
 "Krämer",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|fon mekhel",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-von-oltingen": {
 "kind": "person",
@@ -19021,7 +19157,11 @@
 "Rebmann",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|lamprekht",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-leidgeb": {
 "kind": "person",
@@ -19313,7 +19453,11 @@
 882,
 894
 ]
-]
+],
+"hgb": {
+"key": "hans|plorer",
+"grade": "möglich"
+}
 },
 "person-hans-blower": {
 "kind": "person",
@@ -19377,7 +19521,11 @@
 292,
 304
 ]
-]
+],
+"hgb": {
+"key": "hans|poklin",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-brattler": {
 "kind": "person",
@@ -19660,7 +19808,11 @@
 "Scherer",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|stahel",
+"grade": "möglich"
+}
 },
 "person-hans-starck": {
 "kind": "person",
@@ -19812,7 +19964,11 @@
 "Karrer",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|sur",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-tannhuser": {
 "kind": "person",
@@ -20303,7 +20459,11 @@
 659,
 670
 ]
-]
+],
+"hgb": {
+"key": "heinrich|krik",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-muller": {
 "kind": "person",
@@ -20490,7 +20650,11 @@
 ],
 "names": [
 "Heinrich Brünlin"
-]
+],
+"hgb": {
+"key": "heinrich|prunlin",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-rotly": {
 "kind": "person",
@@ -20961,7 +21125,11 @@
 1539,
 1550
 ]
-]
+],
+"hgb": {
+"key": "jost|skhenk",
+"grade": "wahrscheinlich"
+}
 },
 "person-jos-schmidt": {
 "kind": "person",
@@ -21049,7 +21217,11 @@
 "Goldschmied",
 1
 ]
-]
+],
+"hgb": {
+"key": "jost|spalt",
+"grade": "wahrscheinlich"
+}
 },
 "person-caspar-egerkinger": {
 "kind": "person",
@@ -21559,7 +21731,11 @@
 "Schneider",
 1
 ]
-]
+],
+"hgb": {
+"key": "konrad|puser",
+"grade": "wahrscheinlich"
+}
 },
 "person-konrad-sigrist": {
 "kind": "person",
@@ -21821,7 +21997,11 @@
 ],
 "names": [
 "Lorenz Sydelman"
-]
+],
+"hgb": {
+"key": "lorenz|sitelman",
+"grade": "wahrscheinlich"
+}
 },
 "person-ludwig-vederlin": {
 "kind": "person",
@@ -21888,7 +22068,11 @@
 230,
 243
 ]
-]
+],
+"hgb": {
+"key": "ludwig|piker",
+"grade": "wahrscheinlich"
+}
 },
 "person-ludwig-weber": {
 "kind": "person",
@@ -21990,7 +22174,11 @@
 396,
 409
 ]
-]
+],
+"hgb": {
+"key": "martin|fister",
+"grade": "wahrscheinlich"
+}
 },
 "person-martin-langmesser": {
 "kind": "person",
@@ -22018,7 +22206,11 @@
 559,
 576
 ]
-]
+],
+"hgb": {
+"key": "martin|lankmeser",
+"grade": "wahrscheinlich"
+}
 },
 "person-martin-meltinger": {
 "kind": "person",
@@ -22150,7 +22342,11 @@
 "Knecht des Bernhard Sürlin",
 1
 ]
-]
+],
+"hgb": {
+"key": "michael|strus",
+"grade": "möglich"
+}
 },
 "person-paul-jaggi": {
 "kind": "person",
@@ -23290,7 +23486,11 @@
 ],
 "names": [
 "Andres Wechter"
-]
+],
+"hgb": {
+"key": "andreas|uekhter",
+"grade": "möglich"
+}
 },
 "person-andreas-weltin": {
 "kind": "person",
@@ -23750,7 +23950,11 @@
 125,
 142
 ]
-]
+],
+"hgb": {
+"key": "burkhard|skherner",
+"grade": "wahrscheinlich"
+}
 },
 "person-buss-von-anwil": {
 "kind": "person",
@@ -23902,7 +24106,11 @@
 402,
 417
 ]
-]
+],
+"hgb": {
+"key": "daniel|rosental",
+"grade": "möglich"
+}
 },
 "person-diebold-von-molsheim": {
 "kind": "person",
@@ -29010,7 +29218,11 @@
 "Schlosser",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans erhard|uerlinman",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-albrecht": {
 "kind": "person",
@@ -29328,7 +29540,11 @@
 689,
 700
 ]
-]
+],
+"hgb": {
+"key": "hans|flakh",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-flierbach": {
 "kind": "person",
@@ -29414,7 +29630,11 @@
 ],
 "names": [
 "Hans Voltz"
-]
+],
+"hgb": {
+"key": "hans|folz",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-von-eglisau": {
 "kind": "person",
@@ -29872,7 +30092,11 @@
 ],
 "names": [
 "Hans Frolicher"
-]
+],
+"hgb": {
+"key": "hans|frolikher",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-harst": {
 "kind": "person",
@@ -30018,7 +30242,11 @@
 269,
 282
 ]
-]
+],
+"hgb": {
+"key": "hans|hilman",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-heiniman": {
 "kind": "person",
@@ -30254,7 +30482,11 @@
 "Söldner des Hanns Sunnenfro",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|isenflam",
+"grade": "möglich"
+}
 },
 "person-hans-itten": {
 "kind": "person",
@@ -30811,7 +31043,11 @@
 "Kornmesser",
 2
 ]
-]
+],
+"hgb": {
+"key": "hans|loli",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-lopy": {
 "kind": "person",
@@ -31202,7 +31438,11 @@
 142,
 156
 ]
-]
+],
+"hgb": {
+"key": "hans|perkhtolt",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-berner": {
 "kind": "person",
@@ -31594,7 +31834,11 @@
 382,
 394
 ]
-]
+],
+"hgb": {
+"key": "hans|rezer",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-rindal": {
 "kind": "person",
@@ -31683,7 +31927,11 @@
 ],
 "names": [
 "Hans Röyl"
-]
+],
+"hgb": {
+"key": "hans|roil",
+"grade": "möglich"
+}
 },
 "person-hans-romer": {
 "kind": "person",
@@ -31739,7 +31987,11 @@
 "Krämer",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|rot",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-rucker": {
 "kind": "person",
@@ -32008,7 +32260,11 @@
 506,
 522
 ]
-]
+],
+"hgb": {
+"key": "hans|skhafner",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-scheidecker": {
 "kind": "person",
@@ -32284,7 +32540,11 @@
 "der Junge",
 1
 ]
-]
+],
+"hgb": {
+"key": "hans|spenkler",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-spiser": {
 "kind": "person",
@@ -33217,7 +33477,11 @@
 "Zeuge",
 1
 ]
-]
+],
+"hgb": {
+"key": "heinrich|fol",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-von-vach": {
 "kind": "person",
@@ -33325,7 +33589,11 @@
 "Sattler",
 1
 ]
-]
+],
+"hgb": {
+"key": "heinrich|fon sempakh",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-von-diegten": {
 "kind": "person",
@@ -34211,7 +34479,11 @@
 "Schlosser",
 1
 ]
-]
+],
+"hgb": {
+"key": "heinrich|skhlifer",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-schriber": {
 "kind": "person",
@@ -34238,7 +34510,11 @@
 614,
 631
 ]
-]
+],
+"hgb": {
+"key": "heinrich|skhriper",
+"grade": "möglich"
+}
 },
 "person-heinrich-schwangk": {
 "kind": "person",
@@ -34457,7 +34733,11 @@
 0,
 15
 ]
-]
+],
+"hgb": {
+"key": "heinrich|suter",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-damidt": {
 "kind": "person",
@@ -34660,7 +34940,11 @@
 225,
 240
 ]
-]
+],
+"hgb": {
+"key": "heinrich|zeslin",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-zopff": {
 "kind": "person",
@@ -35296,7 +35580,11 @@
 "Söldner des Wilhelm Gygger",
 1
 ]
-]
+],
+"hgb": {
+"key": "jörg|muler",
+"grade": "möglich"
+}
 },
 "person-jorg-brentzig": {
 "kind": "person",
@@ -35410,7 +35698,11 @@
 311,
 328
 ]
-]
+],
+"hgb": {
+"key": "kaspar|eskhenpakh",
+"grade": "wahrscheinlich"
+}
 },
 "person-caspar-hochhertz": {
 "kind": "person",
@@ -35611,7 +35903,11 @@
 338,
 357
 ]
-]
+],
+"hgb": {
+"key": "klaus|fon anternakh",
+"grade": "wahrscheinlich"
+}
 },
 "person-klaus-von-erfurt": {
 "kind": "person",
@@ -35694,7 +35990,11 @@
 156,
 176
 ]
-]
+],
+"hgb": {
+"key": "klaus|fon ofenpurk",
+"grade": "möglich"
+}
 },
 "person-klaus-von-bichs": {
 "kind": "person",
@@ -35806,7 +36106,11 @@
 "Söldner des Peter Hundlibach",
 1
 ]
-]
+],
+"hgb": {
+"key": "klaus|hakast",
+"grade": "wahrscheinlich"
+}
 },
 "person-klaus-haberer": {
 "kind": "person",
@@ -36042,7 +36346,11 @@
 469,
 481
 ]
-]
+],
+"hgb": {
+"key": "klaus|keler",
+"grade": "wahrscheinlich"
+}
 },
 "person-klaus-klebascht": {
 "kind": "person",
@@ -37674,7 +37982,11 @@
 "Söldner",
 1
 ]
-]
+],
+"hgb": {
+"key": "konrad|uishopt",
+"grade": "wahrscheinlich"
+}
 },
 "person-konrad-zimmermann": {
 "kind": "person",
@@ -38985,7 +39297,11 @@
 ],
 "names": [
 "Michel Pfründer"
-]
+],
+"hgb": {
+"key": "michael|frunter",
+"grade": "wahrscheinlich"
+}
 },
 "person-michel-boler": {
 "kind": "person",
@@ -39727,7 +40043,11 @@
 192,
 205
 ]
-]
+],
+"hgb": {
+"key": "peter|skherer",
+"grade": "wahrscheinlich"
+}
 },
 "person-peter-schlosser": {
 "kind": "person",
@@ -40314,7 +40634,11 @@
 ],
 "names": [
 "Stefan Gerster"
-]
+],
+"hgb": {
+"key": "stephan|kerster",
+"grade": "möglich"
+}
 },
 "person-thomas-arntter": {
 "kind": "person",
@@ -40636,7 +40960,11 @@
 "Söldner des Yos Schenck",
 1
 ]
-]
+],
+"hgb": {
+"key": "ulrich|isenflam",
+"grade": "wahrscheinlich"
+}
 },
 "person-ulrich-grempers": {
 "kind": "person",
@@ -40985,7 +41313,11 @@
 389,
 407
 ]
-]
+],
+"hgb": {
+"key": "valentin|kilkenstin",
+"grade": "wahrscheinlich"
+}
 },
 "person-walther-harnesch": {
 "kind": "person",
@@ -41309,7 +41641,11 @@
 "Söldner des Jörg Muller",
 1
 ]
-]
+],
+"hgb": {
+"key": "wilhelm|kiker",
+"grade": "wahrscheinlich"
+}
 },
 "person-wilhelm-wolf": {
 "kind": "person",
@@ -42303,7 +42639,11 @@
 "Söldner",
 1
 ]
-]
+],
+"hgb": {
+"key": "bernhard|zuli",
+"grade": "wahrscheinlich"
+}
 },
 "person-berthold-ysler": {
 "kind": "person",
@@ -42465,7 +42805,11 @@
 1479,
 1500
 ]
-]
+],
+"hgb": {
+"key": "burkhard|fon sirenz",
+"grade": "wahrscheinlich"
+}
 },
 "person-burkhard-von-siritz": {
 "kind": "person",
@@ -42753,7 +43097,11 @@
 325,
 347
 ]
-]
+],
+"hgb": {
+"key": "burkhard|turkhtenhak",
+"grade": "wahrscheinlich"
+}
 },
 "person-burkhard-waltenhein": {
 "kind": "person",
@@ -44277,7 +44625,11 @@
 "Schneider",
 1
 ]
-]
+],
+"hgb": {
+"key": "friedrich|pelz",
+"grade": "wahrscheinlich"
+}
 },
 "person-friedrich-beni": {
 "kind": "person",
@@ -59178,7 +59530,11 @@
 23,
 34
 ]
-]
+],
+"hgb": {
+"key": "hans|feslin",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-philipp-offenburg": {
 "kind": "person",
@@ -61518,7 +61874,11 @@
 307,
 317
 ]
-]
+],
+"hgb": {
+"key": "hans|luz",
+"grade": "möglich"
+}
 },
 "person-hans-mantz": {
 "kind": "person",
@@ -61914,7 +62274,11 @@
 401,
 414
 ]
-]
+],
+"hgb": {
+"key": "hans|nuspaum",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-nusboum": {
 "kind": "person",
@@ -62460,7 +62824,11 @@
 473,
 488
 ]
-]
+],
+"hgb": {
+"key": "hans|prateler",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-brief": {
 "kind": "person",
@@ -63072,7 +63440,11 @@
 390,
 401
 ]
-]
+],
+"hgb": {
+"key": "hans|ruli",
+"grade": "wahrscheinlich"
+}
 },
 "person-hans-ruscher": {
 "kind": "person",
@@ -65516,7 +65888,11 @@
 "Söldner des Steffan Gerster",
 1
 ]
-]
+],
+"hgb": {
+"key": "heinrich|heri",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-hering": {
 "kind": "person",
@@ -67430,7 +67806,11 @@
 5,
 24
 ]
-]
+],
+"hgb": {
+"key": "heinrich|uertenperk",
+"grade": "wahrscheinlich"
+}
 },
 "person-heinrich-wetter": {
 "kind": "person",
@@ -70798,7 +71178,11 @@
 "Koch",
 1
 ]
-]
+],
+"hgb": {
+"key": "klaus|klinpruter",
+"grade": "wahrscheinlich"
+}
 },
 "person-klaus-koch": {
 "kind": "person",
@@ -71338,7 +71722,11 @@
 864,
 876
 ]
-]
+],
+"hgb": {
+"key": "klaus|senker",
+"grade": "wahrscheinlich"
+}
 },
 "person-klaus-seiler": {
 "kind": "person",
@@ -72388,7 +72776,11 @@
 5,
 19
 ]
-]
+],
+"hgb": {
+"key": "konrad|piser",
+"grade": "wahrscheinlich"
+}
 },
 "person-konrad-biderb": {
 "kind": "person",
@@ -72592,7 +72984,11 @@
 259,
 290
 ]
-]
+],
+"hgb": {
+"key": "konrad|skhafner",
+"grade": "möglich"
+}
 },
 "person-konrad-schill": {
 "kind": "person",
@@ -73498,7 +73894,11 @@
 375,
 395
 ]
-]
+],
+"hgb": {
+"key": "lienhard|straspurker",
+"grade": "wahrscheinlich"
+}
 },
 "person-lienhard-truchsess": {
 "kind": "person",
@@ -74056,7 +74456,11 @@
 667,
 682
 ]
-]
+],
+"hgb": {
+"key": "martin|firapent",
+"grade": "möglich"
+}
 },
 "person-martin-virobentz": {
 "kind": "person",
@@ -74560,7 +74964,11 @@
 "Sattler",
 1
 ]
-]
+],
+"hgb": {
+"key": "melchior|zentner",
+"grade": "wahrscheinlich"
+}
 },
 "person-memrott-schutz": {
 "kind": "person",
@@ -75396,7 +75804,11 @@
 25,
 41
 ]
-]
+],
+"hgb": {
+"key": "paul|louenstin",
+"grade": "wahrscheinlich"
+}
 },
 "person-paul-schwitzlin": {
 "kind": "person",
@@ -76008,7 +76420,11 @@
 594,
 605
 ]
-]
+],
+"hgb": {
+"key": "peter|krik",
+"grade": "wahrscheinlich"
+}
 },
 "person-peter-kroutter": {
 "kind": "person",
@@ -78266,7 +78682,11 @@
 850,
 863
 ]
-]
+],
+"hgb": {
+"key": "stoffel|lutin",
+"grade": "wahrscheinlich"
+}
 },
 "person-stoss-korb": {
 "kind": "person",
@@ -80246,7 +80666,11 @@
 898,
 914
 ]
-]
+],
+"hgb": {
+"key": "walther|harniskh",
+"grade": "wahrscheinlich"
+}
 },
 "person-walt-heine": {
 "kind": "person",
