@@ -14,6 +14,9 @@ a=a.parse_args()
 if a.gemini:
     sys.path.insert(0,os.path.expanduser('~/agentic_historian/agentic_historian')); import config
     c=OpenAI(base_url=config.GEMINI_BASE_URL,api_key=config.GEMINI_API_KEY,timeout=300,max_retries=2)
+    try:   # Gemini 4 native with cache writes off: from 12.01.2027 a write costs 1.25x input, a page is never read twice
+        from gemini_native import NativeGemini; c=NativeGemini(c)
+    except ImportError: print('WARNUNG: agentic_historian ohne gemini_native.py (PR #935) - Gemini 4 schreibt Cache, ab 12.01.2027 1.25x',file=sys.stderr)
 else: c=OpenAI(base_url=os.environ['GPUSTACK_BASE_URL'],api_key=os.environ['GPUSTACK_API_KEY'],timeout=900,max_retries=2)
 out=Path(a.out); out.parent.mkdir(parents=True,exist_ok=True); P=Path(a.prompt).read_text().strip()
 rows=[json.loads(l) for l in out.read_text().splitlines()] if out.exists() else []
